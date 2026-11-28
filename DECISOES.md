@@ -1,5 +1,21 @@
 ## Decisões e contexto
 
+## 🔍 28/11/2026 (checagem 20:3x, vigia da nuvem) — sem bug novo
+
+`estado.py --mostrar` sem ALARME no topo. `gh run list --workflow=publish.yml`
+(5 mais recentes): nenhuma execução nova com falha real desde a checagem
+anterior (16:3x) — todas `schedule`/`push success`, última em
+2026-11-28T20:08:58Z. Esta sessão abriu com `git` em HEAD destacado numa
+commit mais antiga que `origin/main`; investigado antes de assumir push
+quebrado — era só o snapshot do clone desta sessão, `origin/main` já estava
+em dia (2a8592d), então foi só religar o checkout em `main` (sem perda de
+commit, sem push necessário). `SAUDE-DO-PROJETO.md` sem erro aberto,
+`content/recados.md` sem recado pendente sem resposta. Fila sem mudança:
+7 `rejected` + 1 `pending` (`2026-08-28_comida-servida`, auditoria
+`SEM OBJECAO` já preenchida, aguardando só o Ramón aprovar/recusar). Buraco
+de CONTEÚDO desde 25/08/2026 continua, já avisado várias vezes — não repito
+o recado. Nenhum código alterado.
+
 ## 🔍 28/11/2026 (checagem 16:3x, vigia da nuvem) — sem bug novo
 
 `estado.py --mostrar` sem ALARME no topo. `gh run list --workflow=publish.yml`
