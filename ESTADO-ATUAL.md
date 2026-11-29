@@ -1,6 +1,6 @@
 # ESTADO ATUAL — Hana Social
 
-Gerado automaticamente por `studio/estado.py` em 29/11/2026 12:32. **Não editar à mão** — para registrar
+Gerado automaticamente por `studio/estado.py` em 29/11/2026 16:32. **Não editar à mão** — para registrar
 decisões, use `DECISOES.md`.
 
 ## Fila (o que ainda vai ao ar)
@@ -26,9 +26,9 @@ decisões, use `DECISOES.md`.
 ## Automação
 Últimas execuções do publicador no GitHub:
 ```
+2026-11-29T12:32:23Z push success
 2026-11-29T09:41:07Z schedule success
 2026-11-29T08:34:35Z push success
-2026-11-29T04:32:48Z push success
 ```
 - Vigia local (Agendador do Windows): próxima execução não encontrada
 - Token renovável automático: FALTA criar studio/.token
@@ -104,6 +104,7 @@ estava certo: ela está de costas do começo ao fim.
 
 ## Últimas mudanças no projeto
 ```
+fdb39a6 docs: checagem vigia de erros 29/11 12:3x — sem bug novo
 311c8f9 chore: atualiza estado da fila [skip ci]
 52273b4 docs: checagem vigia de erros 29/11 08:3x — sem bug novo; poda DECISOES.md
 6aea6a2 docs: checagem vigia de erros 29/11 04:3x — sem bug novo
@@ -111,7 +112,6 @@ estava certo: ela está de costas do começo ao fim.
 d379e97 docs: checagem vigia de erros 29/11 00:3x — sem bug novo
 080bb3a docs: checagem vigia de erros 28/11 20:3x — sem bug novo
 2a8592d chore: atualiza manutenção [skip ci]
-b808d48 docs: checagem vigia de erros 28/11 16:3x — sem bug novo
 ```
 Alterações não commitadas:
 ```
@@ -121,6 +121,15 @@ M DECISOES.md
 
 ## Decisões e contexto
 ## Decisões e contexto
+
+## 29/11/2026 (checagem 16:3x, vigia da nuvem) — sem bug novo
+
+`estado.py --mostrar` sem ALARME. `gh run list` igual às checagens anteriores:
+única `failure` (29/11 01:46) é o mesmo alarme intencional do sentinel (fila
+com 0 post(s) futuro(s) — `log` conferido de novo agora, mesma causa exata).
+`SAUDE-DO-PROJETO.md` sem erro, `content/recados.md` sem recado pendente sem
+resposta. Fila: 7 `rejected` + 1 `pending` (sem mudança). Buraco de conteúdo
+desde 25/08 continua, já avisado — não repito.
 
 ## 29/11/2026 (checagem 12:3x, vigia da nuvem) — sem bug novo
 
