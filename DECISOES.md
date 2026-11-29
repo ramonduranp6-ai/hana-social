@@ -1,5 +1,19 @@
 ## Decisões e contexto
 
+## 🔍 29/11/2026 (checagem 00:3x, vigia da nuvem) — sem bug novo
+
+`estado.py --mostrar` sem ALARME no topo. `gh run list --workflow=publish.yml`
+(5 mais recentes): todas `schedule success`, última em 2026-11-28T21:26:29Z.
+`SAUDE-DO-PROJETO.md` sem erro aberto, `content/recados.md` sem recado
+pendente sem resposta. Sessão abriu de novo em HEAD destacado numa commit
+atrás de `origin/main` (47 commits, mudança acumulada do dia); confirmado com
+`git fetch` que era só snapshot do clone, sem push quebrado — religuei o
+checkout em `main` e fiz `git pull --ff-only`, sem perda de commit. Fila sem
+mudança: 7 `rejected` + 1 `pending` (`2026-08-28_comida-servida`, auditoria
+`SEM OBJECAO` já preenchida, aguardando só o Ramón aprovar/recusar). Buraco de
+CONTEÚDO desde 25/08/2026 continua, já avisado várias vezes — não repito o
+recado. Nenhum código alterado.
+
 ## 🔍 28/11/2026 (checagem 20:3x, vigia da nuvem) — sem bug novo
 
 `estado.py --mostrar` sem ALARME no topo. `gh run list --workflow=publish.yml`

@@ -1,6 +1,6 @@
 # ESTADO ATUAL — Hana Social
 
-Gerado automaticamente por `studio/estado.py` em 28/11/2026 16:32. **Não editar à mão** — para registrar
+Gerado automaticamente por `studio/estado.py` em 29/11/2026 00:32. **Não editar à mão** — para registrar
 decisões, use `DECISOES.md`.
 
 ## Fila (o que ainda vai ao ar)
@@ -26,9 +26,9 @@ decisões, use `DECISOES.md`.
 ## Automação
 Últimas execuções do publicador no GitHub:
 ```
-2026-11-28T12:36:22Z schedule success
-2026-11-28T12:32:42Z push success
-2026-11-28T08:32:57Z push success
+2026-11-28T21:26:29Z schedule success
+2026-11-28T20:40:29Z schedule success
+2026-11-28T20:33:22Z push success
 ```
 - Vigia local (Agendador do Windows): próxima execução não encontrada
 - Token renovável automático: FALTA criar studio/.token
@@ -104,14 +104,14 @@ estava certo: ela está de costas do começo ao fim.
 
 ## Últimas mudanças no projeto
 ```
+080bb3a docs: checagem vigia de erros 28/11 20:3x — sem bug novo
+2a8592d chore: atualiza manutenção [skip ci]
+b808d48 docs: checagem vigia de erros 28/11 16:3x — sem bug novo
 9eed8e6 docs: checagem vigia de erros 28/11 12:3x — sem bug novo
 a571dde docs: checagem vigia de erros 28/11 08:3x — sem bug novo
 e714bd6 docs: checagem vigia de erros 28/11 04:3x — sem bug novo
 ad8349f docs: checagem vigia de erros 28/11 00:3x — sem bug novo
 3acd46b chore: atualiza manutenção [skip ci]
-f2f15df docs: checagem vigia de erros 27/11 20:3x — sem bug novo
-8bed634 docs: checagem vigia de erros 27/11 16:3x — sem bug novo
-0cb558c chore: atualiza estado da fila [skip ci]
 ```
 Alterações não commitadas:
 ```
@@ -120,6 +120,36 @@ M DECISOES.md
 
 ## Decisões e contexto
 ## Decisões e contexto
+
+## 🔍 29/11/2026 (checagem 00:3x, vigia da nuvem) — sem bug novo
+
+`estado.py --mostrar` sem ALARME no topo. `gh run list --workflow=publish.yml`
+(5 mais recentes): todas `schedule success`, última em 2026-11-28T21:26:29Z.
+`SAUDE-DO-PROJETO.md` sem erro aberto, `content/recados.md` sem recado
+pendente sem resposta. Sessão abriu de novo em HEAD destacado numa commit
+atrás de `origin/main` (47 commits, mudança acumulada do dia); confirmado com
+`git fetch` que era só snapshot do clone, sem push quebrado — religuei o
+checkout em `main` e fiz `git pull --ff-only`, sem perda de commit. Fila sem
+mudança: 7 `rejected` + 1 `pending` (`2026-08-28_comida-servida`, auditoria
+`SEM OBJECAO` já preenchida, aguardando só o Ramón aprovar/recusar). Buraco de
+CONTEÚDO desde 25/08/2026 continua, já avisado várias vezes — não repito o
+recado. Nenhum código alterado.
+
+## 🔍 28/11/2026 (checagem 20:3x, vigia da nuvem) — sem bug novo
+
+`estado.py --mostrar` sem ALARME no topo. `gh run list --workflow=publish.yml`
+(5 mais recentes): nenhuma execução nova com falha real desde a checagem
+anterior (16:3x) — todas `schedule`/`push success`, última em
+2026-11-28T20:08:58Z. Esta sessão abriu com `git` em HEAD destacado numa
+commit mais antiga que `origin/main`; investigado antes de assumir push
+quebrado — era só o snapshot do clone desta sessão, `origin/main` já estava
+em dia (2a8592d), então foi só religar o checkout em `main` (sem perda de
+commit, sem push necessário). `SAUDE-DO-PROJETO.md` sem erro aberto,
+`content/recados.md` sem recado pendente sem resposta. Fila sem mudança:
+7 `rejected` + 1 `pending` (`2026-08-28_comida-servida`, auditoria
+`SEM OBJECAO` já preenchida, aguardando só o Ramón aprovar/recusar). Buraco
+de CONTEÚDO desde 25/08/2026 continua, já avisado várias vezes — não repito
+o recado. Nenhum código alterado.
 
 ## 🔍 28/11/2026 (checagem 16:3x, vigia da nuvem) — sem bug novo
 
