@@ -1,5 +1,22 @@
 ## Decisões e contexto
 
+## 🔍 29/11/2026 (checagem 04:3x, vigia da nuvem) — sem bug novo
+
+`estado.py --mostrar` sem ALARME no topo. `gh run list --workflow=publish.yml`
+(5 mais recentes): a única `failure` (2026-11-29T01:46:27Z, run
+`46212712905`) é o mesmo alarme intencional do `sentinel.py` — fila com 0
+post(s) futuro(s) — e não um bug: o passo de salvar estado correu normal
+depois (`git commit`/`push` com sucesso na mesma execução, estado não se
+perdeu). `SAUDE-DO-PROJETO.md` sem erro aberto, `content/recados.md` sem
+recado pendente sem resposta. Sessão abriu de novo em HEAD destacado numa
+commit atrás de `origin/main` (49 commits de diferença, só o snapshot do
+clone); confirmado com `git fetch` que `origin/main` estava íntegro, religuei
+o checkout em `main` e fiz `git pull --ff-only`, sem perda de commit. Fila
+sem mudança: 7 `rejected` + 1 `pending` (`2026-08-28_comida-servida`,
+auditoria `SEM OBJECAO` já preenchida, aguardando só o Ramón aprovar/recusar).
+Buraco de CONTEÚDO desde 25/08/2026 continua, já avisado várias vezes — não
+repito o recado. Nenhum código alterado.
+
 ## 🔍 29/11/2026 (checagem 00:3x, vigia da nuvem) — sem bug novo
 
 `estado.py --mostrar` sem ALARME no topo. `gh run list --workflow=publish.yml`
