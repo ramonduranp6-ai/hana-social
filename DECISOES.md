@@ -1,5 +1,14 @@
 ## Decisões e contexto
 
+## 30/11/2026 (checagem 16:3x, vigia da nuvem) — sem bug novo
+
+`estado.py --mostrar` sem ALARME. `gh run list`: única `failure` continua
+sendo o mesmo alarme intencional do sentinel (30/11 00:34 e 01:46 — ambos
+"fila com 0 post(s) futuro(s)"), demais runs do dia `success`. Fila sem
+mudança: 7 `rejected` + 1 `pending` (`2026-08-28_comida-servida`, ~93 dias
+esperando o Ramón). Buraco de conteúdo desde 25/08 continua, já avisado
+várias vezes — não repito.
+
 ## 30/11/2026 (checagem 12:3x, vigia da nuvem) — sem bug novo
 
 `estado.py --mostrar` sem ALARME. `gh run list`: única `failure` (30/11
