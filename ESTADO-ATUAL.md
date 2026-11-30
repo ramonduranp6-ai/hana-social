@@ -1,6 +1,6 @@
 # ESTADO ATUAL — Hana Social
 
-Gerado automaticamente por `studio/estado.py` em 29/11/2026 16:32. **Não editar à mão** — para registrar
+Gerado automaticamente por `studio/estado.py` em 30/11/2026 12:31. **Não editar à mão** — para registrar
 decisões, use `DECISOES.md`.
 
 ## Fila (o que ainda vai ao ar)
@@ -26,9 +26,9 @@ decisões, use `DECISOES.md`.
 ## Automação
 Últimas execuções do publicador no GitHub:
 ```
-2026-11-29T12:32:23Z push success
-2026-11-29T09:41:07Z schedule success
-2026-11-29T08:34:35Z push success
+2026-11-30T09:17:48Z schedule success
+2026-11-30T08:33:10Z push success
+2026-11-30T04:33:22Z push success
 ```
 - Vigia local (Agendador do Windows): próxima execução não encontrada
 - Token renovável automático: FALTA criar studio/.token
@@ -104,23 +104,59 @@ estava certo: ela está de costas do começo ao fim.
 
 ## Últimas mudanças no projeto
 ```
+50dc72c docs: checagem vigia de erros 30/11 08:3x — sem bug novo
+592f6e6 docs: checagem vigia de erros 30/11 04:3x — sem bug novo
+9676858 chore: atualiza estado da fila [skip ci]
+f4041ab docs: checagem vigia de erros 30/11 00:3x — sem bug novo
+d1c3ccb chore: atualiza manutenção [skip ci]
+b524107 docs: checagem vigia de erros 29/11 20:3x — sem bug novo
+24c1a9c docs: checagem vigia de erros 29/11 16:3x — sem bug novo
 fdb39a6 docs: checagem vigia de erros 29/11 12:3x — sem bug novo
-311c8f9 chore: atualiza estado da fila [skip ci]
-52273b4 docs: checagem vigia de erros 29/11 08:3x — sem bug novo; poda DECISOES.md
-6aea6a2 docs: checagem vigia de erros 29/11 04:3x — sem bug novo
-353d6c7 chore: atualiza estado da fila [skip ci]
-d379e97 docs: checagem vigia de erros 29/11 00:3x — sem bug novo
-080bb3a docs: checagem vigia de erros 28/11 20:3x — sem bug novo
-2a8592d chore: atualiza manutenção [skip ci]
-```
-Alterações não commitadas:
-```
-M DECISOES.md
- M ESTADO-ATUAL.md
 ```
 
 ## Decisões e contexto
 ## Decisões e contexto
+
+## 30/11/2026 (checagem 08:3x, vigia da nuvem) — sem bug novo
+
+`estado.py --mostrar` sem ALARME. `gh run list`: única `failure` (30/11
+00:34) continua sendo o mesmo alarme intencional do sentinel (fila com 0
+post(s) futuro(s)) — log conferido de novo, mesma causa exata; execuções
+depois dela (04:33) foram `success`. `SAUDE-DO-PROJETO.md` sem erro aberto,
+`content/recados.md` sem recado pendente sem resposta. Fila sem mudança: 7
+`rejected` + 1 `pending` (`2026-08-28_comida-servida`, ~93 dias esperando o
+Ramón). Buraco de conteúdo desde 25/08 continua, já avisado várias vezes —
+não repito.
+
+## 30/11/2026 (checagem 04:3x, vigia da nuvem) — sem bug novo
+
+`estado.py --mostrar` sem ALARME. `gh run list`: a `failure` mais nova
+(30/11 00:34) é o mesmo alarme intencional do sentinel — log conferido de
+novo (`fila com 0 post(s) futuro(s)`), `git push` do estado da fila nessa
+rodada funcionou normal (não é falha de salvamento). `SAUDE-DO-PROJETO.md`
+sem erro, `content/recados.md` sem recado pendente sem resposta. Fila sem
+mudança: 7 `rejected` + 1 `pending` (`2026-08-28_comida-servida`, há ~93
+dias esperando o Ramón aprovar/recusar). Buraco de conteúdo desde 25/08
+continua, já avisado várias vezes — não repito.
+
+## 30/11/2026 (checagem 00:3x, vigia da nuvem) — sem bug novo
+
+`estado.py --mostrar` sem ALARME. `gh run list` igual às checagens
+anteriores: única `failure` (29/11 01:46) continua sendo o mesmo alarme
+intencional do sentinel (fila com 0 post(s) futuro(s)) — as 3 execuções
+depois dela (09:41, 18:24, 21:29) foram todas `success`. `SAUDE-DO-PROJETO.md`
+sem erro, `content/recados.md` sem recado pendente sem resposta. Fila sem
+mudança: 7 `rejected` + 1 `pending`. Buraco de conteúdo desde 25/08 continua,
+já avisado — não repito.
+
+## 29/11/2026 (checagem 20:3x, vigia da nuvem) — sem bug novo
+
+`estado.py --mostrar` sem ALARME. `gh run list` igual às checagens anteriores:
+única `failure` (29/11 01:46) é o mesmo alarme intencional do sentinel (fila
+com 0 post(s) futuro(s)) — log conferido de novo, mesma causa exata.
+`SAUDE-DO-PROJETO.md` sem erro, `content/recados.md` sem recado pendente sem
+resposta. Fila: 7 `rejected` + 1 `pending` (sem mudança). Buraco de conteúdo
+desde 25/08 continua, já avisado — não repito.
 
 ## 29/11/2026 (checagem 16:3x, vigia da nuvem) — sem bug novo
 
