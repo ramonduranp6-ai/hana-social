@@ -1,5 +1,13 @@
 ## Decisões e contexto
 
+## 01/12/2026 (checagem 04:3x, vigia da nuvem) — sem bug novo
+
+Nova `failure` às 04:18 conferida via `gh run view --log`: mesmo alarme
+intencional do sentinel (`fila com so 0 post(s) futuro(s)`), igual às
+anteriores — não é bug, é fila vazia por falta de filmagem. `SAUDE-DO-
+PROJETO.md` sem erro aberto, `content/recados.md` sem recado pendente.
+Nada para consertar.
+
 ## 01/12/2026 (checagem 00:3x, vigia da nuvem) — sem bug novo
 
 `estado.py --mostrar` sem ALARME. `gh run list`: única `failure` do dia
