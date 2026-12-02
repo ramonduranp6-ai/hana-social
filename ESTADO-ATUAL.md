@@ -1,6 +1,6 @@
 # ESTADO ATUAL — Hana Social
 
-Gerado automaticamente por `studio/estado.py` em 02/12/2026 08:31. **Não editar à mão** — para registrar
+Gerado automaticamente por `studio/estado.py` em 02/12/2026 12:31. **Não editar à mão** — para registrar
 decisões, use `DECISOES.md`.
 
 ## Fila (o que ainda vai ao ar)
@@ -26,9 +26,9 @@ decisões, use `DECISOES.md`.
 ## Automação
 Últimas execuções do publicador no GitHub:
 ```
-2026-12-02T04:32:56Z push success
-2026-12-02T00:32:15Z push success
-2026-12-01T20:33:04Z push success
+2026-12-02T12:01:46Z schedule success
+2026-12-02T10:56:12Z schedule success
+2026-12-02T09:14:57Z schedule failure
 ```
 - Vigia local (Agendador do Windows): próxima execução não encontrada
 - Token renovável automático: FALTA criar studio/.token
@@ -104,18 +104,29 @@ estava certo: ela está de costas do começo ao fim.
 
 ## Últimas mudanças no projeto
 ```
+90932b4 chore: atualiza manutenção [skip ci]
+6d68bee chore: atualiza estado da fila [skip ci]
+289faee chore: atualiza snapshot ESTADO-ATUAL.md [skip ci]
+1ab7e46 docs: checagem vigia de erros 02/12 08:3x — sem bug novo
 b25fc9f docs: checagem vigia de erros 02/12 04:3x — sem bug novo
 ab3ba45 docs: checagem vigia de erros 02/12 00:3x — sem bug novo
 3e9629a chore: atualiza snapshot ESTADO-ATUAL.md [skip ci]
 0627845 docs: registra checagem de rotina 01/12 20:3x (sem bug novo)
-f77b057 docs: checagem vigia de erros 01/12 16:3x — sem bug novo
-846e52f chore: atualiza snapshot ESTADO-ATUAL.md [skip ci]
-c08a2dd docs: checagem vigia de erros 01/12 12:3x — sem bug novo
-c54e7d3 chore: atualiza estado da fila [skip ci]
 ```
 
 ## Decisões e contexto
 ## Decisões e contexto
+
+## 02/12/2026 (checagem 08:3x, vigia da nuvem) — sem bug novo
+
+`estado.py --mostrar` sem ALARME. `gh` não autenticou nesta sessão (`GH_TOKEN`
+inválido) — diferente das checagens anteriores, que conseguiam `gh run list`;
+sem acesso ao `gh` desta vez, baseei o diagnóstico nos arquivos do próprio
+repo: automação registra 3 `push success` seguidos (04:32, 00:32, 01/12 20:33
+UTC), `git log` sem falha nova, `SAUDE-DO-PROJETO.md` sem erro aberto. Fila
+sem mudança: 7 `rejected` + 1 `pending` (`2026-08-28_comida-servida`, ~96 dias
+esperando o Ramón aprovar/recusar). Buraco de conteúdo desde 25/08 continua
+(falta de filmagem, não bug), já avisado várias vezes — não repito.
 
 ## 02/12/2026 (checagem 04:3x, vigia da nuvem) — sem bug novo
 
