@@ -1,5 +1,16 @@
 ## Decisões e contexto
 
+## 02/12/2026 (checagem 08:3x, vigia da nuvem) — sem bug novo
+
+`estado.py --mostrar` sem ALARME. `gh` não autenticou nesta sessão (`GH_TOKEN`
+inválido) — diferente das checagens anteriores, que conseguiam `gh run list`;
+sem acesso ao `gh` desta vez, baseei o diagnóstico nos arquivos do próprio
+repo: automação registra 3 `push success` seguidos (04:32, 00:32, 01/12 20:33
+UTC), `git log` sem falha nova, `SAUDE-DO-PROJETO.md` sem erro aberto. Fila
+sem mudança: 7 `rejected` + 1 `pending` (`2026-08-28_comida-servida`, ~96 dias
+esperando o Ramón aprovar/recusar). Buraco de conteúdo desde 25/08 continua
+(falta de filmagem, não bug), já avisado várias vezes — não repito.
+
 ## 02/12/2026 (checagem 04:3x, vigia da nuvem) — sem bug novo
 
 `estado.py --mostrar` sem ALARME. `gh run list`: única `failure` continua
