@@ -1,5 +1,17 @@
 ## Decisões e contexto
 
+## 02/12/2026 (checagem 20:3x, vigia da nuvem) — sem bug novo
+
+`estado.py --mostrar` sem ALARME. `gh run list`: `failure` de 09:14 confirmada
+de novo via `gh run view --log` (grep direto no log, não só no resumo da
+checagem anterior) — é o mesmo alarme intencional do sentinel (`fila com so 0
+post(s) futuro(s)`, dedup diário), script sobe o commit mesmo assim e só o
+`exit 1` final marca o job como falha; nada quebrado. `SAUDE-DO-PROJETO.md`
+sem erro aberto, `content/recados.md` sem recado pendente sem resposta. Fila
+sem mudança: 7 `rejected` + 1 `pending` (`2026-08-28_comida-servida`). Buraco
+de conteúdo desde 25/08 continua (falta de filmagem, não bug), já avisado
+várias vezes — não repito.
+
 ## 02/12/2026 (checagem 16:3x, vigia da nuvem) — sem bug novo
 
 `estado.py --mostrar` sem ALARME. `gh run list`: única `failure` do dia
