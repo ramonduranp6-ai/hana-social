@@ -1,6 +1,6 @@
 # ESTADO ATUAL — Hana Social
 
-Gerado automaticamente por `studio/estado.py` em 03/12/2026 08:33. **Não editar à mão** — para registrar
+Gerado automaticamente por `studio/estado.py` em 03/12/2026 12:32. **Não editar à mão** — para registrar
 decisões, use `DECISOES.md`.
 
 ## Fila (o que ainda vai ao ar)
@@ -26,9 +26,9 @@ decisões, use `DECISOES.md`.
 ## Automação
 Últimas execuções do publicador no GitHub:
 ```
+2026-12-03T11:50:50Z schedule failure
 2026-12-03T04:33:07Z push success
 2026-12-03T00:33:03Z push success
-2026-12-02T20:33:41Z push success
 ```
 - Vigia local (Agendador do Windows): próxima execução não encontrada
 - Token renovável automático: FALTA criar studio/.token
@@ -104,22 +104,35 @@ estava certo: ela está de costas do começo ao fim.
 
 ## Últimas mudanças no projeto
 ```
+f33f463 chore: atualiza estado da fila [skip ci]
+1af3455 chore: atualiza snapshot ESTADO-ATUAL.md [skip ci]
 ee56dbf docs: checagem vigia de erros 03/12 08:3x — sem bug novo
 e38dfc6 docs: checagem vigia de erros 03/12 04:3x — sem bug novo
 4cf7b3f docs: checagem vigia de erros 03/12 00:3x — sem bug novo
 6385e18 docs: checagem vigia de erros 02/12 20:3x — sem bug novo
 1b0cd2e chore: atualiza snapshot ESTADO-ATUAL.md [skip ci]
 eca2144 docs: checagem vigia de erros 02/12 16:3x — sem bug novo
-1550413 chore: atualiza snapshot ESTADO-ATUAL.md [skip ci]
-546a53c docs: registra checagem de vigia sem bug novo (fila vazia ja avisada)
 ```
 Alterações não commitadas:
 ```
-M ESTADO-ATUAL.md
+M DECISOES.md
+ M ESTADO-ATUAL.md
 ```
 
 ## Decisões e contexto
 ## Decisões e contexto
+
+## 03/12/2026 (checagem 12:3x, vigia da nuvem) — sem bug novo
+
+`estado.py --mostrar` sem ALARME. `gh run list`: 1 `failure` nova desde a
+checagem anterior (08:3x) — run de 11:50:50 (id 47099834217). Conferido com
+`gh run view --log`: mesmo alarme intencional do sentinel (`fila com so 0
+post(s) futuro(s)`), o commit da fila sobe normalmente e só o `exit 1` final
+marca o job como falha; nada quebrado. `SAUDE-DO-PROJETO.md` sem erro aberto,
+`content/recados.md` sem recado pendente sem resposta. Fila sem mudança: 7
+`rejected` + 1 `pending` (`2026-08-28_comida-servida`, ~97 dias esperando o
+Ramón aprovar/recusar). Buraco de conteúdo desde 25/08 continua (falta de
+filmagem, não bug), já avisado várias vezes — não repito.
 
 ## 03/12/2026 (checagem 08:3x, vigia da nuvem) — sem bug novo
 
