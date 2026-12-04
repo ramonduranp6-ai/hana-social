@@ -1,6 +1,6 @@
 # ESTADO ATUAL — Hana Social
 
-Gerado automaticamente por `studio/estado.py` em 04/12/2026 00:33. **Não editar à mão** — para registrar
+Gerado automaticamente por `studio/estado.py` em 04/12/2026 08:33. **Não editar à mão** — para registrar
 decisões, use `DECISOES.md`.
 
 ## Fila (o que ainda vai ao ar)
@@ -26,9 +26,9 @@ decisões, use `DECISOES.md`.
 ## Automação
 Últimas execuções do publicador no GitHub:
 ```
-2026-12-03T20:32:22Z push success
-2026-12-03T16:32:44Z push success
-2026-12-03T16:09:10Z schedule success
+2026-12-04T07:27:22Z schedule failure
+2026-12-04T04:33:00Z push success
+2026-12-04T00:36:00Z push success
 ```
 - Vigia local (Agendador do Windows): próxima execução não encontrada
 - Token renovável automático: FALTA criar studio/.token
@@ -104,18 +104,60 @@ estava certo: ela está de costas do começo ao fim.
 
 ## Últimas mudanças no projeto
 ```
+5c7fb13 chore: atualiza estado da fila [skip ci]
+5136ed1 docs: checagem vigia de erros 04/12 04:3x — sem bug novo
+27c8ea1 chore: atualiza snapshot ESTADO-ATUAL.md [skip ci]
+2dc8fc8 docs: checagem vigia de erros 04/12 00:3x — sem bug novo
 caf85dd docs: checagem vigia de erros 03/12 20:3x — sem bug novo
 82419b6 docs: checagem vigia de erros 03/12 16:3x — sem bug novo
 7c6b6a5 chore: atualiza manutenção [skip ci]
 c9bd502 docs: checagem vigia de erros 03/12 12:3x — sem bug novo
-f33f463 chore: atualiza estado da fila [skip ci]
-1af3455 chore: atualiza snapshot ESTADO-ATUAL.md [skip ci]
-ee56dbf docs: checagem vigia de erros 03/12 08:3x — sem bug novo
-e38dfc6 docs: checagem vigia de erros 03/12 04:3x — sem bug novo
+```
+Alterações não commitadas:
+```
+M DECISOES.md
 ```
 
 ## Decisões e contexto
 ## Decisões e contexto
+
+## 04/12/2026 (checagem 08:3x, vigia da nuvem) — sem bug novo
+
+`estado.py --mostrar` sem ALARME. `gh run list`: a `failure` de 07:27:22 é o
+mesmo alarme intencional do sentinel (`fila com so 0 post(s) futuro(s)`, exit
+1 de propósito), igual às anteriores — commit/push do estado da fila subiu
+normal (`5c7fb13`). `SAUDE-DO-PROJETO.md` sem erro aberto, `content/recados.md`
+sem recado pendente sem resposta. Fila sem mudança: 7 `rejected` + 1 `pending`
+(auditoria já SEM OBJECAO desde 28/08, esperando o Ramón aprovar/recusar).
+Buraco de conteúdo desde 25/08 continua (falta de filmagem, não bug) — já
+avisado várias vezes, não repito.
+
+## 04/12/2026 (checagem 04:3x, vigia da nuvem) — sem bug novo
+
+`estado.py --mostrar` sem ALARME. `gh run list`: nenhuma `failure` nova desde
+a checagem anterior (00:3x) — última execução (16:09:10 de 03/12) `success`;
+a `failure` de 11:50:50 (03/12) continua sendo o mesmo alarme intencional do
+sentinel (`fila com so 0 post(s) futuro(s)`, exit 1 de propósito, commit/push
+sobem normalmente), já confirmada várias vezes. `SAUDE-DO-PROJETO.md` sem
+erro aberto, `content/recados.md` sem recado pendente sem resposta. Fila sem
+mudança: 7 `rejected` + 1 `pending` (`2026-08-28_comida-servida`, auditoria
+já SEM OBJECAO desde 28/08, ~97 dias esperando o Ramón aprovar/recusar pelo
+Telegram). Buraco de conteúdo desde 25/08 continua (falta de filmagem, não
+bug) — já avisado várias vezes, não repito.
+
+## 04/12/2026 (checagem 00:3x, vigia da nuvem) — sem bug novo
+
+`estado.py --mostrar` sem ALARME. `gh run list`: nenhuma `failure` nova
+desde a checagem anterior (03/12 20:3x) — última execução (16:09:10)
+`success`; a `failure` de 11:50:50 continua sendo o mesmo alarme
+intencional do sentinel (`fila com so 0 post(s) futuro(s)`, exit 1 de
+propósito, commit/push sobem normalmente), já confirmada várias vezes.
+`SAUDE-DO-PROJETO.md` sem erro aberto, `content/recados.md` sem recado
+pendente sem resposta. Fila sem mudança: 7 `rejected` + 1 `pending`
+(`2026-08-28_comida-servida`, auditoria já SEM OBJECAO desde 28/08, ~97 dias
+esperando o Ramón aprovar/recusar pelo Telegram). Buraco de conteúdo desde
+25/08 continua (falta de filmagem, não bug) — já avisado várias vezes, não
+repito.
 
 ## 03/12/2026 (checagem 20:3x, vigia da nuvem) — sem bug novo
 
