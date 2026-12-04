@@ -1,6 +1,6 @@
 # ESTADO ATUAL — Hana Social
 
-Gerado automaticamente por `studio/estado.py` em 04/12/2026 12:31. **Não editar à mão** — para registrar
+Gerado automaticamente por `studio/estado.py` em 04/12/2026 16:31. **Não editar à mão** — para registrar
 decisões, use `DECISOES.md`.
 
 ## Fila (o que ainda vai ao ar)
@@ -26,9 +26,9 @@ decisões, use `DECISOES.md`.
 ## Automação
 Últimas execuções do publicador no GitHub:
 ```
+2026-12-04T16:15:37Z schedule success
+2026-12-04T12:33:12Z push success
 2026-12-04T08:33:31Z push success
-2026-12-04T07:27:22Z schedule failure
-2026-12-04T04:33:00Z push success
 ```
 - Vigia local (Agendador do Windows): próxima execução não encontrada
 - Token renovável automático: FALTA criar studio/.token
@@ -104,6 +104,7 @@ estava certo: ela está de costas do começo ao fim.
 
 ## Últimas mudanças no projeto
 ```
+70eff97 docs: checagem vigia de erros 04/12 12:3x — sem bug novo
 893df6a docs: checagem vigia de erros 04/12 08:3x — sem bug novo
 5c7fb13 chore: atualiza estado da fila [skip ci]
 5136ed1 docs: checagem vigia de erros 04/12 04:3x — sem bug novo
@@ -111,11 +112,23 @@ estava certo: ela está de costas do começo ao fim.
 2dc8fc8 docs: checagem vigia de erros 04/12 00:3x — sem bug novo
 caf85dd docs: checagem vigia de erros 03/12 20:3x — sem bug novo
 82419b6 docs: checagem vigia de erros 03/12 16:3x — sem bug novo
-7c6b6a5 chore: atualiza manutenção [skip ci]
 ```
 
 ## Decisões e contexto
 ## Decisões e contexto
+
+## 04/12/2026 (checagem 12:3x, vigia da nuvem) — sem bug novo
+
+`estado.py --mostrar` sem ALARME. `gh run list`: nenhuma `failure` nova desde
+a checagem anterior (08:3x) — a `failure` de 07:27:22 continua sendo o mesmo
+alarme intencional do sentinel (`fila com so 0 post(s) futuro(s)`, exit 1 de
+propósito, commit/push do estado da fila sobem normais, confirmado nos logs
+do run 47289332076). `SAUDE-DO-PROJETO.md` sem erro aberto,
+`content/recados.md` sem recado pendente sem resposta. Fila sem mudança: 7
+`rejected` + 1 `pending` (`2026-08-28_comida-servida`, auditoria já SEM
+OBJECAO desde 28/08, ~97 dias esperando o Ramón aprovar/recusar pelo
+Telegram). Buraco de conteúdo desde 25/08 continua (falta de filmagem, não
+bug) — já avisado várias vezes, não repito.
 
 ## 04/12/2026 (checagem 08:3x, vigia da nuvem) — sem bug novo
 
