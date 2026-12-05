@@ -1,6 +1,6 @@
 # ESTADO ATUAL — Hana Social
 
-Gerado automaticamente por `studio/estado.py` em 05/12/2026 12:31. **Não editar à mão** — para registrar
+Gerado automaticamente por `studio/estado.py` em 05/12/2026 20:31. **Não editar à mão** — para registrar
 decisões, use `DECISOES.md`.
 
 ## Fila (o que ainda vai ao ar)
@@ -26,9 +26,9 @@ decisões, use `DECISOES.md`.
 ## Automação
 Últimas execuções do publicador no GitHub:
 ```
+2026-12-05T16:32:54Z push success
+2026-12-05T13:56:20Z schedule success
 2026-12-05T08:32:42Z push success
-2026-12-05T04:34:28Z schedule failure
-2026-12-05T04:32:54Z push success
 ```
 - Vigia local (Agendador do Windows): próxima execução não encontrada
 - Token renovável automático: FALTA criar studio/.token
@@ -104,22 +104,30 @@ estava certo: ela está de costas do começo ao fim.
 
 ## Últimas mudanças no projeto
 ```
+3c443b6 docs: checagem vigia de erros 05/12 16:3x — sem bug novo
+7628644 chore: atualiza snapshot ESTADO-ATUAL.md [skip ci]
 2969e68 docs: checagem vigia de erros 05/12 08:3x — sem bug novo
 6c7b5be chore: atualiza estado da fila [skip ci]
 41ec933 docs: checagem vigia de erros 05/12 04:3x — sem bug novo; poda de rotina
 a038b5d docs: checagem vigia de erros 05/12 00:3x — sem bug novo
 a8e7bbf chore: atualiza manutenção [skip ci]
 e999a02 chore: atualiza snapshot ESTADO-ATUAL.md [skip ci]
-ac86061 docs: checagem vigia de erros 04/12 20:3x — sem bug novo
-beb0e5c chore: atualiza snapshot ESTADO-ATUAL.md [skip ci]
-```
-Alterações não commitadas:
-```
-M ESTADO-ATUAL.md
 ```
 
 ## Decisões e contexto
 ## Decisões e contexto
+
+## 05/12/2026 (checagem 16:3x, vigia da nuvem) — sem bug novo
+
+`estado.py --mostrar` sem ALARME. `gh run list`: a `failure` de 04:34:28Z
+continua sendo o mesmo alarme intencional do `sentinel.py` ("fila com 0
+post(s) futuro(s)"); conferido no log (`gh run view 47479374289 --log`) —
+nenhum erro de código, e o push do estado da fila completou normal no mesmo
+run. `SAUDE-DO-PROJETO.md` sem erro aberto, `content/recados.md` sem recado
+pendente sem resposta. Fila sem mudança: 7 `rejected` + 1 `pending`
+(`2026-08-28_comida-servida`, auditoria já SEM OBJECAO, esperando o Ramón).
+Buraco de conteúdo desde 25/08 continua (falta de filmagem, não bug) — já
+avisado antes, não repito o recado.
 
 ## 05/12/2026 (checagem 08:3x, vigia da nuvem) — sem bug novo; poda de rotina
 
