@@ -1,20 +1,20 @@
 # Placar da Hana — o que cada post rendeu
 
 Gerado por `publisher/metrics.py` a cada coleta. **Não editar à mão.**
-Última coleta: **2026-12-04** · fonte: API do Instagram.
+Última coleta: **2026-12-05** · fonte: API do Instagram.
 
 ## Seguidores
 
-**321** (-1 desde 2026-12-03)
+**320** (-1 desde 2026-12-04)
 
 ## Post a post (mais alcance em cima)
 
 | Post | Tipo | alcance | curtidas | comentários | salvos | compartilh. | views | seguidores ganhos |
 |---|---|---|---|---|---|---|---|---|
 | 2026-08-K_chegada-eloen | Reel | 1001 | 34 | 4 | 0 | 0 | 1354 | — |
-| 2026-08-12_cenoura-filhote | Reel | 197 | 14 | 3 | 0 | 1 | 265 | — |
+| 2026-08-12_cenoura-filhote | Reel | 197 | 14 | 3 | 0 | 1 | 266 | — |
 | 2026-08-10_escolheu-o-canal | Reel | 186 | 11 | 0 | 0 | 0 | 281 | — |
-| 2026-08-14_regras-da-casa | Reel | 185 | 19 | 1 | 0 | 0 | 273 | — |
+| 2026-08-14_regras-da-casa | Reel | 185 | 19 | 1 | 0 | 0 | 274 | — |
 | 2026-07-23_olhar-no-tapete | Foto | 60 | 15 | 7 | 0 | 0 | — | 0 |
 | 2026-07-31_roda-gigante | Foto | 60 | 12 | 0 | 0 | 0 | — | 0 |
 | 2026-07-22_bar-hana | Foto | 55 | 11 | 0 | 0 | 0 | — | 0 |
@@ -40,7 +40,6 @@ Gerado por `publisher/metrics.py` a cada coleta. **Não editar à mão.**
 
 | Data | Seguidores |
 |---|---|
-| 2026-11-22 | 321 |
 | 2026-11-23 | 321 |
 | 2026-11-24 | 321 |
 | 2026-11-25 | 321 |
@@ -52,6 +51,7 @@ Gerado por `publisher/metrics.py` a cada coleta. **Não editar à mão.**
 | 2026-12-02 | 322 |
 | 2026-12-03 | 322 |
 | 2026-12-04 | 321 |
+| 2026-12-05 | 320 |
 
 ## Limites desta coleta
 
