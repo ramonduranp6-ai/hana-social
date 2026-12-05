@@ -1,6 +1,6 @@
 # ESTADO ATUAL — Hana Social
 
-Gerado automaticamente por `studio/estado.py` em 05/12/2026 00:31. **Não editar à mão** — para registrar
+Gerado automaticamente por `studio/estado.py` em 05/12/2026 04:32. **Não editar à mão** — para registrar
 decisões, use `DECISOES.md`.
 
 ## Fila (o que ainda vai ao ar)
@@ -26,9 +26,9 @@ decisões, use `DECISOES.md`.
 ## Automação
 Últimas execuções do publicador no GitHub:
 ```
+2026-12-05T00:33:08Z push success
 2026-12-04T23:24:14Z schedule success
 2026-12-04T21:43:17Z schedule success
-2026-12-04T20:54:06Z schedule success
 ```
 - Vigia local (Agendador do Windows): próxima execução não encontrada
 - Token renovável automático: FALTA criar studio/.token
@@ -104,6 +104,7 @@ estava certo: ela está de costas do começo ao fim.
 
 ## Últimas mudanças no projeto
 ```
+a038b5d docs: checagem vigia de erros 05/12 00:3x — sem bug novo
 a8e7bbf chore: atualiza manutenção [skip ci]
 e999a02 chore: atualiza snapshot ESTADO-ATUAL.md [skip ci]
 ac86061 docs: checagem vigia de erros 04/12 20:3x — sem bug novo
@@ -111,386 +112,28 @@ beb0e5c chore: atualiza snapshot ESTADO-ATUAL.md [skip ci]
 628a67c docs: checagem vigia de erros 04/12 16:3x — sem bug novo
 70eff97 docs: checagem vigia de erros 04/12 12:3x — sem bug novo
 893df6a docs: checagem vigia de erros 04/12 08:3x — sem bug novo
-5c7fb13 chore: atualiza estado da fila [skip ci]
+```
+Alterações não commitadas:
+```
+M DECISOES.md
+ M ESTADO-ATUAL.md
 ```
 
 ## Decisões e contexto
 ## Decisões e contexto
 
-## 04/12/2026 (checagem 20:3x, vigia da nuvem) — sem bug novo
+## 05/12/2026 (checagem 04:3x, vigia da nuvem) — sem bug novo; poda de rotina
 
 `estado.py --mostrar` sem ALARME. `gh run list`: nenhuma `failure` nova desde
-a checagem anterior (16:3x) — última execução (16:15:37) `success`; a
-`failure` de 07:27:22 continua sendo o mesmo alarme intencional do sentinel
-(`fila com so 0 post(s) futuro(s)`, exit 1 de propósito, commit/push do
-estado da fila sobem normais, confirmado nos logs do run 47289332076; o
-mesmo padrão aparece no run 47099834217 de 03/12 11:50:50).
+04/12 07:27:22 (alarme intencional do sentinel, fila com 0 post(s) futuro(s)).
 `SAUDE-DO-PROJETO.md` sem erro aberto, `content/recados.md` sem recado
 pendente sem resposta. Fila sem mudança: 7 `rejected` + 1 `pending`
-(`2026-08-28_comida-servida`, auditoria já SEM OBJECAO desde 28/08, ~97 dias
-esperando o Ramón aprovar/recusar pelo Telegram). Buraco de conteúdo desde
-25/08 continua (falta de filmagem, não bug) — já avisado várias vezes, não
-repito.
-
-## 04/12/2026 (checagem 16:3x, vigia da nuvem) — sem bug novo
-
-`estado.py --mostrar` sem ALARME. `gh run list`: última execução
-(16:15:37) `success`; nenhuma `failure` nova desde a checagem anterior
-(12:3x) — a `failure` de 07:27:22 continua sendo o mesmo alarme
-intencional do sentinel (`fila com so 0 post(s) futuro(s)`, exit 1 de
-propósito, commit/push do estado da fila sobem normais, confirmado nos
-logs do run 47289332076; o mesmo padrão aparece no run 47099834217 de
-03/12 11:50:50). `SAUDE-DO-PROJETO.md` sem erro aberto,
-`content/recados.md` sem recado pendente sem resposta. Fila sem mudança: 7
-`rejected` + 1 `pending` (`2026-08-28_comida-servida`, auditoria já SEM
-OBJECAO desde 28/08, esperando o Ramón aprovar/recusar pelo Telegram).
-Buraco de conteúdo desde 25/08 continua (falta de filmagem, não bug) — já
-avisado várias vezes, não repito.
-
-## 04/12/2026 (checagem 12:3x, vigia da nuvem) — sem bug novo
-
-`estado.py --mostrar` sem ALARME. `gh run list`: nenhuma `failure` nova desde
-a checagem anterior (08:3x) — a `failure` de 07:27:22 continua sendo o mesmo
-alarme intencional do sentinel (`fila com so 0 post(s) futuro(s)`, exit 1 de
-propósito, commit/push do estado da fila sobem normais, confirmado nos logs
-do run 47289332076). `SAUDE-DO-PROJETO.md` sem erro aberto,
-`content/recados.md` sem recado pendente sem resposta. Fila sem mudança: 7
-`rejected` + 1 `pending` (`2026-08-28_comida-servida`, auditoria já SEM
-OBJECAO desde 28/08, ~97 dias esperando o Ramón aprovar/recusar pelo
-Telegram). Buraco de conteúdo desde 25/08 continua (falta de filmagem, não
-bug) — já avisado várias vezes, não repito.
-
-## 04/12/2026 (checagem 08:3x, vigia da nuvem) — sem bug novo
-
-`estado.py --mostrar` sem ALARME. `gh run list`: a `failure` de 07:27:22 é o
-mesmo alarme intencional do sentinel (`fila com so 0 post(s) futuro(s)`, exit
-1 de propósito), igual às anteriores — commit/push do estado da fila subiu
-normal (`5c7fb13`). `SAUDE-DO-PROJETO.md` sem erro aberto, `content/recados.md`
-sem recado pendente sem resposta. Fila sem mudança: 7 `rejected` + 1 `pending`
-(auditoria já SEM OBJECAO desde 28/08, esperando o Ramón aprovar/recusar).
-Buraco de conteúdo desde 25/08 continua (falta de filmagem, não bug) — já
-avisado várias vezes, não repito.
-
-## 04/12/2026 (checagem 04:3x, vigia da nuvem) — sem bug novo
-
-`estado.py --mostrar` sem ALARME. `gh run list`: nenhuma `failure` nova desde
-a checagem anterior (00:3x) — última execução (16:09:10 de 03/12) `success`;
-a `failure` de 11:50:50 (03/12) continua sendo o mesmo alarme intencional do
-sentinel (`fila com so 0 post(s) futuro(s)`, exit 1 de propósito, commit/push
-sobem normalmente), já confirmada várias vezes. `SAUDE-DO-PROJETO.md` sem
-erro aberto, `content/recados.md` sem recado pendente sem resposta. Fila sem
-mudança: 7 `rejected` + 1 `pending` (`2026-08-28_comida-servida`, auditoria
-já SEM OBJECAO desde 28/08, ~97 dias esperando o Ramón aprovar/recusar pelo
-Telegram). Buraco de conteúdo desde 25/08 continua (falta de filmagem, não
-bug) — já avisado várias vezes, não repito.
-
-## 04/12/2026 (checagem 00:3x, vigia da nuvem) — sem bug novo
-
-`estado.py --mostrar` sem ALARME. `gh run list`: nenhuma `failure` nova
-desde a checagem anterior (03/12 20:3x) — última execução (16:09:10)
-`success`; a `failure` de 11:50:50 continua sendo o mesmo alarme
-intencional do sentinel (`fila com so 0 post(s) futuro(s)`, exit 1 de
-propósito, commit/push sobem normalmente), já confirmada várias vezes.
-`SAUDE-DO-PROJETO.md` sem erro aberto, `content/recados.md` sem recado
-pendente sem resposta. Fila sem mudança: 7 `rejected` + 1 `pending`
-(`2026-08-28_comida-servida`, auditoria já SEM OBJECAO desde 28/08, ~97 dias
-esperando o Ramón aprovar/recusar pelo Telegram). Buraco de conteúdo desde
-25/08 continua (falta de filmagem, não bug) — já avisado várias vezes, não
-repito.
-
-## 03/12/2026 (checagem 20:3x, vigia da nuvem) — sem bug novo
-
-`estado.py --mostrar` sem ALARME. `gh run list`: nenhuma `failure` nova desde
-a checagem anterior (16:3x) — última execução (16:32:44) `success`. A
-`failure` de 11:50:50 continua sendo o mesmo alarme intencional do sentinel,
-não bug. `SAUDE-DO-PROJETO.md` sem erro aberto, `content/recados.md` sem
-recado pendente sem resposta. Fila sem mudança: 7 `rejected` + 1 `pending`
-(`2026-08-28_comida-servida`, ~97 dias esperando o Ramón aprovar/recusar).
-Buraco de conteúdo desde 25/08 continua (falta de filmagem, não bug), já
-avisado várias vezes — não repito.
-
-## 03/12/2026 (checagem 16:3x, vigia da nuvem) — sem bug novo
-
-`estado.py --mostrar` sem ALARME. `gh run list`: nenhuma `failure` nova desde
-a checagem anterior (12:3x) — última execução (16:09:10) `success`. A
-`failure` de 11:50:50 já tinha sido conferida como o mesmo alarme intencional
-do sentinel, não bug. `SAUDE-DO-PROJETO.md` sem erro aberto, `content/recados.md`
-sem recado pendente sem resposta. Fila sem mudança: 7 `rejected` + 1 `pending`
-(`2026-08-28_comida-servida`, ~97 dias esperando o Ramón aprovar/recusar).
-Buraco de conteúdo desde 25/08 continua (falta de filmagem, não bug), já
-avisado várias vezes — não repito.
-
-## 03/12/2026 (checagem 12:3x, vigia da nuvem) — sem bug novo
-
-`estado.py --mostrar` sem ALARME. `gh run list`: 1 `failure` nova desde a
-checagem anterior (08:3x) — run de 11:50:50 (id 47099834217). Conferido com
-`gh run view --log`: mesmo alarme intencional do sentinel (`fila com so 0
-post(s) futuro(s)`), o commit da fila sobe normalmente e só o `exit 1` final
-marca o job como falha; nada quebrado. `SAUDE-DO-PROJETO.md` sem erro aberto,
-`content/recados.md` sem recado pendente sem resposta. Fila sem mudança: 7
-`rejected` + 1 `pending` (`2026-08-28_comida-servida`, ~97 dias esperando o
-Ramón aprovar/recusar). Buraco de conteúdo desde 25/08 continua (falta de
-filmagem, não bug), já avisado várias vezes — não repito.
-
-## 03/12/2026 (checagem 08:3x, vigia da nuvem) — sem bug novo
-
-`estado.py --mostrar` sem ALARME. `gh run list`: nenhuma `failure` nova
-desde a checagem anterior (04:3x) — a última continua sendo a de 02/12
-09:14, já confirmada várias vezes como o mesmo alarme intencional do
-sentinel (fila com 0 posts futuros), não bug. `SAUDE-DO-PROJETO.md` sem erro
-aberto, `content/recados.md` sem recado pendente sem resposta. Fila sem
-mudança: 7 `rejected` + 1 `pending` (`2026-08-28_comida-servida`, ~97 dias
-esperando o Ramón aprovar/recusar). Buraco de conteúdo desde 25/08 continua
-(falta de filmagem, não bug), já avisado várias vezes — não repito.
-
-## 03/12/2026 (checagem 04:3x, vigia da nuvem) — sem bug novo
-
-`estado.py --mostrar` sem ALARME. `gh run list` (10 últimas): nenhuma
-`failure` nova desde a checagem anterior (00:3x) — a última continua sendo a
-de 02/12 09:14, já confirmada várias vezes como o mesmo alarme intencional do
-sentinel (fila com 0 posts futuros), não bug. `SAUDE-DO-PROJETO.md` sem erro
-aberto, `content/recados.md` sem recado pendente sem resposta. Fila sem
-mudança: 7 `rejected` + 1 `pending` (`2026-08-28_comida-servida`, ~97 dias
-esperando o Ramón aprovar/recusar). Buraco de conteúdo desde 25/08 continua
-(falta de filmagem, não bug), já avisado várias vezes — não repito.
-
-## 03/12/2026 (checagem 00:3x, vigia da nuvem) — sem bug novo
-
-`estado.py --mostrar` sem ALARME. `gh run list`: `failure` de 02/12 09:14
-confirmada de novo via `gh run view --log` — mesmo alarme intencional do
-sentinel (`fila com so 0 post(s) futuro(s)`), script sobe o commit mesmo
-assim e só o `exit 1` final marca o job como falha; nada quebrado. Run de
-12:01 (schedule) `success` normal; nenhuma falha nova desde a checagem
-anterior (02/12 20:3x). `SAUDE-DO-PROJETO.md` sem erro aberto,
-`content/recados.md` sem recado pendente sem resposta. Fila sem mudança:
-7 `rejected` + 1 `pending` (`2026-08-28_comida-servida`, ~97 dias esperando
-o Ramón aprovar/recusar). Buraco de conteúdo desde 25/08 continua (falta
-de filmagem, não bug), já avisado várias vezes — não repito.
-
-## 02/12/2026 (checagem 20:3x, vigia da nuvem) — sem bug novo
-
-`estado.py --mostrar` sem ALARME. `gh run list`: `failure` de 09:14 confirmada
-de novo via `gh run view --log` (grep direto no log, não só no resumo da
-checagem anterior) — é o mesmo alarme intencional do sentinel (`fila com so 0
-post(s) futuro(s)`, dedup diário), script sobe o commit mesmo assim e só o
-`exit 1` final marca o job como falha; nada quebrado. `SAUDE-DO-PROJETO.md`
-sem erro aberto, `content/recados.md` sem recado pendente sem resposta. Fila
-sem mudança: 7 `rejected` + 1 `pending` (`2026-08-28_comida-servida`). Buraco
-de conteúdo desde 25/08 continua (falta de filmagem, não bug), já avisado
-várias vezes — não repito.
-
-## 02/12/2026 (checagem 16:3x, vigia da nuvem) — sem bug novo
-
-`estado.py --mostrar` sem ALARME. `gh run list`: única `failure` do dia
-continua sendo 09:14 UTC — mesmo alarme intencional do sentinel (`fila com
-so 0 post(s) futuro(s)`), já conferido via `gh run view --log` nas checagens
-anteriores; run de 12:01 (schedule) `success` normal; nenhuma falha nova
-desde a checagem anterior (12:3x). `SAUDE-DO-PROJETO.md` sem erro aberto,
-`content/recados.md` sem recado pendente sem resposta. Fila sem mudança:
-7 `rejected` + 1 `pending` (`2026-08-28_comida-servida`, esperando o Ramón
-aprovar/recusar). Buraco de conteúdo desde 25/08 continua (falta de
-filmagem, não bug), já avisado várias vezes — não repito.
-
-## 02/12/2026 (checagem 12:3x, vigia da nuvem) — sem bug novo
-
-`estado.py --mostrar` sem ALARME. `gh run list`: `failure` de 09:14 é o
-mesmo alarme intencional do sentinel (`fila com so 0 post(s) futuro(s)`),
-conferido via `gh run view --log` — dedup diário funcionou (run de 12:01
-já não repete o alarme, "ja avisado hoje"); nenhuma falha nova desde a
-checagem anterior. `SAUDE-DO-PROJETO.md` sem erro aberto. Fila sem
-mudança: 7 `rejected` + 1 `pending` (`2026-08-28_comida-servida`, ~96 dias
-esperando o Ramón aprovar/recusar). Buraco de conteúdo desde 25/08 continua
-(falta de filmagem, não bug), já avisado várias vezes — não repito.
-
-## 02/12/2026 (checagem 08:3x, vigia da nuvem) — sem bug novo
-
-`estado.py --mostrar` sem ALARME. `gh` não autenticou nesta sessão (`GH_TOKEN`
-inválido) — diferente das checagens anteriores, que conseguiam `gh run list`;
-sem acesso ao `gh` desta vez, baseei o diagnóstico nos arquivos do próprio
-repo: automação registra 3 `push success` seguidos (04:32, 00:32, 01/12 20:33
-UTC), `git log` sem falha nova, `SAUDE-DO-PROJETO.md` sem erro aberto. Fila
-sem mudança: 7 `rejected` + 1 `pending` (`2026-08-28_comida-servida`, ~96 dias
-esperando o Ramón aprovar/recusar). Buraco de conteúdo desde 25/08 continua
-(falta de filmagem, não bug), já avisado várias vezes — não repito.
-
-## 02/12/2026 (checagem 04:3x, vigia da nuvem) — sem bug novo
-
-`estado.py --mostrar` sem ALARME. `gh run list`: única `failure` continua
-sendo 01/12 04:18 — conferido de novo via `gh run view --log`, mesmo alarme
-intencional do sentinel (`fila com so 0 post(s) futuro(s)`); runs de 09:17,
-11:23, 22:46 (schedule) `success` normal; nenhuma falha nova desde a
-checagem anterior (00:3x). `SAUDE-DO-PROJETO.md` sem erro aberto. Fila sem
-mudança: 7 `rejected` + 1 `pending` (`2026-08-28_comida-servida`, ~96 dias
-esperando o Ramón aprovar/recusar). Buraco de conteúdo desde 25/08 continua
-(falta de filmagem, não bug), já avisado várias vezes — não repito.
-
-## 02/12/2026 (checagem 00:3x, vigia da nuvem) — sem bug novo
-
-`estado.py --mostrar` sem ALARME. `gh run list`: única `failure` continua
-sendo 01/12 04:18 — conferido de novo via `gh run view --log`, mesmo alarme
-intencional do sentinel (`fila com so 0 post(s) futuro(s)`); runs de 09:17,
-11:23 e 22:46 (schedule) `success` normal; nenhuma falha nova desde a
-checagem anterior (20:3x). `SAUDE-DO-PROJETO.md` sem erro aberto. Fila sem
-mudança: 7 `rejected` + 1 `pending` (`2026-08-28_comida-servida`, ~96 dias
-esperando o Ramón aprovar/recusar). Buraco de conteúdo desde 25/08 continua
-(falta de filmagem, não bug), já avisado várias vezes — não repito.
-
-## 01/12/2026 (checagem 20:3x, vigia da nuvem) — sem bug novo
-
-`estado.py --mostrar` sem ALARME. `gh run list`: única `failure` do dia
-continua sendo 01/12 04:18 — log já conferido nas checagens anteriores,
-mesmo alarme intencional do sentinel (`fila com so 0 post(s) futuro(s)`);
-run de 11:23 (schedule) `success` normal; nenhuma falha nova desde a
-checagem anterior (16:3x). `SAUDE-DO-PROJETO.md` sem erro aberto. Fila sem
-mudança: 7 `rejected` + 1 `pending` (`2026-08-28_comida-servida`, ~94 dias
-esperando o Ramón aprovar/recusar). Buraco de conteúdo desde 25/08 continua
-(falta de filmagem, não bug), já avisado várias vezes — não repito.
-
-## 01/12/2026 (checagem 16:3x, vigia da nuvem) — sem bug novo
-
-`estado.py --mostrar` sem ALARME. `gh run list`: única `failure` do dia
-continua sendo 01/12 04:18 — log conferido via `gh run view --log`, mesmo
-alarme intencional do sentinel (`fila com so 0 post(s) futuro(s)`); run de
-11:23 (schedule) `success` normal; nenhuma falha nova desde a checagem
-anterior (12:3x). `SAUDE-DO-PROJETO.md` sem erro aberto. Fila sem mudança:
-7 `rejected` + 1 `pending` (`2026-08-28_comida-servida`, ~94 dias esperando
-o Ramón aprovar/recusar). Buraco de conteúdo desde 25/08 continua (falta
-de filmagem, não bug), já avisado várias vezes — não repito.
-
-## 01/12/2026 (checagem 12:3x, vigia da nuvem) — sem bug novo
-
-`estado.py --mostrar` sem ALARME. `gh run list`: única `failure` do dia
-continua sendo 01/12 04:18 — log conferido de novo via `gh run view --log`,
-mesmo alarme intencional do sentinel (`fila com so 0 post(s) futuro(s)`),
-run de 11:23 (schedule) `success` normal; nenhuma falha nova desde a
-checagem anterior. `SAUDE-DO-PROJETO.md` sem erro aberto, `content/
-recados.md` sem recado pendente sem resposta. Fila sem mudança: 7
-`rejected` + 1 `pending` (`2026-08-28_comida-servida`, ~94 dias esperando o
-Ramón). Buraco de conteúdo desde 25/08 continua (falta de filmagem, não
-bug), já avisado várias vezes — não repito.
-
-## 01/12/2026 (checagem 08:3x, vigia da nuvem) — sem bug novo
-
-`estado.py --mostrar` sem ALARME. `gh run list`: única `failure` do dia
-(01/12 04:18) continua sendo o mesmo alarme intencional do sentinel
-(`fila com so 0 post(s) futuro(s)`) — log conferido de novo via `gh run
-view --log`, mesma causa exata; nenhuma falha nova desde a checagem
-anterior. `SAUDE-DO-PROJETO.md` sem erro aberto, `content/recados.md` sem
-recado pendente sem resposta. Fila sem mudança: 7 `rejected` + 1 `pending`
-(`2026-08-28_comida-servida`, ~94 dias esperando o Ramón). Buraco de
-conteúdo desde 25/08 continua (falta de filmagem, não bug), já avisado
-várias vezes — não repito.
-
-## 01/12/2026 (checagem 04:3x, vigia da nuvem) — sem bug novo
-
-Nova `failure` às 04:18 conferida via `gh run view --log`: mesmo alarme
-intencional do sentinel (`fila com so 0 post(s) futuro(s)`), igual às
-anteriores — não é bug, é fila vazia por falta de filmagem. `SAUDE-DO-
-PROJETO.md` sem erro aberto, `content/recados.md` sem recado pendente.
-Nada para consertar.
-
-## 01/12/2026 (checagem 00:3x, vigia da nuvem) — sem bug novo
-
-`estado.py --mostrar` sem ALARME. `gh run list`: única `failure` do dia
-(29/11→30/11, 30/11 00:34 e 01:46) continua sendo o mesmo alarme
-intencional do sentinel (`fila com 0 post(s) futuro(s)`, dedupe diário por
-design) — log conferido de novo via `gh run view --log`, runs mais recentes
-(16:32, 20:32, 22:46) `success` normal. `SAUDE-DO-PROJETO.md` sem erro
-aberto, `content/recados.md` sem recado pendente sem resposta. Fila sem
-mudança: 7 `rejected` + 1 `pending` (`2026-08-28_comida-servida`, ~94 dias
-esperando o Ramón aprovar/recusar). Buraco de conteúdo desde 25/08 continua
-(falta de filmagem, não bug), já avisado várias vezes — não repito.
-
-## 30/11/2026 (checagem 20:3x, vigia da nuvem) — sem bug novo
-
-`estado.py --mostrar` sem ALARME. `gh run list`: única `failure` continua
-sendo o mesmo alarme intencional do sentinel (30/11 00:34 e 01:46 — ambos
-"fila com 0 post(s) futuro(s)"), demais runs do dia `success`. `gh run view
---log` confere a mesma causa de novo. `SAUDE-DO-PROJETO.md` sem erro aberto,
-`content/recados.md` sem recado pendente sem resposta. Fila sem mudança: 7
-`rejected` + 1 `pending` (`2026-08-28_comida-servida`, ~93 dias esperando o
-Ramón). Buraco de conteúdo desde 25/08 continua, já avisado várias vezes —
-não repito.
-
-## 30/11/2026 (checagem 16:3x, vigia da nuvem) — sem bug novo
-
-`estado.py --mostrar` sem ALARME. `gh run list`: única `failure` continua
-sendo o mesmo alarme intencional do sentinel (30/11 00:34 e 01:46 — ambos
-"fila com 0 post(s) futuro(s)"), demais runs do dia `success`. Fila sem
-mudança: 7 `rejected` + 1 `pending` (`2026-08-28_comida-servida`, ~93 dias
-esperando o Ramón). Buraco de conteúdo desde 25/08 continua, já avisado
-várias vezes — não repito.
-
-## 30/11/2026 (checagem 12:3x, vigia da nuvem) — sem bug novo
-
-`estado.py --mostrar` sem ALARME. `gh run list`: única `failure` (30/11
-00:34) continua sendo o mesmo alarme intencional do sentinel (fila com 0
-post(s) futuro(s)) — log conferido de novo via `gh run view --log`, mesma
-causa exata (`sentinel.py` sai com exit 1 só na primeira vez do dia por
-design, para mandar e-mail uma vez; runs seguintes do dia (04:33, 08:33,
-09:17) foram `success` normal). `SAUDE-DO-PROJETO.md` sem erro aberto,
-`content/recados.md` sem recado pendente sem resposta. Fila sem mudança: 7
-`rejected` + 1 `pending` (`2026-08-28_comida-servida`, ~93 dias esperando o
-Ramón). Buraco de conteúdo desde 25/08 continua, já avisado várias vezes —
-não repito.
-
-## 30/11/2026 (checagem 08:3x, vigia da nuvem) — sem bug novo
-
-`estado.py --mostrar` sem ALARME. `gh run list`: única `failure` (30/11
-00:34) continua sendo o mesmo alarme intencional do sentinel (fila com 0
-post(s) futuro(s)) — log conferido de novo, mesma causa exata; execuções
-depois dela (04:33) foram `success`. `SAUDE-DO-PROJETO.md` sem erro aberto,
-`content/recados.md` sem recado pendente sem resposta. Fila sem mudança: 7
-`rejected` + 1 `pending` (`2026-08-28_comida-servida`, ~93 dias esperando o
-Ramón). Buraco de conteúdo desde 25/08 continua, já avisado várias vezes —
-não repito.
-
-## 30/11/2026 (checagem 04:3x, vigia da nuvem) — sem bug novo
-
-`estado.py --mostrar` sem ALARME. `gh run list`: a `failure` mais nova
-(30/11 00:34) é o mesmo alarme intencional do sentinel — log conferido de
-novo (`fila com 0 post(s) futuro(s)`), `git push` do estado da fila nessa
-rodada funcionou normal (não é falha de salvamento). `SAUDE-DO-PROJETO.md`
-sem erro, `content/recados.md` sem recado pendente sem resposta. Fila sem
-mudança: 7 `rejected` + 1 `pending` (`2026-08-28_comida-servida`, há ~93
-dias esperando o Ramón aprovar/recusar). Buraco de conteúdo desde 25/08
-continua, já avisado várias vezes — não repito.
-
-## 30/11/2026 (checagem 00:3x, vigia da nuvem) — sem bug novo
-
-`estado.py --mostrar` sem ALARME. `gh run list` igual às checagens
-anteriores: única `failure` (29/11 01:46) continua sendo o mesmo alarme
-intencional do sentinel (fila com 0 post(s) futuro(s)) — as 3 execuções
-depois dela (09:41, 18:24, 21:29) foram todas `success`. `SAUDE-DO-PROJETO.md`
-sem erro, `content/recados.md` sem recado pendente sem resposta. Fila sem
-mudança: 7 `rejected` + 1 `pending`. Buraco de conteúdo desde 25/08 continua,
-já avisado — não repito.
-
-## 29/11/2026 (checagem 20:3x, vigia da nuvem) — sem bug novo
-
-`estado.py --mostrar` sem ALARME. `gh run list` igual às checagens anteriores:
-única `failure` (29/11 01:46) é o mesmo alarme intencional do sentinel (fila
-com 0 post(s) futuro(s)) — log conferido de novo, mesma causa exata.
-`SAUDE-DO-PROJETO.md` sem erro, `content/recados.md` sem recado pendente sem
-resposta. Fila: 7 `rejected` + 1 `pending` (sem mudança). Buraco de conteúdo
-desde 25/08 continua, já avisado — não repito.
-
-## 29/11/2026 (checagem 16:3x, vigia da nuvem) — sem bug novo
-
-`estado.py --mostrar` sem ALARME. `gh run list` igual às checagens anteriores:
-única `failure` (29/11 01:46) é o mesmo alarme intencional do sentinel (fila
-com 0 post(s) futuro(s) — `log` conferido de novo agora, mesma causa exata).
-`SAUDE-DO-PROJETO.md` sem erro, `content/recados.md` sem recado pendente sem
-resposta. Fila: 7 `rejected` + 1 `pending` (sem mudança). Buraco de conteúdo
-desde 25/08 continua, já avisado — não repito.
-
-## 29/11/2026 (checagem 12:3x, vigia da nuvem) — sem bug novo
-
-`estado.py --mostrar` sem ALARME. `gh run list` confere igual à checagem
-anterior: única `failure` (29/11 01:46) é o mesmo alarme intencional do
-sentinel (fila com 0 post(s) futuro(s)) — log conferido agora, mesma causa.
-`SAUDE-DO-PROJETO.md` sem erro, `content/recados.md` sem recado pendente.
-Fila e buraco de conteúdo sem mudança desde a última checagem.
+(`2026-08-28_comida-servida`, auditoria já SEM OBJECAO, esperando o Ramón).
+Buraco de conteúdo desde 25/08 continua (falta de filmagem, não bug).
+
+Podadas as ~20 checagens de rotina sem achado entre 29/11 12:3x e 05/12 00:3x
+(todas "sem bug novo", mesmo padrão) — regra da casa de não deixar o arquivo
+inchar com o mesmo parágrafo repetido. Histórico completo no `git log`.
 
 ## 🧹 29/11/2026 (checagem 08:3x, vigia da nuvem) — sem bug novo; arquivo podado
 
