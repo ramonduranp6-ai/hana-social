@@ -1,6 +1,6 @@
 # ESTADO ATUAL — Hana Social
 
-Gerado automaticamente por `studio/estado.py` em 05/12/2026 04:32. **Não editar à mão** — para registrar
+Gerado automaticamente por `studio/estado.py` em 05/12/2026 08:32. **Não editar à mão** — para registrar
 decisões, use `DECISOES.md`.
 
 ## Fila (o que ainda vai ao ar)
@@ -26,9 +26,9 @@ decisões, use `DECISOES.md`.
 ## Automação
 Últimas execuções do publicador no GitHub:
 ```
+2026-12-05T04:34:28Z schedule failure
+2026-12-05T04:32:54Z push success
 2026-12-05T00:33:08Z push success
-2026-12-04T23:24:14Z schedule success
-2026-12-04T21:43:17Z schedule success
 ```
 - Vigia local (Agendador do Windows): próxima execução não encontrada
 - Token renovável automático: FALTA criar studio/.token
@@ -104,14 +104,14 @@ estava certo: ela está de costas do começo ao fim.
 
 ## Últimas mudanças no projeto
 ```
+6c7b5be chore: atualiza estado da fila [skip ci]
+41ec933 docs: checagem vigia de erros 05/12 04:3x — sem bug novo; poda de rotina
 a038b5d docs: checagem vigia de erros 05/12 00:3x — sem bug novo
 a8e7bbf chore: atualiza manutenção [skip ci]
 e999a02 chore: atualiza snapshot ESTADO-ATUAL.md [skip ci]
 ac86061 docs: checagem vigia de erros 04/12 20:3x — sem bug novo
 beb0e5c chore: atualiza snapshot ESTADO-ATUAL.md [skip ci]
 628a67c docs: checagem vigia de erros 04/12 16:3x — sem bug novo
-70eff97 docs: checagem vigia de erros 04/12 12:3x — sem bug novo
-893df6a docs: checagem vigia de erros 04/12 08:3x — sem bug novo
 ```
 Alterações não commitadas:
 ```
@@ -122,10 +122,12 @@ M DECISOES.md
 ## Decisões e contexto
 ## Decisões e contexto
 
-## 05/12/2026 (checagem 04:3x, vigia da nuvem) — sem bug novo; poda de rotina
+## 05/12/2026 (checagem 08:3x, vigia da nuvem) — sem bug novo; poda de rotina
 
-`estado.py --mostrar` sem ALARME. `gh run list`: nenhuma `failure` nova desde
-04/12 07:27:22 (alarme intencional do sentinel, fila com 0 post(s) futuro(s)).
+`estado.py --mostrar` sem ALARME. `gh run list`: nova `failure` em 05/12
+04:34:28Z — conferida pelo log (`gh run view 47479374289 --log`): é o mesmo
+alarme intencional do `sentinel.py` ("fila com 0 post(s) futuro(s)"), não um
+bug de código; o push de estado da fila completou normal no mesmo run.
 `SAUDE-DO-PROJETO.md` sem erro aberto, `content/recados.md` sem recado
 pendente sem resposta. Fila sem mudança: 7 `rejected` + 1 `pending`
 (`2026-08-28_comida-servida`, auditoria já SEM OBJECAO, esperando o Ramón).

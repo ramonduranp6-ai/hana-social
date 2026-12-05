@@ -1,9 +1,11 @@
 ## Decisões e contexto
 
-## 05/12/2026 (checagem 04:3x, vigia da nuvem) — sem bug novo; poda de rotina
+## 05/12/2026 (checagem 08:3x, vigia da nuvem) — sem bug novo; poda de rotina
 
-`estado.py --mostrar` sem ALARME. `gh run list`: nenhuma `failure` nova desde
-04/12 07:27:22 (alarme intencional do sentinel, fila com 0 post(s) futuro(s)).
+`estado.py --mostrar` sem ALARME. `gh run list`: nova `failure` em 05/12
+04:34:28Z — conferida pelo log (`gh run view 47479374289 --log`): é o mesmo
+alarme intencional do `sentinel.py` ("fila com 0 post(s) futuro(s)"), não um
+bug de código; o push de estado da fila completou normal no mesmo run.
 `SAUDE-DO-PROJETO.md` sem erro aberto, `content/recados.md` sem recado
 pendente sem resposta. Fila sem mudança: 7 `rejected` + 1 `pending`
 (`2026-08-28_comida-servida`, auditoria já SEM OBJECAO, esperando o Ramón).
