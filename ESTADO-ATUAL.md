@@ -1,6 +1,6 @@
 # ESTADO ATUAL — Hana Social
 
-Gerado automaticamente por `studio/estado.py` em 04/12/2026 20:31. **Não editar à mão** — para registrar
+Gerado automaticamente por `studio/estado.py` em 05/12/2026 00:31. **Não editar à mão** — para registrar
 decisões, use `DECISOES.md`.
 
 ## Fila (o que ainda vai ao ar)
@@ -26,9 +26,9 @@ decisões, use `DECISOES.md`.
 ## Automação
 Últimas execuções do publicador no GitHub:
 ```
-2026-12-04T16:15:37Z schedule success
-2026-12-04T12:33:12Z push success
-2026-12-04T08:33:31Z push success
+2026-12-04T23:24:14Z schedule success
+2026-12-04T21:43:17Z schedule success
+2026-12-04T20:54:06Z schedule success
 ```
 - Vigia local (Agendador do Windows): próxima execução não encontrada
 - Token renovável automático: FALTA criar studio/.token
@@ -104,18 +104,33 @@ estava certo: ela está de costas do começo ao fim.
 
 ## Últimas mudanças no projeto
 ```
+a8e7bbf chore: atualiza manutenção [skip ci]
+e999a02 chore: atualiza snapshot ESTADO-ATUAL.md [skip ci]
+ac86061 docs: checagem vigia de erros 04/12 20:3x — sem bug novo
 beb0e5c chore: atualiza snapshot ESTADO-ATUAL.md [skip ci]
 628a67c docs: checagem vigia de erros 04/12 16:3x — sem bug novo
 70eff97 docs: checagem vigia de erros 04/12 12:3x — sem bug novo
 893df6a docs: checagem vigia de erros 04/12 08:3x — sem bug novo
 5c7fb13 chore: atualiza estado da fila [skip ci]
-5136ed1 docs: checagem vigia de erros 04/12 04:3x — sem bug novo
-27c8ea1 chore: atualiza snapshot ESTADO-ATUAL.md [skip ci]
-2dc8fc8 docs: checagem vigia de erros 04/12 00:3x — sem bug novo
 ```
 
 ## Decisões e contexto
 ## Decisões e contexto
+
+## 04/12/2026 (checagem 20:3x, vigia da nuvem) — sem bug novo
+
+`estado.py --mostrar` sem ALARME. `gh run list`: nenhuma `failure` nova desde
+a checagem anterior (16:3x) — última execução (16:15:37) `success`; a
+`failure` de 07:27:22 continua sendo o mesmo alarme intencional do sentinel
+(`fila com so 0 post(s) futuro(s)`, exit 1 de propósito, commit/push do
+estado da fila sobem normais, confirmado nos logs do run 47289332076; o
+mesmo padrão aparece no run 47099834217 de 03/12 11:50:50).
+`SAUDE-DO-PROJETO.md` sem erro aberto, `content/recados.md` sem recado
+pendente sem resposta. Fila sem mudança: 7 `rejected` + 1 `pending`
+(`2026-08-28_comida-servida`, auditoria já SEM OBJECAO desde 28/08, ~97 dias
+esperando o Ramón aprovar/recusar pelo Telegram). Buraco de conteúdo desde
+25/08 continua (falta de filmagem, não bug) — já avisado várias vezes, não
+repito.
 
 ## 04/12/2026 (checagem 16:3x, vigia da nuvem) — sem bug novo
 
