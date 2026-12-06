@@ -1,6 +1,6 @@
 # ESTADO ATUAL — Hana Social
 
-Gerado automaticamente por `studio/estado.py` em 06/12/2026 04:31. **Não editar à mão** — para registrar
+Gerado automaticamente por `studio/estado.py` em 06/12/2026 08:32. **Não editar à mão** — para registrar
 decisões, use `DECISOES.md`.
 
 ## Fila (o que ainda vai ao ar)
@@ -104,18 +104,45 @@ estava certo: ela está de costas do começo ao fim.
 
 ## Últimas mudanças no projeto
 ```
+05cb3a5 chore: atualiza snapshot ESTADO-ATUAL.md [skip ci]
+0b15621 docs: checagem vigia de erros 06/12 04:3x — sem bug novo
 c040c71 chore: atualiza estado da fila [skip ci]
 d2dd616 docs: checagem vigia de erros 06/12 00:3x — sem bug novo
 0669ddd chore: atualiza estado da fila [skip ci]
 20742b5 chore: atualiza manutenção [skip ci]
 18ae424 chore: atualiza snapshot ESTADO-ATUAL.md [skip ci]
 3c443b6 docs: checagem vigia de erros 05/12 16:3x — sem bug novo
-7628644 chore: atualiza snapshot ESTADO-ATUAL.md [skip ci]
-2969e68 docs: checagem vigia de erros 05/12 08:3x — sem bug novo
+```
+Alterações não commitadas:
+```
+M DECISOES.md
+ M ESTADO-ATUAL.md
 ```
 
 ## Decisões e contexto
 ## Decisões e contexto
+
+## 06/12/2026 (checagem 08:3x, vigia da nuvem) — sem bug novo
+
+`estado.py --mostrar` sem ALARME. `gh run list`: a `failure` de 02:54:11Z
+continua sendo o mesmo alarme intencional do `sentinel.py` (fila com 0
+post(s) futuro(s)); conferido no log (`gh run view 47600549568 --log`) —
+nenhum erro de código, push do estado da fila completou normal no mesmo
+run. `SAUDE-DO-PROJETO.md` sem erro aberto, `content/recados.md` sem
+recado pendente sem resposta. Fila sem mudança: 7 `rejected` + 1 `pending`
+(`2026-08-28_comida-servida`, auditoria já SEM OBJECAO, esperando o Ramón).
+Buraco de conteúdo desde 25/08 continua — já avisado antes, não repito.
+
+## 06/12/2026 (checagem 04:3x, vigia da nuvem) — sem bug novo
+
+`estado.py --mostrar` sem ALARME. `gh run list`: nova `failure` em 06/12
+02:54:11Z — conferida pelo log (`gh run view 47600549568 --log`): é o mesmo
+alarme intencional do `sentinel.py` ("fila com 0 post(s) futuro(s)"), não um
+bug de código; o push de estado da fila completou normal no mesmo run.
+`SAUDE-DO-PROJETO.md` sem erro aberto, `content/recados.md` sem recado
+pendente sem resposta. Fila sem mudança: 7 `rejected` + 1 `pending`
+(`2026-08-28_comida-servida`, auditoria já SEM OBJECAO, esperando o Ramón).
+Buraco de conteúdo desde 25/08 continua — não repito o recado.
 
 ## 06/12/2026 (checagem 00:3x, vigia da nuvem) — sem bug novo
 
