@@ -1,5 +1,17 @@
 ## Decisões e contexto
 
+## 08/12/2026 (checagem 04:3x, vigia da nuvem) — sem bug novo
+
+`estado.py --mostrar` sem ALARME. `gh run list`: a `failure` de 03:14:30Z
+é o mesmo alarme intencional do `sentinel.py` (fila com 0 post(s)
+futuro(s), mínimo saudável 2) — conferido no log (`gh run view
+47977239654 --log`), nenhum erro de código, push do estado da fila
+completou normal (tentativa 1). `SAUDE-DO-PROJETO.md` sem erro aberto,
+`content/recados.md` sem recado pendente sem resposta. Fila sem
+mudança: 7 `rejected` + 1 `pending` (`2026-08-28_comida-servida`,
+auditoria já SEM OBJECAO, esperando o Ramón). Buraco de conteúdo desde
+25/08 continua — já avisado antes, não repito.
+
 ## 08/12/2026 (checagem 00:3x, vigia da nuvem) — sem bug novo
 
 `estado.py --mostrar` sem ALARME. `gh run list`: só `success` desde a
