@@ -1,5 +1,17 @@
 ## Decisões e contexto
 
+## 08/12/2026 (checagem 16:3x, vigia da nuvem) — sem bug novo
+
+`estado.py --mostrar` sem ALARME. `gh run list`: só `success` desde a
+checagem anterior (09:14:48Z); a `failure` de 03:14:30Z é a mesma de
+sempre — `gh run view 47977239654 --log` mostra push rejeitado na
+tentativa 1 (corrida com outro commit) e sucesso logo depois, sem erro
+de código. `SAUDE-DO-PROJETO.md` sem erro aberto, `content/recados.md`
+sem recado pendente sem resposta. Fila sem mudança: 7 `rejected` + 1
+`pending` (`2026-08-28_comida-servida`, auditoria já SEM OBJECAO,
+esperando o Ramón). Buraco de conteúdo desde 25/08 continua — já
+avisado antes, não repito.
+
 ## 08/12/2026 (checagem 08:3x, vigia da nuvem) — sem bug novo
 
 `estado.py --mostrar` sem ALARME. `gh run list`: a `failure` de

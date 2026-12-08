@@ -1,6 +1,6 @@
 # ESTADO ATUAL — Hana Social
 
-Gerado automaticamente por `studio/estado.py` em 08/12/2026 12:31. **Não editar à mão** — para registrar
+Gerado automaticamente por `studio/estado.py` em 08/12/2026 16:32. **Não editar à mão** — para registrar
 decisões, use `DECISOES.md`.
 
 ## Fila (o que ainda vai ao ar)
@@ -104,6 +104,7 @@ estava certo: ela está de costas do começo ao fim.
 
 ## Últimas mudanças no projeto
 ```
+0b9b7e3 chore: atualiza snapshot ESTADO-ATUAL.md [skip ci]
 b57a690 docs: checagem 08/12 08:3x — mesmo alarme intencional de fila vazia, sem bug novo
 253058a chore: atualiza snapshot ESTADO-ATUAL.md [skip ci]
 a7cff03 docs: checagem vigia de erros 08/12 04:3x — sem bug novo
@@ -111,11 +112,27 @@ a08fcee chore: atualiza estado da fila [skip ci]
 3a1a3a2 chore: atualiza manutenção [skip ci]
 d7654db docs: checagem vigia de erros 08/12 00:3x — sem bug novo
 b8e3001 docs: checagem vigia de erros 07/12 20:3x — sem bug novo
-5ae0913 docs: checagem vigia de erros 07/12 16:3x — sem bug novo
+```
+Alterações não commitadas:
+```
+M DECISOES.md
+ M ESTADO-ATUAL.md
 ```
 
 ## Decisões e contexto
 ## Decisões e contexto
+
+## 08/12/2026 (checagem 16:3x, vigia da nuvem) — sem bug novo
+
+`estado.py --mostrar` sem ALARME. `gh run list`: só `success` desde a
+checagem anterior (09:14:48Z); a `failure` de 03:14:30Z é a mesma de
+sempre — `gh run view 47977239654 --log` mostra push rejeitado na
+tentativa 1 (corrida com outro commit) e sucesso logo depois, sem erro
+de código. `SAUDE-DO-PROJETO.md` sem erro aberto, `content/recados.md`
+sem recado pendente sem resposta. Fila sem mudança: 7 `rejected` + 1
+`pending` (`2026-08-28_comida-servida`, auditoria já SEM OBJECAO,
+esperando o Ramón). Buraco de conteúdo desde 25/08 continua — já
+avisado antes, não repito.
 
 ## 08/12/2026 (checagem 08:3x, vigia da nuvem) — sem bug novo
 
