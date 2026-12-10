@@ -1,5 +1,15 @@
 ## Decisões e contexto
 
+## 10/12/2026 (checagem 08:3x, vigia da nuvem) — sem bug novo
+
+`estado.py --mostrar` sem ALARME. `gh run list`: nova `failure` em
+10/12 04:46:40Z — log conferido com `gh run view --log`: é o mesmo
+alarme intencional do `sentinel.py` (fila com 0 post(s) futuro(s),
+mínimo saudável 2), não bug de código. `SAUDE-DO-PROJETO.md` sem
+erro aberto, `content/recados.md` sem recado pendente sem resposta.
+Fila sem mudança: 7 `rejected` + 1 `pending`. Buraco de conteúdo
+continua — já avisado antes, não repito.
+
 ## 10/12/2026 (checagem 04:3x, vigia da nuvem) — sem bug novo
 
 `estado.py --mostrar` sem ALARME. `gh run list`: única `failure`
