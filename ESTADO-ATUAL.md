@@ -1,6 +1,6 @@
 # ESTADO ATUAL — Hana Social
 
-Gerado automaticamente por `studio/estado.py` em 11/12/2026 12:31. **Não editar à mão** — para registrar
+Gerado automaticamente por `studio/estado.py` em 11/12/2026 16:32. **Não editar à mão** — para registrar
 decisões, use `DECISOES.md`.
 
 ## Fila (o que ainda vai ao ar)
@@ -104,6 +104,7 @@ estava certo: ela está de costas do começo ao fim.
 
 ## Últimas mudanças no projeto
 ```
+9e3d843 chore: atualiza snapshot ESTADO-ATUAL.md [skip ci]
 a16219d docs: checagem vigia 08:3x (11/12) - sem bug novo
 1d9f92a chore: atualiza manutenção [skip ci]
 a2c5f37 docs: checagem vigia 04:3x (11/12) - sem bug novo; poda de rotina
@@ -111,11 +112,28 @@ bdcdb2b chore: atualiza estado da fila [skip ci]
 08b61cc docs: checagem vigia 00:3x (11/12) - sem bug novo
 f037fd1 chore: atualiza snapshot ESTADO-ATUAL.md [skip ci]
 ebb4e0f chore: atualiza snapshot ESTADO-ATUAL.md [skip ci]
-19f57de docs: checagem vigia 16:3x (10/12) - sem bug novo
+```
+Alterações não commitadas:
+```
+M DECISOES.md
 ```
 
 ## Decisões e contexto
 ## Decisões e contexto
+
+## 11/12/2026 (checagem 16:3x, vigia da nuvem) — sem bug novo
+
+`estado.py --mostrar` sem ALARME. `gh run list`: `failure` em 02:58:09Z e
+`success` em 06:51:02Z, ambas conferidas pelo log (`gh run view --log`): o
+mesmo alarme intencional do `sentinel.py` ("fila com 0 post(s) futuro(s)",
+dedupe diário — o próprio sentinel registrou "já avisado hoje, não repete o
+alarme"), não bug; push do estado da fila completou normal nas duas. HEAD
+local estava detached numa commit velha (clone raso desta sessão) — resolvido
+com checkout/fast-forward em `main`, sem perda de commit.
+`SAUDE-DO-PROJETO.md` sem erro aberto, `content/recados.md` sem recado
+pendente sem resposta. Fila sem mudança: 7 `rejected` + 1 `pending`
+(`2026-08-28_comida-servida`, esperando o Ramón). Buraco de conteúdo desde
+25/08 continua, já avisado antes, não repito.
 
 ## 11/12/2026 (checagem 08:3x, vigia da nuvem) — sem bug novo
 
