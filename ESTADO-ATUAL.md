@@ -1,6 +1,6 @@
 # ESTADO ATUAL — Hana Social
 
-Gerado automaticamente por `studio/estado.py` em 11/12/2026 04:34. **Não editar à mão** — para registrar
+Gerado automaticamente por `studio/estado.py` em 11/12/2026 08:32. **Não editar à mão** — para registrar
 decisões, use `DECISOES.md`.
 
 ## Fila (o que ainda vai ao ar)
@@ -26,9 +26,9 @@ decisões, use `DECISOES.md`.
 ## Automação
 Últimas execuções do publicador no GitHub:
 ```
-2026-12-11T02:58:09Z schedule failure
-2026-12-11T00:32:16Z push success
-2026-12-10T16:32:17Z push success
+2026-12-11T06:51:02Z schedule success
+2026-12-11T05:54:11Z schedule success
+2026-12-11T04:34:19Z push success
 ```
 - Vigia local (Agendador do Windows): próxima execução não encontrada
 - Token renovável automático: FALTA criar studio/.token
@@ -104,22 +104,32 @@ estava certo: ela está de costas do começo ao fim.
 
 ## Últimas mudanças no projeto
 ```
+1d9f92a chore: atualiza manutenção [skip ci]
+a2c5f37 docs: checagem vigia 04:3x (11/12) - sem bug novo; poda de rotina
 bdcdb2b chore: atualiza estado da fila [skip ci]
 08b61cc docs: checagem vigia 00:3x (11/12) - sem bug novo
 f037fd1 chore: atualiza snapshot ESTADO-ATUAL.md [skip ci]
 ebb4e0f chore: atualiza snapshot ESTADO-ATUAL.md [skip ci]
 19f57de docs: checagem vigia 16:3x (10/12) - sem bug novo
 c89f692 docs: checagem vigia 12:3x (10/12) - sem bug novo
-424478f docs: checagem vigia 08:3x (10/12) - sem bug novo
-94c6ae4 chore: atualiza estado da fila [skip ci]
 ```
 Alterações não commitadas:
 ```
 M DECISOES.md
+ M ESTADO-ATUAL.md
 ```
 
 ## Decisões e contexto
 ## Decisões e contexto
+
+## 11/12/2026 (checagem 08:3x, vigia da nuvem) — sem bug novo
+
+`estado.py --mostrar` sem ALARME. `gh run list`: a `failure` de 02:58:09Z
+conferida pelo log (`gh run view 48702234348 --log`) é o mesmo alarme
+intencional do `sentinel.py` ("fila com 0 post(s) futuro(s)"), não bug;
+push do estado da fila completou normal. Fila sem mudança: 7 `rejected` +
+1 `pending` (`2026-08-28_comida-servida`, esperando o Ramón). Buraco de
+conteúdo desde 25/08 continua, já avisado antes, não repito.
 
 ## 11/12/2026 (checagem 04:3x, vigia da nuvem) — sem bug novo
 
