@@ -1,5 +1,17 @@
 ## Decisões e contexto
 
+## 12/12/2026 (checagem 16:3x, vigia da nuvem) — sem bug novo
+
+`estado.py --mostrar` sem ALARME. `gh run list`: `failure` em 06:49:11Z
+conferida pelo log (`gh run view 48943593014 --log`) — mesmo alarme
+intencional do `sentinel.py` ("fila com so 0 post(s) futuro(s)"), não bug;
+push do estado da fila completou normal (tentativa 1). `content/recados.md`
+sem recado pendente sem resposta. Fila sem mudança: 7 `rejected` + 1
+`pending` (`2026-08-28_comida-servida`). Buraco de conteúdo desde 25/08
+continua, já avisado antes, não repito. HEAD local estava detached de novo
+(mesmo clone raso de sempre) — resolvido com `checkout -B main origin/main`,
+sem perda de commit.
+
 ## 12/12/2026 (checagem 08:4x, vigia da nuvem) — sem bug novo
 
 `estado.py --mostrar` sem ALARME. `gh run list`: `failure` em 06:49:11Z
