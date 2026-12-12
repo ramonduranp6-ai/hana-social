@@ -1,6 +1,6 @@
 # ESTADO ATUAL — Hana Social
 
-Gerado automaticamente por `studio/estado.py` em 12/12/2026 04:32. **Não editar à mão** — para registrar
+Gerado automaticamente por `studio/estado.py` em 12/12/2026 08:32. **Não editar à mão** — para registrar
 decisões, use `DECISOES.md`.
 
 ## Fila (o que ainda vai ao ar)
@@ -26,9 +26,9 @@ decisões, use `DECISOES.md`.
 ## Automação
 Últimas execuções do publicador no GitHub:
 ```
-2026-12-11T19:04:57Z schedule success
-2026-12-11T16:32:50Z push success
-2026-12-11T08:33:06Z push success
+2026-12-12T06:49:11Z schedule failure
+2026-12-12T05:53:54Z schedule success
+2026-12-12T04:32:51Z push success
 ```
 - Vigia local (Agendador do Windows): próxima execução não encontrada
 - Token renovável automático: FALTA criar studio/.token
@@ -104,23 +104,32 @@ estava certo: ela está de costas do começo ao fim.
 
 ## Últimas mudanças no projeto
 ```
+471102d docs: checagem vigia 08:4x (12/12) - sem bug novo
+32a8468 chore: atualiza estado da fila [skip ci]
+0892c23 chore: atualiza manutenção [skip ci]
+8e669b6 docs: checagem vigia 04:3x (12/12) - sem bug novo
 2cb4aeb chore: atualiza snapshot ESTADO-ATUAL.md [skip ci]
 7076c6a chore: atualiza snapshot ESTADO-ATUAL.md [skip ci]
 ee3c21a chore: atualiza estado da fila [skip ci]
 25f8a13 docs: checagem vigia 16:3x (11/12) - sem bug novo; HEAD detached corrigido
-9e3d843 chore: atualiza snapshot ESTADO-ATUAL.md [skip ci]
-a16219d docs: checagem vigia 08:3x (11/12) - sem bug novo
-1d9f92a chore: atualiza manutenção [skip ci]
-a2c5f37 docs: checagem vigia 04:3x (11/12) - sem bug novo; poda de rotina
 ```
 Alterações não commitadas:
 ```
-M DECISOES.md
- M ESTADO-ATUAL.md
+M ESTADO-ATUAL.md
 ```
 
 ## Decisões e contexto
 ## Decisões e contexto
+
+## 12/12/2026 (checagem 08:4x, vigia da nuvem) — sem bug novo
+
+`estado.py --mostrar` sem ALARME. `gh run list`: `failure` em 06:49:11Z
+conferida pelo log (`gh run view 48943593014 --log`) — mesmo alarme
+intencional do `sentinel.py` ("fila com so 0 post(s) futuro(s)"), não bug;
+push do estado da fila completou normal. `SAUDE-DO-PROJETO.md` sem erro
+aberto, `content/recados.md` sem recado pendente sem resposta. Fila sem
+mudança: 7 `rejected` + 1 `pending`. Buraco de conteúdo desde 25/08 continua,
+já avisado antes, não repito.
 
 ## 12/12/2026 (checagem 04:3x, vigia da nuvem) — sem bug novo
 
