@@ -1,6 +1,6 @@
 # ESTADO ATUAL — Hana Social
 
-Gerado automaticamente por `studio/estado.py` em 11/12/2026 20:31. **Não editar à mão** — para registrar
+Gerado automaticamente por `studio/estado.py` em 12/12/2026 00:32. **Não editar à mão** — para registrar
 decisões, use `DECISOES.md`.
 
 ## Fila (o que ainda vai ao ar)
@@ -104,6 +104,7 @@ estava certo: ela está de costas do começo ao fim.
 
 ## Últimas mudanças no projeto
 ```
+7076c6a chore: atualiza snapshot ESTADO-ATUAL.md [skip ci]
 ee3c21a chore: atualiza estado da fila [skip ci]
 25f8a13 docs: checagem vigia 16:3x (11/12) - sem bug novo; HEAD detached corrigido
 9e3d843 chore: atualiza snapshot ESTADO-ATUAL.md [skip ci]
@@ -111,7 +112,6 @@ a16219d docs: checagem vigia 08:3x (11/12) - sem bug novo
 1d9f92a chore: atualiza manutenção [skip ci]
 a2c5f37 docs: checagem vigia 04:3x (11/12) - sem bug novo; poda de rotina
 bdcdb2b chore: atualiza estado da fila [skip ci]
-08b61cc docs: checagem vigia 00:3x (11/12) - sem bug novo
 ```
 
 ## Decisões e contexto
