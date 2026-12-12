@@ -1,11 +1,11 @@
 # Placar da Hana — o que cada post rendeu
 
 Gerado por `publisher/metrics.py` a cada coleta. **Não editar à mão.**
-Última coleta: **2026-12-11** · fonte: API do Instagram.
+Última coleta: **2026-12-12** · fonte: API do Instagram.
 
 ## Seguidores
 
-**319** (-1 desde 2026-12-10)
+**319** (+0 desde 2026-12-11)
 
 ## Post a post (mais alcance em cima)
 
@@ -40,7 +40,6 @@ Gerado por `publisher/metrics.py` a cada coleta. **Não editar à mão.**
 
 | Data | Seguidores |
 |---|---|
-| 2026-11-27 | 322 |
 | 2026-11-28 | 322 |
 | 2026-11-29 | 322 |
 | 2026-12-01 | 322 |
@@ -52,6 +51,7 @@ Gerado por `publisher/metrics.py` a cada coleta. **Não editar à mão.**
 | 2026-12-08 | 320 |
 | 2026-12-10 | 320 |
 | 2026-12-11 | 319 |
+| 2026-12-12 | 319 |
 
 ## Limites desta coleta
 
