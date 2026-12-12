@@ -1,5 +1,13 @@
 ## Decisões e contexto
 
+## 12/12/2026 (checagem 20:3x, vigia da nuvem) — sem bug novo
+
+`estado.py --mostrar` sem ALARME. `gh run list`: nenhuma falha nova desde a
+checagem de 16:3x (última: `failure` 06:49:11Z, já conferida). `recados.md`
+sem pendência, `SAUDE-DO-PROJETO.md` sem erro aberto. Fila sem mudança: 7
+`rejected` + 1 `pending`. Buraco de conteúdo desde 25/08 continua, já avisado
+antes, não repito.
+
 ## 12/12/2026 (checagem 16:3x, vigia da nuvem) — sem bug novo
 
 `estado.py --mostrar` sem ALARME. `gh run list`: `failure` em 06:49:11Z

@@ -1,6 +1,6 @@
 # ESTADO ATUAL — Hana Social
 
-Gerado automaticamente por `studio/estado.py` em 12/12/2026 12:32. **Não editar à mão** — para registrar
+Gerado automaticamente por `studio/estado.py` em 12/12/2026 20:31. **Não editar à mão** — para registrar
 decisões, use `DECISOES.md`.
 
 ## Fila (o que ainda vai ao ar)
@@ -26,9 +26,9 @@ decisões, use `DECISOES.md`.
 ## Automação
 Últimas execuções do publicador no GitHub:
 ```
+2026-12-12T16:32:28Z push success
 2026-12-12T10:11:53Z schedule success
 2026-12-12T06:49:11Z schedule failure
-2026-12-12T05:53:54Z schedule success
 ```
 - Vigia local (Agendador do Windows): próxima execução não encontrada
 - Token renovável automático: FALTA criar studio/.token
@@ -104,22 +104,30 @@ estava certo: ela está de costas do começo ao fim.
 
 ## Últimas mudanças no projeto
 ```
+79815fd docs: checagem vigia 16:3x (12/12) - sem bug novo; HEAD detached corrigido
+805c7ca chore: atualiza snapshot ESTADO-ATUAL.md [skip ci]
 04f507f chore: atualiza estado da fila [skip ci]
 7e72771 chore: atualiza snapshot ESTADO-ATUAL.md [skip ci]
 471102d docs: checagem vigia 08:4x (12/12) - sem bug novo
 32a8468 chore: atualiza estado da fila [skip ci]
 0892c23 chore: atualiza manutenção [skip ci]
 8e669b6 docs: checagem vigia 04:3x (12/12) - sem bug novo
-2cb4aeb chore: atualiza snapshot ESTADO-ATUAL.md [skip ci]
-7076c6a chore: atualiza snapshot ESTADO-ATUAL.md [skip ci]
-```
-Alterações não commitadas:
-```
-M ESTADO-ATUAL.md
 ```
 
 ## Decisões e contexto
 ## Decisões e contexto
+
+## 12/12/2026 (checagem 16:3x, vigia da nuvem) — sem bug novo
+
+`estado.py --mostrar` sem ALARME. `gh run list`: `failure` em 06:49:11Z
+conferida pelo log (`gh run view 48943593014 --log`) — mesmo alarme
+intencional do `sentinel.py` ("fila com so 0 post(s) futuro(s)"), não bug;
+push do estado da fila completou normal (tentativa 1). `content/recados.md`
+sem recado pendente sem resposta. Fila sem mudança: 7 `rejected` + 1
+`pending` (`2026-08-28_comida-servida`). Buraco de conteúdo desde 25/08
+continua, já avisado antes, não repito. HEAD local estava detached de novo
+(mesmo clone raso de sempre) — resolvido com `checkout -B main origin/main`,
+sem perda de commit.
 
 ## 12/12/2026 (checagem 08:4x, vigia da nuvem) — sem bug novo
 
