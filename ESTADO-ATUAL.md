@@ -1,6 +1,6 @@
 # ESTADO ATUAL — Hana Social
 
-Gerado automaticamente por `studio/estado.py` em 12/12/2026 00:32. **Não editar à mão** — para registrar
+Gerado automaticamente por `studio/estado.py` em 12/12/2026 04:32. **Não editar à mão** — para registrar
 decisões, use `DECISOES.md`.
 
 ## Fila (o que ainda vai ao ar)
@@ -104,6 +104,7 @@ estava certo: ela está de costas do começo ao fim.
 
 ## Últimas mudanças no projeto
 ```
+2cb4aeb chore: atualiza snapshot ESTADO-ATUAL.md [skip ci]
 7076c6a chore: atualiza snapshot ESTADO-ATUAL.md [skip ci]
 ee3c21a chore: atualiza estado da fila [skip ci]
 25f8a13 docs: checagem vigia 16:3x (11/12) - sem bug novo; HEAD detached corrigido
@@ -111,11 +112,28 @@ ee3c21a chore: atualiza estado da fila [skip ci]
 a16219d docs: checagem vigia 08:3x (11/12) - sem bug novo
 1d9f92a chore: atualiza manutenção [skip ci]
 a2c5f37 docs: checagem vigia 04:3x (11/12) - sem bug novo; poda de rotina
-bdcdb2b chore: atualiza estado da fila [skip ci]
+```
+Alterações não commitadas:
+```
+M DECISOES.md
+ M ESTADO-ATUAL.md
 ```
 
 ## Decisões e contexto
 ## Decisões e contexto
+
+## 12/12/2026 (checagem 04:3x, vigia da nuvem) — sem bug novo
+
+`estado.py --mostrar` sem ALARME. `gh run list`: `failure` em 02:58:09Z e
+04:46:40Z (10/12 e 11/12), ambas conferidas pelo log (`gh run view --log`) —
+o mesmo alarme intencional do `sentinel.py` ("fila com 0 post(s) futuro(s)"),
+não bug; push do estado da fila completou normal nas duas. `SAUDE-DO-PROJETO.md`
+sem erro aberto, `content/recados.md` sem recado pendente sem resposta. Fila
+sem mudança: 7 `rejected` + 1 `pending` (`2026-08-28_comida-servida`,
+esperando o Ramón há ~104 dias). Buraco de conteúdo desde 25/08 continua, já
+avisado antes, não repito. HEAD local estava detached de novo (mesmo clone
+raso de sempre) — resolvido com `checkout -B main origin/main`, sem perda de
+commit.
 
 ## 11/12/2026 (checagem 16:3x, vigia da nuvem) — sem bug novo
 
