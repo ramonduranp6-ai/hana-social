@@ -1,6 +1,6 @@
 # ESTADO ATUAL — Hana Social
 
-Gerado automaticamente por `studio/estado.py` em 13/12/2026 16:32. **Não editar à mão** — para registrar
+Gerado automaticamente por `studio/estado.py` em 13/12/2026 20:33. **Não editar à mão** — para registrar
 decisões, use `DECISOES.md`.
 
 ## Fila (o que ainda vai ao ar)
@@ -26,9 +26,9 @@ decisões, use `DECISOES.md`.
 ## Automação
 Últimas execuções do publicador no GitHub:
 ```
+2026-12-13T16:33:08Z push success
 2026-12-13T16:20:28Z schedule success
 2026-12-13T12:32:27Z push success
-2026-12-13T05:25:03Z schedule success
 ```
 - Vigia local (Agendador do Windows): próxima execução não encontrada
 - Token renovável automático: FALTA criar studio/.token
@@ -104,6 +104,7 @@ estava certo: ela está de costas do começo ao fim.
 
 ## Últimas mudanças no projeto
 ```
+81bb645 fix: recupera commits presos em HEAD detached, documenta checagem 16:3x
 74334c8 chore: atualiza estado da fila [skip ci]
 1f6e054 docs: checagem vigia 12:3x (13/12) - sem bug novo
 38d7bfd chore: atualiza snapshot ESTADO-ATUAL.md [skip ci]
@@ -111,7 +112,6 @@ dfbb4de docs: checagem vigia 08:3x (13/12) - sem bug novo
 e8b5f9b docs: checagem vigia 04:3x (13/12) - sem bug novo
 e362d3d chore: atualiza manutenção [skip ci]
 2325fa8 chore: atualiza estado da fila [skip ci]
-19e8a5b docs: checagem vigia 00:3x (13/12) - sem bug novo
 ```
 Alterações não commitadas:
 ```
@@ -121,6 +121,24 @@ M DECISOES.md
 
 ## Decisões e contexto
 ## Decisões e contexto
+
+## 13/12/2026 (checagem 20:3x, vigia da nuvem) — BUG CONSERTADO (3ª vez): commits presos em HEAD detached
+
+Sessão abriu de novo em `HEAD detached` — mesma falha de 12/12 16:3x e de hoje
+16:3x, agora pela 3ª vez; a correção anterior não é durável porque só move o
+HEAD daquela sessão (nenhum fix de código no repositório resolve isso: é o
+container novo abrindo sem checkout de branch). 6 commits ficaram presos
+localmente (`e8b5f9b`..`81bb645`, as checagens 04:3x/08:3x/12:3x de hoje e o
+próprio fix de 16:3x — que também não tinha sido empurrado). Conserto: `git
+branch -f main HEAD && git checkout main && git push origin main`; confirmado
+com `git fetch origin main` (origin/main == local main == `81bb645`). Resto da
+checagem: `gh run list` sem falha nova (a `failure` 02:08:11Z já é o alarme
+intencional do `sentinel.py`, conferida antes), `recados.md` e
+`SAUDE-DO-PROJETO.md` sem pendência, fila sem mudança (7 `rejected` + 1
+`pending`), buraco de conteúdo desde 25/08 continua, já avisado antes, não
+repito. **Lição para a próxima checagem:** rodar `git status --branch` e, se
+vier `HEAD detached`, fazer o `branch -f main HEAD` ANTES de qualquer commit
+novo — evita acumular commits presos de novo.
 
 ## 13/12/2026 (checagem 16:3x, vigia da nuvem) — BUG CONSERTADO: commits presos em HEAD detached
 

@@ -1,5 +1,23 @@
 ## Decisões e contexto
 
+## 13/12/2026 (checagem 20:3x, vigia da nuvem) — BUG CONSERTADO (3ª vez): commits presos em HEAD detached
+
+Sessão abriu de novo em `HEAD detached` — mesma falha de 12/12 16:3x e de hoje
+16:3x, agora pela 3ª vez; a correção anterior não é durável porque só move o
+HEAD daquela sessão (nenhum fix de código no repositório resolve isso: é o
+container novo abrindo sem checkout de branch). 6 commits ficaram presos
+localmente (`e8b5f9b`..`81bb645`, as checagens 04:3x/08:3x/12:3x de hoje e o
+próprio fix de 16:3x — que também não tinha sido empurrado). Conserto: `git
+branch -f main HEAD && git checkout main && git push origin main`; confirmado
+com `git fetch origin main` (origin/main == local main == `81bb645`). Resto da
+checagem: `gh run list` sem falha nova (a `failure` 02:08:11Z já é o alarme
+intencional do `sentinel.py`, conferida antes), `recados.md` e
+`SAUDE-DO-PROJETO.md` sem pendência, fila sem mudança (7 `rejected` + 1
+`pending`), buraco de conteúdo desde 25/08 continua, já avisado antes, não
+repito. **Lição para a próxima checagem:** rodar `git status --branch` e, se
+vier `HEAD detached`, fazer o `branch -f main HEAD` ANTES de qualquer commit
+novo — evita acumular commits presos de novo.
+
 ## 13/12/2026 (checagem 16:3x, vigia da nuvem) — BUG CONSERTADO: commits presos em HEAD detached
 
 Sessão abriu em `HEAD detached` (não na branch `main`). `git push` falhava com
