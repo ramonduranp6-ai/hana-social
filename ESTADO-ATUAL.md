@@ -1,6 +1,6 @@
 # ESTADO ATUAL — Hana Social
 
-Gerado automaticamente por `studio/estado.py` em 12/12/2026 20:31. **Não editar à mão** — para registrar
+Gerado automaticamente por `studio/estado.py` em 13/12/2026 00:32. **Não editar à mão** — para registrar
 decisões, use `DECISOES.md`.
 
 ## Fila (o que ainda vai ao ar)
@@ -26,9 +26,9 @@ decisões, use `DECISOES.md`.
 ## Automação
 Últimas execuções do publicador no GitHub:
 ```
+2026-12-12T20:31:59Z push success
 2026-12-12T16:32:28Z push success
 2026-12-12T10:11:53Z schedule success
-2026-12-12T06:49:11Z schedule failure
 ```
 - Vigia local (Agendador do Windows): próxima execução não encontrada
 - Token renovável automático: FALTA criar studio/.token
@@ -104,6 +104,7 @@ estava certo: ela está de costas do começo ao fim.
 
 ## Últimas mudanças no projeto
 ```
+8c25842 docs: checagem vigia 20:3x (12/12) - sem bug novo
 79815fd docs: checagem vigia 16:3x (12/12) - sem bug novo; HEAD detached corrigido
 805c7ca chore: atualiza snapshot ESTADO-ATUAL.md [skip ci]
 04f507f chore: atualiza estado da fila [skip ci]
@@ -111,11 +112,32 @@ estava certo: ela está de costas do começo ao fim.
 471102d docs: checagem vigia 08:4x (12/12) - sem bug novo
 32a8468 chore: atualiza estado da fila [skip ci]
 0892c23 chore: atualiza manutenção [skip ci]
-8e669b6 docs: checagem vigia 04:3x (12/12) - sem bug novo
+```
+Alterações não commitadas:
+```
+M DECISOES.md
+ M ESTADO-ATUAL.md
 ```
 
 ## Decisões e contexto
 ## Decisões e contexto
+
+## 13/12/2026 (checagem 00:3x, vigia da nuvem) — sem bug novo
+
+`estado.py --mostrar` sem ALARME. `gh run list`: nenhuma falha nova desde a
+checagem de 20:3x (12/12) — última `failure` continua a de 06:49:11Z, já
+conferida como alarme intencional do `sentinel.py`. `recados.md` sem
+pendência, `SAUDE-DO-PROJETO.md` sem erro aberto. Fila sem mudança: 7
+`rejected` + 1 `pending`. Buraco de conteúdo desde 25/08 continua, já
+avisado antes, não repito.
+
+## 12/12/2026 (checagem 20:3x, vigia da nuvem) — sem bug novo
+
+`estado.py --mostrar` sem ALARME. `gh run list`: nenhuma falha nova desde a
+checagem de 16:3x (última: `failure` 06:49:11Z, já conferida). `recados.md`
+sem pendência, `SAUDE-DO-PROJETO.md` sem erro aberto. Fila sem mudança: 7
+`rejected` + 1 `pending`. Buraco de conteúdo desde 25/08 continua, já avisado
+antes, não repito.
 
 ## 12/12/2026 (checagem 16:3x, vigia da nuvem) — sem bug novo
 
