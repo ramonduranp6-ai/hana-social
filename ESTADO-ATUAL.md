@@ -1,6 +1,6 @@
 # ESTADO ATUAL — Hana Social
 
-Gerado automaticamente por `studio/estado.py` em 13/12/2026 08:31. **Não editar à mão** — para registrar
+Gerado automaticamente por `studio/estado.py` em 13/12/2026 12:32. **Não editar à mão** — para registrar
 decisões, use `DECISOES.md`.
 
 ## Fila (o que ainda vai ao ar)
@@ -104,18 +104,41 @@ estava certo: ela está de costas do começo ao fim.
 
 ## Últimas mudanças no projeto
 ```
+38d7bfd chore: atualiza snapshot ESTADO-ATUAL.md [skip ci]
+dfbb4de docs: checagem vigia 08:3x (13/12) - sem bug novo
 e8b5f9b docs: checagem vigia 04:3x (13/12) - sem bug novo
 e362d3d chore: atualiza manutenção [skip ci]
 2325fa8 chore: atualiza estado da fila [skip ci]
 19e8a5b docs: checagem vigia 00:3x (13/12) - sem bug novo
 8c25842 docs: checagem vigia 20:3x (12/12) - sem bug novo
 79815fd docs: checagem vigia 16:3x (12/12) - sem bug novo; HEAD detached corrigido
-805c7ca chore: atualiza snapshot ESTADO-ATUAL.md [skip ci]
-04f507f chore: atualiza estado da fila [skip ci]
+```
+Alterações não commitadas:
+```
+M DECISOES.md
+ M ESTADO-ATUAL.md
 ```
 
 ## Decisões e contexto
 ## Decisões e contexto
+
+## 13/12/2026 (checagem 12:3x, vigia da nuvem) — sem bug novo
+
+`estado.py --mostrar` sem ALARME. `gh run list`: nenhuma falha nova desde a
+checagem de 08:3x — última `failure` continua a de 02:08:11Z, já conferida
+como alarme intencional do `sentinel.py`. `recados.md` sem pendência,
+`SAUDE-DO-PROJETO.md` sem erro aberto. Fila sem mudança: 7 `rejected` + 1
+`pending`. Buraco de conteúdo desde 25/08 continua, já avisado antes, não
+repito.
+
+## 13/12/2026 (checagem 08:3x, vigia da nuvem) — sem bug novo
+
+`estado.py --mostrar` sem ALARME. `gh run list`: nenhuma falha nova desde a
+checagem de 04:3x — última `failure` continua a de 02:08:11Z, já conferida
+como alarme intencional do `sentinel.py`; execução de 05:25:03Z `success`.
+`recados.md` sem pendência, `SAUDE-DO-PROJETO.md` sem erro aberto. Fila sem
+mudança: 7 `rejected` + 1 `pending`. Buraco de conteúdo desde 25/08 continua,
+já avisado antes, não repito.
 
 ## 13/12/2026 (checagem 04:3x, vigia da nuvem) — sem bug novo
 
