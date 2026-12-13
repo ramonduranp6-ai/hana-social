@@ -1,5 +1,20 @@
 ## Decisões e contexto
 
+## 13/12/2026 (checagem 16:3x, vigia da nuvem) — BUG CONSERTADO: commits presos em HEAD detached
+
+Sessão abriu em `HEAD detached` (não na branch `main`). `git push` falhava com
+"You are not currently on a branch" — os 5 commits das checagens 04:3x, 08:3x
+e 12:3x de hoje (e os `chore: atualiza estado da fila`) ficaram presos
+localmente, nunca chegaram ao `origin/main`, e seriam perdidos no reciclo do
+container. Já tinha acontecido em 12/12 16:3x ("HEAD detached corrigido") e
+voltou — a correção de lá não foi durável porque só moveu o HEAD daquela
+sessão, sem travar a branch. Conserto desta vez: `git branch -f main HEAD &&
+git checkout main && git push origin main` — recuperou os 5 commits, confirmado
+com `git fetch` (origin/main == local main == `74334c8`). Resto da checagem:
+sem ALARME, `gh run list` sem falha nova, `recados.md` e `SAUDE-DO-PROJETO.md`
+sem pendência, fila sem mudança (7 `rejected` + 1 `pending`), buraco de
+conteúdo desde 25/08 continua, já avisado antes.
+
 ## 13/12/2026 (checagem 12:3x, vigia da nuvem) — sem bug novo
 
 `estado.py --mostrar` sem ALARME. `gh run list`: nenhuma falha nova desde a

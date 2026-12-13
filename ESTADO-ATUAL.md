@@ -1,6 +1,6 @@
 # ESTADO ATUAL — Hana Social
 
-Gerado automaticamente por `studio/estado.py` em 13/12/2026 12:32. **Não editar à mão** — para registrar
+Gerado automaticamente por `studio/estado.py` em 13/12/2026 16:32. **Não editar à mão** — para registrar
 decisões, use `DECISOES.md`.
 
 ## Fila (o que ainda vai ao ar)
@@ -26,9 +26,9 @@ decisões, use `DECISOES.md`.
 ## Automação
 Últimas execuções do publicador no GitHub:
 ```
+2026-12-13T16:20:28Z schedule success
+2026-12-13T12:32:27Z push success
 2026-12-13T05:25:03Z schedule success
-2026-12-13T04:32:37Z push success
-2026-12-13T04:30:54Z schedule success
 ```
 - Vigia local (Agendador do Windows): próxima execução não encontrada
 - Token renovável automático: FALTA criar studio/.token
@@ -104,14 +104,14 @@ estava certo: ela está de costas do começo ao fim.
 
 ## Últimas mudanças no projeto
 ```
+74334c8 chore: atualiza estado da fila [skip ci]
+1f6e054 docs: checagem vigia 12:3x (13/12) - sem bug novo
 38d7bfd chore: atualiza snapshot ESTADO-ATUAL.md [skip ci]
 dfbb4de docs: checagem vigia 08:3x (13/12) - sem bug novo
 e8b5f9b docs: checagem vigia 04:3x (13/12) - sem bug novo
 e362d3d chore: atualiza manutenção [skip ci]
 2325fa8 chore: atualiza estado da fila [skip ci]
 19e8a5b docs: checagem vigia 00:3x (13/12) - sem bug novo
-8c25842 docs: checagem vigia 20:3x (12/12) - sem bug novo
-79815fd docs: checagem vigia 16:3x (12/12) - sem bug novo; HEAD detached corrigido
 ```
 Alterações não commitadas:
 ```
@@ -121,6 +121,21 @@ M DECISOES.md
 
 ## Decisões e contexto
 ## Decisões e contexto
+
+## 13/12/2026 (checagem 16:3x, vigia da nuvem) — BUG CONSERTADO: commits presos em HEAD detached
+
+Sessão abriu em `HEAD detached` (não na branch `main`). `git push` falhava com
+"You are not currently on a branch" — os 5 commits das checagens 04:3x, 08:3x
+e 12:3x de hoje (e os `chore: atualiza estado da fila`) ficaram presos
+localmente, nunca chegaram ao `origin/main`, e seriam perdidos no reciclo do
+container. Já tinha acontecido em 12/12 16:3x ("HEAD detached corrigido") e
+voltou — a correção de lá não foi durável porque só moveu o HEAD daquela
+sessão, sem travar a branch. Conserto desta vez: `git branch -f main HEAD &&
+git checkout main && git push origin main` — recuperou os 5 commits, confirmado
+com `git fetch` (origin/main == local main == `74334c8`). Resto da checagem:
+sem ALARME, `gh run list` sem falha nova, `recados.md` e `SAUDE-DO-PROJETO.md`
+sem pendência, fila sem mudança (7 `rejected` + 1 `pending`), buraco de
+conteúdo desde 25/08 continua, já avisado antes.
 
 ## 13/12/2026 (checagem 12:3x, vigia da nuvem) — sem bug novo
 
