@@ -1,5 +1,23 @@
 ## Decisões e contexto
 
+## 14/12/2026 (checagem 12:3x, vigia da nuvem) — BUG CONSERTADO (7ª vez): HEAD detached
+
+Sessão abriu de novo em `HEAD detached` (7ª vez — mesma causa raiz já
+registrada nas 6 anteriores: container novo abrindo sem checkout de branch;
+hook de `SessionStart` continua bloqueado pelo classificador do modo
+automático, não tentei de novo, conforme lição já escrita). `git fetch
+origin main` confirmou `origin/main` no mesmo commit do HEAD detached
+(`d603851`, já empurrado na checagem anterior) — nenhum commit preso,
+conserto só local: `git branch -f main HEAD && git checkout main`,
+confirmado sem divergência (`git log origin/main..HEAD` e `HEAD..origin/main`
+vazios). `gh auth status` mostrou token inválido nesta sessão (sem acesso ao
+`gh` desta vez) — diagnóstico feito só com os arquivos do repo:
+`ESTADO-ATUAL.md` mostra a última corrida do publicador (`08:32:27Z push
+success`) depois da falha intencional do `sentinel.py` já conhecida
+(`04:41:47Z`, fila sem posts futuros — falta de filmagem, já avisado antes,
+não repito). Resto: `SAUDE-DO-PROJETO.md` sem erro aberto, `recados.md` sem
+pendência nova, fila sem mudança (7 `rejected` + 1 `pending`).
+
 ## 14/12/2026 (checagem 08:3x, vigia da nuvem) — BUG CONSERTADO (6ª vez): HEAD detached
 
 Sessão abriu de novo em `HEAD detached` (6ª vez — mesma causa raiz sem conserto

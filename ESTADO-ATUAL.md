@@ -1,6 +1,6 @@
 # ESTADO ATUAL — Hana Social
 
-Gerado automaticamente por `studio/estado.py` em 14/12/2026 04:32. **Não editar à mão** — para registrar
+Gerado automaticamente por `studio/estado.py` em 14/12/2026 12:32. **Não editar à mão** — para registrar
 decisões, use `DECISOES.md`.
 
 ## Fila (o que ainda vai ao ar)
@@ -26,9 +26,9 @@ decisões, use `DECISOES.md`.
 ## Automação
 Últimas execuções do publicador no GitHub:
 ```
-2026-12-14T03:47:35Z schedule success
-2026-12-14T00:33:31Z push success
-2026-12-13T20:33:07Z push success
+2026-12-14T08:32:27Z push success
+2026-12-14T06:35:25Z schedule success
+2026-12-14T04:41:47Z schedule failure
 ```
 - Vigia local (Agendador do Windows): próxima execução não encontrada
 - Token renovável automático: FALTA criar studio/.token
@@ -104,23 +104,56 @@ estava certo: ela está de costas do começo ao fim.
 
 ## Últimas mudanças no projeto
 ```
+d603851 docs: registra conserto HEAD detached (6a vez) na checagem 08:3x
+bcc03fa chore: atualiza estado da fila [skip ci]
+d1a3744 fix: recupera HEAD detached (5ª vez), documenta checagem 04:3x
 0ce3a0e chore: atualiza manutenção [skip ci]
 8cfbee9 fix: recupera HEAD detached (4ª vez), documenta checagem 00:3x
 014cc41 fix: recupera commits presos em HEAD detached (3ª vez), documenta checagem 20:3x
 81bb645 fix: recupera commits presos em HEAD detached, documenta checagem 16:3x
 74334c8 chore: atualiza estado da fila [skip ci]
-1f6e054 docs: checagem vigia 12:3x (13/12) - sem bug novo
-38d7bfd chore: atualiza snapshot ESTADO-ATUAL.md [skip ci]
-dfbb4de docs: checagem vigia 08:3x (13/12) - sem bug novo
 ```
 Alterações não commitadas:
 ```
 M DECISOES.md
-M  ESTADO-ATUAL.md
+ M ESTADO-ATUAL.md
 ```
 
 ## Decisões e contexto
 ## Decisões e contexto
+
+## 14/12/2026 (checagem 12:3x, vigia da nuvem) — BUG CONSERTADO (7ª vez): HEAD detached
+
+Sessão abriu de novo em `HEAD detached` (7ª vez — mesma causa raiz já
+registrada nas 6 anteriores: container novo abrindo sem checkout de branch;
+hook de `SessionStart` continua bloqueado pelo classificador do modo
+automático, não tentei de novo, conforme lição já escrita). `git fetch
+origin main` confirmou `origin/main` no mesmo commit do HEAD detached
+(`d603851`, já empurrado na checagem anterior) — nenhum commit preso,
+conserto só local: `git branch -f main HEAD && git checkout main`,
+confirmado sem divergência (`git log origin/main..HEAD` e `HEAD..origin/main`
+vazios). `gh auth status` mostrou token inválido nesta sessão (sem acesso ao
+`gh` desta vez) — diagnóstico feito só com os arquivos do repo:
+`ESTADO-ATUAL.md` mostra a última corrida do publicador (`08:32:27Z push
+success`) depois da falha intencional do `sentinel.py` já conhecida
+(`04:41:47Z`, fila sem posts futuros — falta de filmagem, já avisado antes,
+não repito). Resto: `SAUDE-DO-PROJETO.md` sem erro aberto, `recados.md` sem
+pendência nova, fila sem mudança (7 `rejected` + 1 `pending`).
+
+## 14/12/2026 (checagem 08:3x, vigia da nuvem) — BUG CONSERTADO (6ª vez): HEAD detached
+
+Sessão abriu de novo em `HEAD detached` (6ª vez — mesma causa raiz sem conserto
+durável, já registrada: container novo abrindo sem checkout de branch; hook de
+`SessionStart` continua bloqueado pelo classificador, não tentei de novo).
+Desta vez `origin/main` já estava no mesmo commit do HEAD detached (`bcc03fa`,
+o próprio commit da checagem anterior 04:3x, já empurrado) — nenhum commit
+preso, conserto só local: `git branch -f main HEAD && git checkout main`,
+confirmado "up to date with origin/main". `gh run list` mostrou a mesma
+`failure` de sempre (04:41:47Z, exit 1 intencional do `sentinel.py` por fila
+com 0 posts futuros — falta de filmagem, já avisado antes, não repito); a
+corrida seguinte (06:35:25Z) passou normal porque o aviso do sentinel não
+derruba o push do estado. Resto: `SAUDE-DO-PROJETO.md` limpo, `recados.md` sem
+pendência nova, fila sem mudança (7 `rejected` + 1 `pending`).
 
 ## 14/12/2026 (checagem 04:3x, vigia da nuvem) — BUG CONSERTADO (5ª vez): HEAD detached
 
