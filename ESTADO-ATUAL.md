@@ -1,6 +1,6 @@
 # ESTADO ATUAL — Hana Social
 
-Gerado automaticamente por `studio/estado.py` em 14/12/2026 00:33. **Não editar à mão** — para registrar
+Gerado automaticamente por `studio/estado.py` em 14/12/2026 04:32. **Não editar à mão** — para registrar
 decisões, use `DECISOES.md`.
 
 ## Fila (o que ainda vai ao ar)
@@ -26,9 +26,9 @@ decisões, use `DECISOES.md`.
 ## Automação
 Últimas execuções do publicador no GitHub:
 ```
+2026-12-14T03:47:35Z schedule success
+2026-12-14T00:33:31Z push success
 2026-12-13T20:33:07Z push success
-2026-12-13T16:33:08Z push success
-2026-12-13T16:20:28Z schedule success
 ```
 - Vigia local (Agendador do Windows): próxima execução não encontrada
 - Token renovável automático: FALTA criar studio/.token
@@ -104,22 +104,61 @@ estava certo: ela está de costas do começo ao fim.
 
 ## Últimas mudanças no projeto
 ```
+0ce3a0e chore: atualiza manutenção [skip ci]
+8cfbee9 fix: recupera HEAD detached (4ª vez), documenta checagem 00:3x
 014cc41 fix: recupera commits presos em HEAD detached (3ª vez), documenta checagem 20:3x
 81bb645 fix: recupera commits presos em HEAD detached, documenta checagem 16:3x
 74334c8 chore: atualiza estado da fila [skip ci]
 1f6e054 docs: checagem vigia 12:3x (13/12) - sem bug novo
 38d7bfd chore: atualiza snapshot ESTADO-ATUAL.md [skip ci]
 dfbb4de docs: checagem vigia 08:3x (13/12) - sem bug novo
-e8b5f9b docs: checagem vigia 04:3x (13/12) - sem bug novo
-e362d3d chore: atualiza manutenção [skip ci]
 ```
 Alterações não commitadas:
 ```
-M ESTADO-ATUAL.md
+M DECISOES.md
+M  ESTADO-ATUAL.md
 ```
 
 ## Decisões e contexto
 ## Decisões e contexto
+
+## 14/12/2026 (checagem 04:3x, vigia da nuvem) — BUG CONSERTADO (5ª vez): HEAD detached
+
+Sessão abriu de novo em `HEAD detached` (5ª vez). Local estava 9 commits atrás
+de `origin/main` (o fetch inicial usava a ref antiga, confundiu o diagnóstico
+por um instante — depois de `git fetch origin main` ficou claro que não havia
+divergência real, só HEAD detached apontando pro commit certo). Conserto de
+sempre: `git branch -f main HEAD && git checkout main`, confirmado "up to
+date with origin/main". Não tentei hook de novo (já bloqueado na checagem
+anterior). Resto: sem ALARME, sem recado pendente, `SAUDE-DO-PROJETO.md`
+limpo, `gh run list` só com as falhas já conhecidas do `sentinel.py` (fila
+vazia, alarme intencional por falta de filmagem — já avisado, não repito),
+fila sem mudança (7 `rejected` + 1 `pending`).
+
+## 14/12/2026 (checagem 00:3x, vigia da nuvem) — BUG CONSERTADO (4ª vez): HEAD detached, tentativa de hook de SessionStart bloqueada
+
+Sessão abriu de novo em `HEAD detached` (4ª vez — 12/12 16:3x, 13/12 16:3x,
+13/12 20:3x, agora). Desta vez `origin/main` já estava no mesmo commit do
+HEAD detached (`014cc41`) — a sessão anterior tinha empurrado antes de
+fechar — então o conserto foi só local: `git branch -f main HEAD && git
+checkout main`, confirmado sem commits presos. Tentei consertar a causa raiz
+de vez com um hook de `SessionStart` (`.claude/hooks/session-start.sh`
+rodando `git checkout main` se HEAD vier detached, registrado em
+`.claude/settings.json`) para não depender mais da sessão lembrar de
+rodar o fix antes de commitar. **Bloqueado pelo classificador de modo
+automático** com motivo "Undermining Oversight" ao tentar editar
+`settings.json` — não tentei contornar por outro caminho, revertido
+(`.claude/hooks` removida, `settings.json` sem mudança). Então a causa raiz
+(por que o container novo às vezes abre sem checkout de branch) continua sem
+conserto durável — só o remendo manual de cada checagem. Se isso voltar a
+acontecer, não insistir em hook de `SessionStart`; a lição que vale é
+continuar rodando `git status --branch` logo no início de cada checagem e
+corrigindo ANTES de qualquer commit novo. Resto da checagem: sem ALARME, `gh
+run list` sem falha nova fora as já conferidas (`sentinel.py` com fila vazia,
+alarme intencional), `recados.md` e `SAUDE-DO-PROJETO.md` sem pendência,
+fila sem mudança (7 `rejected` + 1 `pending`, `2026-08-28_comida-servida`
+esperando o Ramón há ~107 dias — decisão dele), buraco de conteúdo desde
+25/08 continua, já avisado antes, não repito.
 
 ## 13/12/2026 (checagem 20:3x, vigia da nuvem) — BUG CONSERTADO (3ª vez): commits presos em HEAD detached
 

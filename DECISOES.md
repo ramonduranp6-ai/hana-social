@@ -1,5 +1,18 @@
 ## Decisões e contexto
 
+## 14/12/2026 (checagem 04:3x, vigia da nuvem) — BUG CONSERTADO (5ª vez): HEAD detached
+
+Sessão abriu de novo em `HEAD detached` (5ª vez). Local estava 9 commits atrás
+de `origin/main` (o fetch inicial usava a ref antiga, confundiu o diagnóstico
+por um instante — depois de `git fetch origin main` ficou claro que não havia
+divergência real, só HEAD detached apontando pro commit certo). Conserto de
+sempre: `git branch -f main HEAD && git checkout main`, confirmado "up to
+date with origin/main". Não tentei hook de novo (já bloqueado na checagem
+anterior). Resto: sem ALARME, sem recado pendente, `SAUDE-DO-PROJETO.md`
+limpo, `gh run list` só com as falhas já conhecidas do `sentinel.py` (fila
+vazia, alarme intencional por falta de filmagem — já avisado, não repito),
+fila sem mudança (7 `rejected` + 1 `pending`).
+
 ## 14/12/2026 (checagem 00:3x, vigia da nuvem) — BUG CONSERTADO (4ª vez): HEAD detached, tentativa de hook de SessionStart bloqueada
 
 Sessão abriu de novo em `HEAD detached` (4ª vez — 12/12 16:3x, 13/12 16:3x,
