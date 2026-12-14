@@ -1,5 +1,30 @@
 ## Decisões e contexto
 
+## 14/12/2026 (checagem 00:3x, vigia da nuvem) — BUG CONSERTADO (4ª vez): HEAD detached, tentativa de hook de SessionStart bloqueada
+
+Sessão abriu de novo em `HEAD detached` (4ª vez — 12/12 16:3x, 13/12 16:3x,
+13/12 20:3x, agora). Desta vez `origin/main` já estava no mesmo commit do
+HEAD detached (`014cc41`) — a sessão anterior tinha empurrado antes de
+fechar — então o conserto foi só local: `git branch -f main HEAD && git
+checkout main`, confirmado sem commits presos. Tentei consertar a causa raiz
+de vez com um hook de `SessionStart` (`.claude/hooks/session-start.sh`
+rodando `git checkout main` se HEAD vier detached, registrado em
+`.claude/settings.json`) para não depender mais da sessão lembrar de
+rodar o fix antes de commitar. **Bloqueado pelo classificador de modo
+automático** com motivo "Undermining Oversight" ao tentar editar
+`settings.json` — não tentei contornar por outro caminho, revertido
+(`.claude/hooks` removida, `settings.json` sem mudança). Então a causa raiz
+(por que o container novo às vezes abre sem checkout de branch) continua sem
+conserto durável — só o remendo manual de cada checagem. Se isso voltar a
+acontecer, não insistir em hook de `SessionStart`; a lição que vale é
+continuar rodando `git status --branch` logo no início de cada checagem e
+corrigindo ANTES de qualquer commit novo. Resto da checagem: sem ALARME, `gh
+run list` sem falha nova fora as já conferidas (`sentinel.py` com fila vazia,
+alarme intencional), `recados.md` e `SAUDE-DO-PROJETO.md` sem pendência,
+fila sem mudança (7 `rejected` + 1 `pending`, `2026-08-28_comida-servida`
+esperando o Ramón há ~107 dias — decisão dele), buraco de conteúdo desde
+25/08 continua, já avisado antes, não repito.
+
 ## 13/12/2026 (checagem 20:3x, vigia da nuvem) — BUG CONSERTADO (3ª vez): commits presos em HEAD detached
 
 Sessão abriu de novo em `HEAD detached` — mesma falha de 12/12 16:3x e de hoje
