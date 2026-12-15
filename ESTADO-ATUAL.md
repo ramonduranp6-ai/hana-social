@@ -1,6 +1,6 @@
 # ESTADO ATUAL — Hana Social
 
-Gerado automaticamente por `studio/estado.py` em 15/12/2026 04:32. **Não editar à mão** — para registrar
+Gerado automaticamente por `studio/estado.py` em 15/12/2026 08:31. **Não editar à mão** — para registrar
 decisões, use `DECISOES.md`.
 
 ## Fila (o que ainda vai ao ar)
@@ -26,9 +26,9 @@ decisões, use `DECISOES.md`.
 ## Automação
 Últimas execuções do publicador no GitHub:
 ```
+2026-12-15T04:32:21Z push success
 2026-12-15T03:01:20Z schedule failure
 2026-12-15T00:32:25Z push success
-2026-12-14T20:32:37Z push success
 ```
 - Vigia local (Agendador do Windows): próxima execução não encontrada
 - Token renovável automático: FALTA criar studio/.token
@@ -104,6 +104,7 @@ estava certo: ela está de costas do começo ao fim.
 
 ## Últimas mudanças no projeto
 ```
+38b3f25 docs: registra conserto HEAD detached (11a vez) na checagem 04:3x
 53afd83 chore: atualiza estado da fila [skip ci]
 6660c7b docs: registra conserto HEAD detached (10a vez) na checagem 00:3x
 a98e50b docs: registra conserto HEAD detached (9a vez) na checagem 20:3x
@@ -111,12 +112,6 @@ a98e50b docs: registra conserto HEAD detached (9a vez) na checagem 20:3x
 31f1319 docs: registra conserto HEAD detached (7a vez) na checagem 12:3x
 d603851 docs: registra conserto HEAD detached (6a vez) na checagem 08:3x
 bcc03fa chore: atualiza estado da fila [skip ci]
-d1a3744 fix: recupera HEAD detached (5ª vez), documenta checagem 04:3x
-```
-Alterações não commitadas:
-```
-M DECISOES.md
- M ESTADO-ATUAL.md
 ```
 
 ## Decisões e contexto
