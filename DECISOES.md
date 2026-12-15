@@ -1,5 +1,21 @@
 ## Decisões e contexto
 
+## 15/12/2026 (checagem 04:3x, vigia da nuvem) — BUG CONSERTADO (11ª vez): HEAD detached, sem bug novo
+
+Sessão abriu de novo em `HEAD detached` (11ª vez, mesma causa raiz já
+registrada nas 10 anteriores: container novo sem checkout de branch; hook de
+`SessionStart` segue bloqueado, não tentei de novo). `git fetch origin main`
+confirmou `origin/main` no mesmo commit do HEAD detached (`53afd83`, da
+checagem anterior 00:3x) — nenhum commit preso, conserto só local: `git
+branch -f main HEAD && git checkout main`. `gh run list` mostrou 1 falha na
+corrida de 03:01:20Z, mesmo exit 1 intencional do `sentinel.py` por fila com
+0 posts futuros — falta de filmagem, já avisado antes, não repito; o aviso
+do sentinel não derruba o push do estado (commit salvo normalmente logo em
+seguida). Fila sem mudança: 7 `rejected` + 1 `pending`
+(`2026-08-28_comida-servida`, esperando ele aprovar/recusar há ~109 dias —
+decisão dele, não minha). `SAUDE-DO-PROJETO.md` sem erro aberto,
+`content/recados.md` sem pendência nova.
+
 ## 15/12/2026 (checagem 00:3x, vigia da nuvem) — BUG CONSERTADO (10ª vez): HEAD detached, sem bug novo
 
 Sessão abriu de novo em `HEAD detached` (10ª vez, mesma causa raiz já
