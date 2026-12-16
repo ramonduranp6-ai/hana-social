@@ -1,5 +1,17 @@
 ## Decisões e contexto
 
+## 16/12/2026 (checagem 20:3x, vigia da nuvem) — BUG CONSERTADO (20ª vez): HEAD detached, sem bug novo
+
+Mesma causa raiz das 19 anteriores (container novo sem checkout de branch,
+não fixável no código — já tentado hook de `SessionStart`, bloqueado pelo
+classificador de modo automático, ver entrada de 14/12). `git checkout -B
+main origin/main` resolveu, sem commit preso (origin/main já tinha o
+`95e44df` da checagem anterior). `gh run view` linha a linha na falha de
+06:49:59Z: exit 1 intencional do `sentinel.py` por fila com 0 posts
+futuros — já avisado, decisão dele sobre filmagem, não repito. Sem falha
+nova desde então. Fila sem mudança (7 `rejected` + 1 `pending`), `SAUDE-DO-PROJETO.md`
+e `content/recados.md` sem pendência.
+
 ## 16/12/2026 (checagem 16:3x, vigia da nuvem) — BUG CONSERTADO (19ª vez): HEAD detached, sem bug novo
 
 Sessão abriu de novo em `HEAD detached` (19ª vez, mesma causa raiz das 18
