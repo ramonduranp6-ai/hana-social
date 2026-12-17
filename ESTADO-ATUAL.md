@@ -1,6 +1,6 @@
 # ESTADO ATUAL — Hana Social
 
-Gerado automaticamente por `studio/estado.py` em 17/12/2026 00:32. **Não editar à mão** — para registrar
+Gerado automaticamente por `studio/estado.py` em 17/12/2026 08:32. **Não editar à mão** — para registrar
 decisões, use `DECISOES.md`.
 
 ## Fila (o que ainda vai ao ar)
@@ -26,9 +26,9 @@ decisões, use `DECISOES.md`.
 ## Automação
 Últimas execuções do publicador no GitHub:
 ```
-2026-12-16T21:57:50Z schedule success
-2026-12-16T21:06:49Z schedule success
-2026-12-16T20:33:00Z push success
+2026-12-17T07:39:25Z schedule success
+2026-12-17T04:32:22Z push success
+2026-12-17T01:29:25Z schedule failure
 ```
 - Vigia local (Agendador do Windows): próxima execução não encontrada
 - Token renovável automático: FALTA criar studio/.token
@@ -104,22 +104,52 @@ estava certo: ela está de costas do começo ao fim.
 
 ## Últimas mudanças no projeto
 ```
+b68dbc8 docs: registra conserto HEAD detached (22a vez) na checagem 04:3x (vigia da nuvem)
+532c49c chore: atualiza estado da fila [skip ci]
+5f06db4 docs: registra conserto HEAD detached (21a vez) na checagem 00:3x (vigia da nuvem)
 2bafe27 docs: registra conserto HEAD detached (20a vez) na checagem 20:3x (vigia da nuvem)
 95e44df chore: atualiza estado da fila [skip ci]
 e53fe98 docs: registra conserto HEAD detached (19a vez) na checagem 16:3x (vigia da nuvem)
 9cbfb4d docs: registra conserto HEAD detached (18a vez) na checagem 12:3x (vigia da nuvem)
 81f4b94 chore: atualiza estado da fila [skip ci]
-b5e213b docs: registra conserto HEAD detached (17a vez) na checagem 08:3x (vigia da nuvem)
-ccf8125 chore: atualiza estado da fila [skip ci]
-1b2ad62 chore: atualiza manutenção [skip ci]
 ```
 Alterações não commitadas:
 ```
 M DECISOES.md
+ M ESTADO-ATUAL.md
 ```
 
 ## Decisões e contexto
 ## Decisões e contexto
+
+## 17/12/2026 (checagem 08:3x, vigia da nuvem) — BUG CONSERTADO (23ª vez): HEAD detached, sem bug novo
+
+Mesma causa raiz das 22 anteriores (container novo sem checkout de branch).
+`git fetch origin main` confirmou que o HEAD detached já estava no mesmo
+commit de `origin/main` (`b68dbc8`, da checagem anterior 04:3x) — nenhum
+commit preso, conserto só local: `git checkout -B main origin/main`. `gh run
+list` mostrou 1 falha desde a checagem anterior (01:29:25Z, já era a mesma
+analisada naquela checagem) e 1 sucesso novo (07:39:25Z) — nada novo para
+investigar. Log linha a linha confirma: mesmo exit 1 intencional do
+`sentinel.py` por fila com 0 posts futuros (mínimo saudável: 2), falta de
+filmagem, já avisado por `mandar_recado.py` em 24/08/2026, decisão dele
+sobre quando filmar, não repito aviso. Fila sem mudança (7 `rejected` + 1
+`pending`), `SAUDE-DO-PROJETO.md` sem erro aberto, `content/recados.md` sem
+pendência nova.
+
+## 17/12/2026 (checagem 04:3x, vigia da nuvem) — BUG CONSERTADO (22ª vez): HEAD detached, sem bug novo
+
+Mesma causa raiz das 21 anteriores (container novo sem checkout de branch).
+`git fetch origin main` confirmou que o HEAD detached já estava no mesmo
+commit de `origin/main` (`532c49c`, da checagem anterior 00:3x) — nenhum
+commit preso, conserto só local: `git checkout -B main origin/main`. `gh run
+list` mostrou 1 falha nova desde a checagem anterior (01:29:25Z) — conferi o
+log linha a linha: mesmo exit 1 intencional do `sentinel.py` por fila com 0
+posts futuros (mínimo saudável: 2), falta de filmagem, já avisado por
+`mandar_recado.py` em 24/08/2026, decisão dele sobre quando filmar, não
+repito aviso; o push do estado da fila dessa mesma corrida funcionou normal
+(`estado salvo (tentativa 1)`). Fila sem mudança (7 `rejected` + 1
+`pending`), `SAUDE-DO-PROJETO.md` e `content/recados.md` sem pendência.
 
 ## 17/12/2026 (checagem 00:3x, vigia da nuvem) — BUG CONSERTADO (21ª vez): HEAD detached, sem bug novo
 
