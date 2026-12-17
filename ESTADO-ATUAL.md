@@ -1,6 +1,6 @@
 # ESTADO ATUAL — Hana Social
 
-Gerado automaticamente por `studio/estado.py` em 16/12/2026 20:32. **Não editar à mão** — para registrar
+Gerado automaticamente por `studio/estado.py` em 17/12/2026 00:32. **Não editar à mão** — para registrar
 decisões, use `DECISOES.md`.
 
 ## Fila (o que ainda vai ao ar)
@@ -26,9 +26,9 @@ decisões, use `DECISOES.md`.
 ## Automação
 Últimas execuções do publicador no GitHub:
 ```
-2026-12-16T20:06:22Z schedule success
-2026-12-16T16:33:09Z push success
-2026-12-16T12:32:37Z push success
+2026-12-16T21:57:50Z schedule success
+2026-12-16T21:06:49Z schedule success
+2026-12-16T20:33:00Z push success
 ```
 - Vigia local (Agendador do Windows): próxima execução não encontrada
 - Token renovável automático: FALTA criar studio/.token
@@ -104,6 +104,7 @@ estava certo: ela está de costas do começo ao fim.
 
 ## Últimas mudanças no projeto
 ```
+2bafe27 docs: registra conserto HEAD detached (20a vez) na checagem 20:3x (vigia da nuvem)
 95e44df chore: atualiza estado da fila [skip ci]
 e53fe98 docs: registra conserto HEAD detached (19a vez) na checagem 16:3x (vigia da nuvem)
 9cbfb4d docs: registra conserto HEAD detached (18a vez) na checagem 12:3x (vigia da nuvem)
@@ -111,16 +112,24 @@ e53fe98 docs: registra conserto HEAD detached (19a vez) na checagem 16:3x (vigia
 b5e213b docs: registra conserto HEAD detached (17a vez) na checagem 08:3x (vigia da nuvem)
 ccf8125 chore: atualiza estado da fila [skip ci]
 1b2ad62 chore: atualiza manutenção [skip ci]
-f6fc909 docs: registra conserto HEAD detached (16a vez) na checagem 04:3x (vigia da nuvem)
 ```
 Alterações não commitadas:
 ```
 M DECISOES.md
- M ESTADO-ATUAL.md
 ```
 
 ## Decisões e contexto
 ## Decisões e contexto
+
+## 17/12/2026 (checagem 00:3x, vigia da nuvem) — BUG CONSERTADO (21ª vez): HEAD detached, sem bug novo
+
+Mesma causa raiz das 20 anteriores (container novo sem checkout de branch).
+`git checkout -B main origin/main` resolveu, sem commit preso (origin/main
+já tinha o `2bafe27` da checagem anterior 20:3x). `gh run list` sem falha
+nova desde então (última ainda é 06:49:59Z de 16/12, já analisada: exit 1
+intencional do `sentinel.py` por fila vazia, falta de filmagem, já avisado,
+não repito). Fila sem mudança (7 `rejected` + 1 `pending`),
+`SAUDE-DO-PROJETO.md` e `content/recados.md` sem pendência.
 
 ## 16/12/2026 (checagem 20:3x, vigia da nuvem) — BUG CONSERTADO (20ª vez): HEAD detached, sem bug novo
 

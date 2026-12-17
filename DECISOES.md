@@ -1,5 +1,15 @@
 ## Decisões e contexto
 
+## 17/12/2026 (checagem 00:3x, vigia da nuvem) — BUG CONSERTADO (21ª vez): HEAD detached, sem bug novo
+
+Mesma causa raiz das 20 anteriores (container novo sem checkout de branch).
+`git checkout -B main origin/main` resolveu, sem commit preso (origin/main
+já tinha o `2bafe27` da checagem anterior 20:3x). `gh run list` sem falha
+nova desde então (última ainda é 06:49:59Z de 16/12, já analisada: exit 1
+intencional do `sentinel.py` por fila vazia, falta de filmagem, já avisado,
+não repito). Fila sem mudança (7 `rejected` + 1 `pending`),
+`SAUDE-DO-PROJETO.md` e `content/recados.md` sem pendência.
+
 ## 16/12/2026 (checagem 20:3x, vigia da nuvem) — BUG CONSERTADO (20ª vez): HEAD detached, sem bug novo
 
 Mesma causa raiz das 19 anteriores (container novo sem checkout de branch,
