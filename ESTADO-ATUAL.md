@@ -1,6 +1,6 @@
 # ESTADO ATUAL — Hana Social
 
-Gerado automaticamente por `studio/estado.py` em 17/12/2026 08:32. **Não editar à mão** — para registrar
+Gerado automaticamente por `studio/estado.py` em 17/12/2026 12:31. **Não editar à mão** — para registrar
 decisões, use `DECISOES.md`.
 
 ## Fila (o que ainda vai ao ar)
@@ -26,9 +26,9 @@ decisões, use `DECISOES.md`.
 ## Automação
 Últimas execuções do publicador no GitHub:
 ```
+2026-12-17T08:32:35Z push success
 2026-12-17T07:39:25Z schedule success
 2026-12-17T04:32:22Z push success
-2026-12-17T01:29:25Z schedule failure
 ```
 - Vigia local (Agendador do Windows): próxima execução não encontrada
 - Token renovável automático: FALTA criar studio/.token
@@ -104,6 +104,7 @@ estava certo: ela está de costas do começo ao fim.
 
 ## Últimas mudanças no projeto
 ```
+6a95ba3 docs: registra conserto HEAD detached (23a vez) na checagem 08:3x (vigia da nuvem)
 b68dbc8 docs: registra conserto HEAD detached (22a vez) na checagem 04:3x (vigia da nuvem)
 532c49c chore: atualiza estado da fila [skip ci]
 5f06db4 docs: registra conserto HEAD detached (21a vez) na checagem 00:3x (vigia da nuvem)
@@ -111,12 +112,6 @@ b68dbc8 docs: registra conserto HEAD detached (22a vez) na checagem 04:3x (vigia
 95e44df chore: atualiza estado da fila [skip ci]
 e53fe98 docs: registra conserto HEAD detached (19a vez) na checagem 16:3x (vigia da nuvem)
 9cbfb4d docs: registra conserto HEAD detached (18a vez) na checagem 12:3x (vigia da nuvem)
-81f4b94 chore: atualiza estado da fila [skip ci]
-```
-Alterações não commitadas:
-```
-M DECISOES.md
- M ESTADO-ATUAL.md
 ```
 
 ## Decisões e contexto

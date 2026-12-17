@@ -1,5 +1,18 @@
 ## Decisões e contexto
 
+## 17/12/2026 (checagem 12:3x, vigia da nuvem) — sem bug novo, HEAD já em `main` desta vez
+
+Primeira checagem desta série que já abriu com `git status` mostrando `main`
+rastreando `origin/main` (sem HEAD detached) — nada para consertar nesta
+frente. `gh run list` mostrou a mesma falha de 01:29:25Z já analisada na
+checagem anterior (08:3x) e nenhuma falha nova desde então. Log linha a
+linha confirma de novo: exit 1 intencional do `sentinel.py` por fila com 0
+posts futuros (mínimo saudável: 2), falta de filmagem, já avisado por
+`mandar_recado.py` em 24/08/2026, decisão dele sobre quando filmar — não
+repito aviso. Fila sem mudança (7 `rejected` + 1 `pending`),
+`SAUDE-DO-PROJETO.md` sem erro aberto, `content/recados.md` sem pendência
+nova.
+
 ## 17/12/2026 (checagem 08:3x, vigia da nuvem) — BUG CONSERTADO (23ª vez): HEAD detached, sem bug novo
 
 Mesma causa raiz das 22 anteriores (container novo sem checkout de branch).
