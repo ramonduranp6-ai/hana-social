@@ -1,6 +1,6 @@
 # ESTADO ATUAL — Hana Social
 
-Gerado automaticamente por `studio/estado.py` em 18/12/2026 16:33. **Não editar à mão** — para registrar
+Gerado automaticamente por `studio/estado.py` em 18/12/2026 20:32. **Não editar à mão** — para registrar
 decisões, use `DECISOES.md`.
 
 ## Fila (o que ainda vai ao ar)
@@ -26,9 +26,9 @@ decisões, use `DECISOES.md`.
 ## Automação
 Últimas execuções do publicador no GitHub:
 ```
-2026-12-18T14:33:02Z schedule success
-2026-12-18T12:32:26Z push success
-2026-12-18T08:32:33Z push success
+2026-12-18T19:23:28Z schedule success
+2026-12-18T18:29:12Z schedule success
+2026-12-18T17:43:26Z schedule success
 ```
 - Vigia local (Agendador do Windows): próxima execução não encontrada
 - Token renovável automático: FALTA criar studio/.token
@@ -104,22 +104,35 @@ estava certo: ela está de costas do começo ao fim.
 
 ## Últimas mudanças no projeto
 ```
+7c2fbf6 chore: atualiza estado da fila [skip ci]
+2cb73aa chore: atualiza manutenção [skip ci]
+a634698 docs: registra checagem de vigia (30a vez) - HEAD detached sem bug novo
 ce3557d chore: atualiza estado da fila [skip ci]
 a664164 docs: registra checagem de vigia (29a vez) - HEAD detached sem bug novo
 25993da docs: registra checagem de vigia (28a vez) - HEAD detached sem bug novo
 cec8565 docs: registra checagem de vigia (27a vez) - HEAD detached sem bug novo
 d8f9a24 chore: atualiza estado da fila [skip ci]
-f3d1213 docs: registra conserto HEAD detached (26a vez) na checagem 00:3x (vigia da nuvem)
-ac22336 docs: registra conserto HEAD detached (25a vez) na checagem 20:3x (vigia da nuvem)
-6ed3daf chore: atualiza estado da fila [skip ci]
 ```
 Alterações não commitadas:
 ```
-M DECISOES.md
+M  DECISOES.md
 ```
 
 ## Decisões e contexto
 ## Decisões e contexto
+
+## 18/12/2026 (checagem 20:3x, vigia da nuvem) — sem bug novo (HEAD detached de novo, mesma causa de sempre)
+
+Mesma causa raiz das 30 anteriores (container novo sem checkout de branch) —
+`git checkout -B main origin/main` resolve só localmente; nenhum commit preso
+desta vez (`git fetch` confirmou `origin/main` já em `7c2fbf6`, igual ao HEAD
+detached). `gh run list` mostrou as mesmas 4 execuções com sucesso desde a
+última checagem (07:43, 14:33, 18:29, 19:23) — nenhuma falha nova desde a de
+01:57:05Z já analisada (exit 1 intencional do `sentinel.py` por fila com 0
+posts futuros, falta de filmagem, já avisado em 24/08/2026, não repito
+aviso). Fila sem mudança (7 `rejected` + 1 `pending`,
+`2026-08-28_comida-servida`, esperando ele decidir há ~111 dias — decisão
+dele, não minha). `SAUDE-DO-PROJETO.md` sem erro aberto.
 
 ## 18/12/2026 (checagem 16:3x, vigia da nuvem) — sem bug novo (HEAD detached de novo, mesma causa de sempre)
 
