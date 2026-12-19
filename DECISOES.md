@@ -1,5 +1,21 @@
 ## Decisões e contexto
 
+## 19/12/2026 (checagem 04:3x, vigia da nuvem) — sem bug novo (HEAD detached de novo, mesma causa de sempre)
+
+Mesma causa raiz das 32 anteriores (container novo sem checkout de branch) —
+`git checkout -B main origin/main` resolve só localmente; nenhum commit preso
+(`git fetch` confirmou `origin/main` já em `f72b753`, igual ao HEAD
+detached). `gh run list` mostrou 1 falha nova (01:53:14Z) além das já
+analisadas — log conferido com `gh run view --log`: é o `sentinel.py`
+saindo com exit 1 de propósito por "fila com 0 post(s) futuro(s)" (mínimo
+saudável: 2), a mesma causa de falta de filmagem já avisada por
+`mandar_recado.py` em 24/08/2026 — não repito aviso. Não é bug de
+código, o publicador em si rodou e salvou o estado normalmente (push da
+fila teve sucesso logo depois, 847b0bc/d9602a8/f72b753). Fila sem mudança
+(7 `rejected` + 1 `pending`, `2026-08-28_comida-servida`, esperando ele
+decidir há ~112 dias — decisão dele, não minha). `SAUDE-DO-PROJETO.md` sem
+erro aberto (última varredura 13/10/2026).
+
 ## 19/12/2026 (checagem 00:3x, vigia da nuvem) — sem bug novo (HEAD detached de novo, mesma causa de sempre)
 
 Mesma causa raiz das 31 anteriores (container novo sem checkout de branch) —
