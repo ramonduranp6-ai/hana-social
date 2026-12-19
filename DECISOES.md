@@ -1,5 +1,13 @@
 ## Decisões e contexto
 
+## 19/12/2026 (checagem 16:3x, vigia da nuvem) — sem bug novo
+
+`gh run list --workflow=publish.yml` (8 rodadas): sem falha nova desde a
+01:53:14Z já analisada (exit 1 intencional do `sentinel.py`, fila vazia por
+falta de filmagem, já avisado em 24/08/2026). Fila sem mudança (7 `rejected`
++ 1 `pending`, esperando ele decidir há ~112 dias). `SAUDE-DO-PROJETO.md` sem
+erro aberto.
+
 ## 19/12/2026 (checagem 12:3x, vigia da nuvem) — sem bug novo (HEAD detached de novo, mesma causa de sempre)
 
 Mesma causa raiz das 34 anteriores (container novo sem checkout de branch) —
