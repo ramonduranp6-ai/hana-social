@@ -1,5 +1,18 @@
 ## Decisões e contexto
 
+## 19/12/2026 (checagem 00:3x, vigia da nuvem) — sem bug novo (HEAD detached de novo, mesma causa de sempre)
+
+Mesma causa raiz das 31 anteriores (container novo sem checkout de branch) —
+`git checkout -B main origin/main` resolve só localmente; nenhum commit preso
+desta vez (`git fetch` confirmou `origin/main` já em `d9602a8`, igual ao HEAD
+detached). `gh run list` mostrou as mesmas execuções com sucesso desde a
+última checagem (22:56 schedule success) — nenhuma falha nova desde a de
+01:57:05Z do dia 18/12 já analisada (exit 1 intencional do `sentinel.py` por
+fila com 0 posts futuros, falta de filmagem, já avisado em 24/08/2026, não
+repito aviso). Fila sem mudança (7 `rejected` + 1 `pending`,
+`2026-08-28_comida-servida`, esperando ele decidir há ~112 dias — decisão
+dele, não minha). `SAUDE-DO-PROJETO.md` sem erro aberto.
+
 ## 18/12/2026 (checagem 20:3x, vigia da nuvem) — sem bug novo (HEAD detached de novo, mesma causa de sempre)
 
 Mesma causa raiz das 30 anteriores (container novo sem checkout de branch) —

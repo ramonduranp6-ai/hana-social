@@ -1,6 +1,6 @@
 # ESTADO ATUAL — Hana Social
 
-Gerado automaticamente por `studio/estado.py` em 18/12/2026 20:32. **Não editar à mão** — para registrar
+Gerado automaticamente por `studio/estado.py` em 19/12/2026 00:32. **Não editar à mão** — para registrar
 decisões, use `DECISOES.md`.
 
 ## Fila (o que ainda vai ao ar)
@@ -26,9 +26,9 @@ decisões, use `DECISOES.md`.
 ## Automação
 Últimas execuções do publicador no GitHub:
 ```
+2026-12-18T22:56:55Z schedule success
+2026-12-18T20:32:40Z push success
 2026-12-18T19:23:28Z schedule success
-2026-12-18T18:29:12Z schedule success
-2026-12-18T17:43:26Z schedule success
 ```
 - Vigia local (Agendador do Windows): próxima execução não encontrada
 - Token renovável automático: FALTA criar studio/.token
@@ -104,6 +104,7 @@ estava certo: ela está de costas do começo ao fim.
 
 ## Últimas mudanças no projeto
 ```
+d9602a8 docs: registra checagem 20:3x (vigia da nuvem) — sem bug novo, HEAD ja em main
 7c2fbf6 chore: atualiza estado da fila [skip ci]
 2cb73aa chore: atualiza manutenção [skip ci]
 a634698 docs: registra checagem de vigia (30a vez) - HEAD detached sem bug novo
@@ -111,15 +112,28 @@ ce3557d chore: atualiza estado da fila [skip ci]
 a664164 docs: registra checagem de vigia (29a vez) - HEAD detached sem bug novo
 25993da docs: registra checagem de vigia (28a vez) - HEAD detached sem bug novo
 cec8565 docs: registra checagem de vigia (27a vez) - HEAD detached sem bug novo
-d8f9a24 chore: atualiza estado da fila [skip ci]
 ```
 Alterações não commitadas:
 ```
-M  DECISOES.md
+M DECISOES.md
+ M ESTADO-ATUAL.md
 ```
 
 ## Decisões e contexto
 ## Decisões e contexto
+
+## 19/12/2026 (checagem 00:3x, vigia da nuvem) — sem bug novo (HEAD detached de novo, mesma causa de sempre)
+
+Mesma causa raiz das 31 anteriores (container novo sem checkout de branch) —
+`git checkout -B main origin/main` resolve só localmente; nenhum commit preso
+desta vez (`git fetch` confirmou `origin/main` já em `d9602a8`, igual ao HEAD
+detached). `gh run list` mostrou as mesmas execuções com sucesso desde a
+última checagem (22:56 schedule success) — nenhuma falha nova desde a de
+01:57:05Z do dia 18/12 já analisada (exit 1 intencional do `sentinel.py` por
+fila com 0 posts futuros, falta de filmagem, já avisado em 24/08/2026, não
+repito aviso). Fila sem mudança (7 `rejected` + 1 `pending`,
+`2026-08-28_comida-servida`, esperando ele decidir há ~112 dias — decisão
+dele, não minha). `SAUDE-DO-PROJETO.md` sem erro aberto.
 
 ## 18/12/2026 (checagem 20:3x, vigia da nuvem) — sem bug novo (HEAD detached de novo, mesma causa de sempre)
 
