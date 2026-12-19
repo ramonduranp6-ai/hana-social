@@ -1,6 +1,6 @@
 # ESTADO ATUAL — Hana Social
 
-Gerado automaticamente por `studio/estado.py` em 19/12/2026 16:31. **Não editar à mão** — para registrar
+Gerado automaticamente por `studio/estado.py` em 19/12/2026 20:32. **Não editar à mão** — para registrar
 decisões, use `DECISOES.md`.
 
 ## Fila (o que ainda vai ao ar)
@@ -26,9 +26,9 @@ decisões, use `DECISOES.md`.
 ## Automação
 Últimas execuções do publicador no GitHub:
 ```
-2026-12-19T13:27:15Z schedule success
-2026-12-19T12:32:26Z push success
-2026-12-19T08:32:45Z push success
+2026-12-19T17:57:22Z schedule success
+2026-12-19T17:46:01Z schedule success
+2026-12-19T17:07:57Z schedule success
 ```
 - Vigia local (Agendador do Windows): próxima execução não encontrada
 - Token renovável automático: FALTA criar studio/.token
@@ -104,19 +104,14 @@ estava certo: ela está de costas do começo ao fim.
 
 ## Últimas mudanças no projeto
 ```
+4387792 chore: atualiza estado da fila [skip ci]
+6c2e272 chore: atualiza manutenção [skip ci]
+94ad44c docs: registra checagem 16:3x (vigia da nuvem) — sem bug novo
 e0e0d77 chore: atualiza estado da fila [skip ci]
 2964c6c docs: registra checagem 12:3x (vigia da nuvem) — sem bug novo
 17fa36d docs: registra checagem 08:3x (vigia da nuvem) — sem bug novo
 28d23fc chore: atualiza estado da fila [skip ci]
 b669f7b docs: registra checagem 04:3x (vigia da nuvem) — sem bug novo
-f72b753 chore: atualiza estado da fila [skip ci]
-847b0bc docs: registra checagem 00:3x (vigia da nuvem) — sem bug novo, HEAD ja em main
-d9602a8 docs: registra checagem 20:3x (vigia da nuvem) — sem bug novo, HEAD ja em main
-```
-Alterações não commitadas:
-```
-M DECISOES.md
- M ESTADO-ATUAL.md
 ```
 
 ## Decisões e contexto
