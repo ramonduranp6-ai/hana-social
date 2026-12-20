@@ -1,6 +1,6 @@
 # ESTADO ATUAL — Hana Social
 
-Gerado automaticamente por `studio/estado.py` em 20/12/2026 12:31. **Não editar à mão** — para registrar
+Gerado automaticamente por `studio/estado.py` em 20/12/2026 20:32. **Não editar à mão** — para registrar
 decisões, use `DECISOES.md`.
 
 ## Fila (o que ainda vai ao ar)
@@ -26,9 +26,9 @@ decisões, use `DECISOES.md`.
 ## Automação
 Últimas execuções do publicador no GitHub:
 ```
-2026-12-20T09:37:28Z schedule success
-2026-12-20T08:32:47Z push success
-2026-12-20T04:32:36Z push success
+2026-12-20T19:28:42Z schedule success
+2026-12-20T18:01:12Z schedule success
+2026-12-20T17:21:06Z schedule success
 ```
 - Vigia local (Agendador do Windows): próxima execução não encontrada
 - Token renovável automático: FALTA criar studio/.token
@@ -104,18 +104,65 @@ estava certo: ela está de costas do começo ao fim.
 
 ## Últimas mudanças no projeto
 ```
+f0714ef chore: atualiza estado da fila [skip ci]
+52aedcc chore: atualiza manutenção [skip ci]
+524e311 docs: registra checagem 16:3x (vigia da nuvem) — sem bug novo
+89d1ce6 chore: atualiza estado da fila [skip ci]
+149a7ce docs: registra checagem 12:3x (vigia da nuvem) — sem bug novo
 842a500 chore: atualiza estado da fila [skip ci]
 db8e93b docs: registra checagem 08:3x (vigia da nuvem) — sem bug novo
 dd05954 docs: registra checagem 04:3x (vigia da nuvem) — sem bug novo
-625db40 chore: atualiza estado da fila [skip ci]
-7f92b06 chore: atualiza estado da fila [skip ci]
-35bd3e2 chore: atualiza estado da fila [skip ci]
-9563cef chore: atualiza estado da fila [skip ci]
-4387792 chore: atualiza estado da fila [skip ci]
+```
+Alterações não commitadas:
+```
+M DECISOES.md
 ```
 
 ## Decisões e contexto
 ## Decisões e contexto
+
+## 20/12/2026 (checagem 20:3x, vigia da nuvem) — sem bug novo (HEAD detached de novo, mesma causa de sempre)
+
+Mesma causa raiz de sempre (container novo sem checkout de branch) —
+`git fetch` + `git reset --hard origin/main` resolveu só localmente (a
+primeira tentativa de `checkout -B` pegou um `origin/main` em cache
+stale, `e0e0d77`; depois do fetch bateu com o real, `f0714ef`); nenhum
+commit preso. `gh run list --workflow=publish.yml` sem falha nova desde a
+de 03:00:52Z já analisada nas checagens 04:3x/08:3x/12:3x/16:3x de hoje:
+exit 1 intencional do `sentinel.py` por fila com 0 posts futuros, falta de
+filmagem, avisado em 24/08/2026, não repito aviso. Fila sem mudança (7
+`rejected` + 1 `pending`, `2026-08-28_comida-servida`, esperando ele
+decidir há ~115 dias — decisão dele, não minha). `SAUDE-DO-PROJETO.md` sem
+erro aberto (última varredura 13/10/2026).
+
+## 20/12/2026 (checagem 16:3x, vigia da nuvem) — sem bug novo (HEAD detached de novo, mesma causa de sempre)
+
+Mesma causa raiz de sempre (container novo sem checkout de branch) —
+`git checkout -B main origin/main` resolve só localmente; nenhum commit
+preso (`origin/main` já em `89d1ce6`, igual ao HEAD detached antes do
+checkout). `gh run list --workflow=publish.yml` sem falha nova desde a de
+03:00:52Z já analisada nas checagens 04:3x/08:3x/12:3x de hoje: exit 1
+intencional do `sentinel.py` por fila com 0 posts futuros, falta de
+filmagem, avisado em 24/08/2026, não repito aviso. Fila sem mudança (7
+`rejected` + 1 `pending`, `2026-08-28_comida-servida`, esperando ele
+decidir há ~115 dias — decisão dele, não minha). `SAUDE-DO-PROJETO.md` sem
+erro aberto (última varredura 13/10/2026).
+
+## 20/12/2026 (checagem 12:3x, vigia da nuvem) — sem bug novo (HEAD detached de novo, mesma causa de sempre)
+
+Mesma causa raiz de sempre (container novo sem checkout de branch) —
+`git checkout -B main origin/main` resolve só localmente; nenhum commit
+preso (`gh api repos/.../commits/main` confirmou `origin/main` já em
+`842a500`, igual ao HEAD detached antes do checkout — uma primeira leitura
+do remote-tracking local deu um hash mais antigo, `e0e0d77`, só por cache
+stale do `git fetch`, não por push perdido). `gh run list --workflow=publish.yml`
+mostrou 1 falha desde a última checagem (03:00:52Z) — já é a mesma
+analisada nas checagens 04:3x e 08:3x de hoje: exit 1 intencional do
+`sentinel.py` por fila com 0 posts futuros, falta de filmagem, avisado em
+24/08/2026, não repito aviso. Sem falha nova além dela. Fila sem mudança
+(7 `rejected` + 1 `pending`, `2026-08-28_comida-servida`, esperando ele
+decidir há ~115 dias — decisão dele, não minha). `SAUDE-DO-PROJETO.md` sem
+erro aberto (última varredura 13/10/2026).
 
 ## 20/12/2026 (checagem 08:3x, vigia da nuvem) — sem bug novo (HEAD detached de novo, mesma causa de sempre)
 
