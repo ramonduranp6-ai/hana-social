@@ -1,5 +1,21 @@
 ## Decisões e contexto
 
+## 20/12/2026 (checagem 12:3x, vigia da nuvem) — sem bug novo (HEAD detached de novo, mesma causa de sempre)
+
+Mesma causa raiz de sempre (container novo sem checkout de branch) —
+`git checkout -B main origin/main` resolve só localmente; nenhum commit
+preso (`gh api repos/.../commits/main` confirmou `origin/main` já em
+`842a500`, igual ao HEAD detached antes do checkout — uma primeira leitura
+do remote-tracking local deu um hash mais antigo, `e0e0d77`, só por cache
+stale do `git fetch`, não por push perdido). `gh run list --workflow=publish.yml`
+mostrou 1 falha desde a última checagem (03:00:52Z) — já é a mesma
+analisada nas checagens 04:3x e 08:3x de hoje: exit 1 intencional do
+`sentinel.py` por fila com 0 posts futuros, falta de filmagem, avisado em
+24/08/2026, não repito aviso. Sem falha nova além dela. Fila sem mudança
+(7 `rejected` + 1 `pending`, `2026-08-28_comida-servida`, esperando ele
+decidir há ~115 dias — decisão dele, não minha). `SAUDE-DO-PROJETO.md` sem
+erro aberto (última varredura 13/10/2026).
+
 ## 20/12/2026 (checagem 08:3x, vigia da nuvem) — sem bug novo (HEAD detached de novo, mesma causa de sempre)
 
 Mesma causa raiz de sempre (container novo sem checkout de branch) —
