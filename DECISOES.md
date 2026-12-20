@@ -1,5 +1,18 @@
 ## Decisões e contexto
 
+## 20/12/2026 (checagem 04:3x, vigia da nuvem) — sem bug novo
+
+`gh run list --workflow=publish.yml` mostrou 1 falha nova (03:00:52Z) além
+das já analisadas — log conferido com `gh run view --log`: é o
+`sentinel.py` saindo com exit 1 de propósito por "fila com 0 post(s)
+futuro(s)" (mínimo saudável: 2), mesma causa de falta de filmagem já
+avisada por `mandar_recado.py` em 24/08/2026 — não repito aviso. Não é bug
+de código; o publicador em si rodou e salvou o estado normalmente (push
+`625db40` logo depois, "estado salvo (tentativa 1)"). Fila sem mudança (7
+`rejected` + 1 `pending`, `2026-08-28_comida-servida`, esperando ele
+decidir há ~115 dias — decisão dele, não minha). `SAUDE-DO-PROJETO.md` sem
+erro aberto (última varredura 13/10/2026).
+
 ## 19/12/2026 (checagem 16:3x, vigia da nuvem) — sem bug novo
 
 `gh run list --workflow=publish.yml` (8 rodadas): sem falha nova desde a
