@@ -1,5 +1,16 @@
 ## Decisões e contexto
 
+## 21/12/2026 (checagem 04:3x, vigia da nuvem) — sem bug novo
+
+Nova falha às 01:44:23Z no `gh run list --workflow=publish.yml` (a anterior
+era só sucesso) — `gh run view --log` mostra exit 1 intencional do
+`sentinel.py`: fila com 0 posts futuros, falta de filmagem, mesma causa já
+avisada em 24/08/2026, não repito aviso. Nada de erro real no publicador
+(post/commit/push do estado funcionaram normalmente no mesmo run). Fila sem
+mudança (7 `rejected` + 1 `pending`, `2026-08-28_comida-servida`, esperando
+ele decidir — decisão dele, não minha). `SAUDE-DO-PROJETO.md` sem erro
+aberto (última varredura 13/10/2026).
+
 ## 21/12/2026 (checagem 00:3x, vigia da nuvem) — sem bug novo (HEAD detached de novo, mesma causa de sempre)
 
 Mesma causa raiz de sempre (container novo sem checkout de branch) —
