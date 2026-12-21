@@ -1,6 +1,6 @@
 # ESTADO ATUAL — Hana Social
 
-Gerado automaticamente por `studio/estado.py` em 21/12/2026 04:32. **Não editar à mão** — para registrar
+Gerado automaticamente por `studio/estado.py` em 21/12/2026 08:32. **Não editar à mão** — para registrar
 decisões, use `DECISOES.md`.
 
 ## Fila (o que ainda vai ao ar)
@@ -26,9 +26,9 @@ decisões, use `DECISOES.md`.
 ## Automação
 Últimas execuções do publicador no GitHub:
 ```
+2026-12-21T08:12:09Z schedule success
+2026-12-21T04:32:27Z push success
 2026-12-21T01:44:23Z schedule failure
-2026-12-21T00:32:05Z push success
-2026-12-20T22:39:54Z schedule success
 ```
 - Vigia local (Agendador do Windows): próxima execução não encontrada
 - Token renovável automático: FALTA criar studio/.token
@@ -104,14 +104,14 @@ estava certo: ela está de costas do começo ao fim.
 
 ## Últimas mudanças no projeto
 ```
+b2af29a chore: atualiza estado da fila [skip ci]
+c58ae00 docs: registra checagem 04:3x (vigia da nuvem) — sem bug novo
 20cabb5 chore: atualiza estado da fila [skip ci]
 e110dd6 docs: registra checagem 00:3x (vigia da nuvem) — sem bug novo
 682139d docs: registra checagem 20:3x (vigia da nuvem) — sem bug novo
 f0714ef chore: atualiza estado da fila [skip ci]
 52aedcc chore: atualiza manutenção [skip ci]
 524e311 docs: registra checagem 16:3x (vigia da nuvem) — sem bug novo
-89d1ce6 chore: atualiza estado da fila [skip ci]
-149a7ce docs: registra checagem 12:3x (vigia da nuvem) — sem bug novo
 ```
 Alterações não commitadas:
 ```
@@ -121,6 +121,16 @@ M DECISOES.md
 
 ## Decisões e contexto
 ## Decisões e contexto
+
+## 21/12/2026 (checagem 08:3x, vigia da nuvem) — sem bug novo
+
+Mesma causa de sempre: exit 1 intencional do `sentinel.py` às 01:44:23Z (fila
+com 0 posts futuros, falta de filmagem) — já avisado em 24/08/2026, não
+repito. Runs seguintes (04:32 push, 08:12 schedule) voltaram a `success`
+porque o dedupe diário já tinha marcado o alarme. Nenhum erro real no
+publicador. Fila sem mudança (7 `rejected` + 1 `pending`,
+`2026-08-28_comida-servida`, esperando ele decidir). `SAUDE-DO-PROJETO.md`
+sem erro aberto (última varredura 13/10/2026).
 
 ## 21/12/2026 (checagem 04:3x, vigia da nuvem) — sem bug novo
 
