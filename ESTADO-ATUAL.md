@@ -104,6 +104,7 @@ estava certo: ela está de costas do começo ao fim.
 
 ## Últimas mudanças no projeto
 ```
+39a22ef docs: registra checagem 08:3x (vigia da nuvem) — sem bug novo
 b2af29a chore: atualiza estado da fila [skip ci]
 c58ae00 docs: registra checagem 04:3x (vigia da nuvem) — sem bug novo
 20cabb5 chore: atualiza estado da fila [skip ci]
@@ -111,12 +112,6 @@ e110dd6 docs: registra checagem 00:3x (vigia da nuvem) — sem bug novo
 682139d docs: registra checagem 20:3x (vigia da nuvem) — sem bug novo
 f0714ef chore: atualiza estado da fila [skip ci]
 52aedcc chore: atualiza manutenção [skip ci]
-524e311 docs: registra checagem 16:3x (vigia da nuvem) — sem bug novo
-```
-Alterações não commitadas:
-```
-M DECISOES.md
- M ESTADO-ATUAL.md
 ```
 
 ## Decisões e contexto
