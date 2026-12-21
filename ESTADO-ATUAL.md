@@ -1,6 +1,6 @@
 # ESTADO ATUAL — Hana Social
 
-Gerado automaticamente por `studio/estado.py` em 20/12/2026 20:32. **Não editar à mão** — para registrar
+Gerado automaticamente por `studio/estado.py` em 21/12/2026 00:32. **Não editar à mão** — para registrar
 decisões, use `DECISOES.md`.
 
 ## Fila (o que ainda vai ao ar)
@@ -26,9 +26,9 @@ decisões, use `DECISOES.md`.
 ## Automação
 Últimas execuções do publicador no GitHub:
 ```
+2026-12-20T22:39:54Z schedule success
+2026-12-20T20:32:31Z push success
 2026-12-20T19:28:42Z schedule success
-2026-12-20T18:01:12Z schedule success
-2026-12-20T17:21:06Z schedule success
 ```
 - Vigia local (Agendador do Windows): próxima execução não encontrada
 - Token renovável automático: FALTA criar studio/.token
@@ -104,6 +104,7 @@ estava certo: ela está de costas do começo ao fim.
 
 ## Últimas mudanças no projeto
 ```
+682139d docs: registra checagem 20:3x (vigia da nuvem) — sem bug novo
 f0714ef chore: atualiza estado da fila [skip ci]
 52aedcc chore: atualiza manutenção [skip ci]
 524e311 docs: registra checagem 16:3x (vigia da nuvem) — sem bug novo
@@ -111,15 +112,26 @@ f0714ef chore: atualiza estado da fila [skip ci]
 149a7ce docs: registra checagem 12:3x (vigia da nuvem) — sem bug novo
 842a500 chore: atualiza estado da fila [skip ci]
 db8e93b docs: registra checagem 08:3x (vigia da nuvem) — sem bug novo
-dd05954 docs: registra checagem 04:3x (vigia da nuvem) — sem bug novo
 ```
 Alterações não commitadas:
 ```
 M DECISOES.md
+ M ESTADO-ATUAL.md
 ```
 
 ## Decisões e contexto
 ## Decisões e contexto
+
+## 21/12/2026 (checagem 00:3x, vigia da nuvem) — sem bug novo (HEAD detached de novo, mesma causa de sempre)
+
+Mesma causa raiz de sempre (container novo sem checkout de branch) —
+`git fetch` + `git checkout -B main origin/main` resolveu só localmente
+(bateu com `origin/main` real, `682139d`); nenhum commit preso. `gh run
+list --workflow=publish.yml` só sucesso nas últimas 5 execuções, sem
+falha nova. Fila sem mudança (7 `rejected` + 1 `pending`,
+`2026-08-28_comida-servida`, esperando ele decidir — decisão dele, não
+minha). `SAUDE-DO-PROJETO.md` sem erro aberto (última varredura
+13/10/2026).
 
 ## 20/12/2026 (checagem 20:3x, vigia da nuvem) — sem bug novo (HEAD detached de novo, mesma causa de sempre)
 

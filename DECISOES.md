@@ -1,5 +1,16 @@
 ## Decisões e contexto
 
+## 21/12/2026 (checagem 00:3x, vigia da nuvem) — sem bug novo (HEAD detached de novo, mesma causa de sempre)
+
+Mesma causa raiz de sempre (container novo sem checkout de branch) —
+`git fetch` + `git checkout -B main origin/main` resolveu só localmente
+(bateu com `origin/main` real, `682139d`); nenhum commit preso. `gh run
+list --workflow=publish.yml` só sucesso nas últimas 5 execuções, sem
+falha nova. Fila sem mudança (7 `rejected` + 1 `pending`,
+`2026-08-28_comida-servida`, esperando ele decidir — decisão dele, não
+minha). `SAUDE-DO-PROJETO.md` sem erro aberto (última varredura
+13/10/2026).
+
 ## 20/12/2026 (checagem 20:3x, vigia da nuvem) — sem bug novo (HEAD detached de novo, mesma causa de sempre)
 
 Mesma causa raiz de sempre (container novo sem checkout de branch) —
