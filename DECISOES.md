@@ -1,5 +1,20 @@
 ## Decisões e contexto
 
+## 21/12/2026 (checagem 16:3x, vigia da nuvem) — sem bug novo (HEAD detached de novo, mesma causa de sempre)
+
+Mesma causa raiz de sempre (container novo sem checkout de branch) —
+`git fetch` + `git checkout -B main origin/main` resolveu só localmente
+(bateu com `origin/main` real, `702a4a0`); nenhum commit preso.
+`gh run list --workflow=publish.yml` sem falha nova desde a de
+01:44:23Z já analisada nas checagens 04:3x/08:3x de hoje: exit 1
+intencional do `sentinel.py` por fila com 0 posts futuros, falta de
+filmagem, avisado em 24/08/2026, não repito aviso (dedupe diário do
+próprio sentinel já confirmou isso nos runs de 04:32 e 08:12, ambos
+`success`). Fila sem mudança (7 `rejected` + 1 `pending`,
+`2026-08-28_comida-servida`, esperando ele decidir há ~114 dias —
+decisão dele, não minha). `SAUDE-DO-PROJETO.md` sem erro aberto (última
+varredura 13/10/2026).
+
 ## 21/12/2026 (checagem 08:3x, vigia da nuvem) — sem bug novo
 
 Mesma causa de sempre: exit 1 intencional do `sentinel.py` às 01:44:23Z (fila
