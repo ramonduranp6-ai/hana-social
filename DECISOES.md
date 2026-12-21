@@ -1,5 +1,15 @@
 ## Decisões e contexto
 
+## 21/12/2026 (checagem 20:3x, vigia da nuvem) — sem bug novo
+
+Nenhum ALARME em `studio/estado.py --mostrar`. `gh run list --workflow=publish.yml`
+sem falha nova desde a de 01:44:23Z, já analisada nas checagens anteriores de hoje
+(exit 1 intencional do `sentinel.py` por fila com 0 posts futuros, falta de filmagem,
+avisado em 24/08/2026, não repito aviso). Runs de 16:32:34Z e 18:02:35Z voltaram
+`success`. Fila sem mudança (7 `rejected` + 1 `pending`, `2026-08-28_comida-servida`,
+esperando ele decidir — decisão dele, não minha). `SAUDE-DO-PROJETO.md` sem erro
+aberto (última varredura 13/10/2026).
+
 ## 21/12/2026 (checagem 16:3x, vigia da nuvem) — sem bug novo (HEAD detached de novo, mesma causa de sempre)
 
 Mesma causa raiz de sempre (container novo sem checkout de branch) —
