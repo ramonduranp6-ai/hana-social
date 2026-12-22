@@ -1,6 +1,6 @@
 # ESTADO ATUAL — Hana Social
 
-Gerado automaticamente por `studio/estado.py` em 21/12/2026 20:31. **Não editar à mão** — para registrar
+Gerado automaticamente por `studio/estado.py` em 22/12/2026 00:31. **Não editar à mão** — para registrar
 decisões, use `DECISOES.md`.
 
 ## Fila (o que ainda vai ao ar)
@@ -26,9 +26,9 @@ decisões, use `DECISOES.md`.
 ## Automação
 Últimas execuções do publicador no GitHub:
 ```
-2026-12-21T18:02:35Z schedule success
-2026-12-21T16:32:34Z push success
-2026-12-21T08:12:09Z schedule success
+2026-12-21T21:52:49Z schedule success
+2026-12-21T21:05:21Z schedule success
+2026-12-21T20:32:04Z push success
 ```
 - Vigia local (Agendador do Windows): próxima execução não encontrada
 - Token renovável automático: FALTA criar studio/.token
@@ -104,18 +104,28 @@ estava certo: ela está de costas do começo ao fim.
 
 ## Últimas mudanças no projeto
 ```
+74c8c97 chore: atualiza manutenção [skip ci]
+e952ebc docs: registra checagem 20:3x (vigia da nuvem) — sem bug novo
 15bbd31 chore: atualiza estado da fila [skip ci]
 9918489 docs: registra checagem 16:3x (vigia da nuvem) — sem bug novo
 702a4a0 chore: atualiza estado da fila [skip ci]
 8269d9e chore: atualiza estado da fila [skip ci]
 39a22ef docs: registra checagem 08:3x (vigia da nuvem) — sem bug novo
 b2af29a chore: atualiza estado da fila [skip ci]
-c58ae00 docs: registra checagem 04:3x (vigia da nuvem) — sem bug novo
-20cabb5 chore: atualiza estado da fila [skip ci]
 ```
 
 ## Decisões e contexto
 ## Decisões e contexto
+
+## 21/12/2026 (checagem 20:3x, vigia da nuvem) — sem bug novo
+
+Nenhum ALARME em `studio/estado.py --mostrar`. `gh run list --workflow=publish.yml`
+sem falha nova desde a de 01:44:23Z, já analisada nas checagens anteriores de hoje
+(exit 1 intencional do `sentinel.py` por fila com 0 posts futuros, falta de filmagem,
+avisado em 24/08/2026, não repito aviso). Runs de 16:32:34Z e 18:02:35Z voltaram
+`success`. Fila sem mudança (7 `rejected` + 1 `pending`, `2026-08-28_comida-servida`,
+esperando ele decidir — decisão dele, não minha). `SAUDE-DO-PROJETO.md` sem erro
+aberto (última varredura 13/10/2026).
 
 ## 21/12/2026 (checagem 16:3x, vigia da nuvem) — sem bug novo (HEAD detached de novo, mesma causa de sempre)
 
