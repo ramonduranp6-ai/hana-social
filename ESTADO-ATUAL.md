@@ -1,6 +1,6 @@
 # ESTADO ATUAL — Hana Social
 
-Gerado automaticamente por `studio/estado.py` em 22/12/2026 08:32. **Não editar à mão** — para registrar
+Gerado automaticamente por `studio/estado.py` em 22/12/2026 12:31. **Não editar à mão** — para registrar
 decisões, use `DECISOES.md`.
 
 ## Fila (o que ainda vai ao ar)
@@ -26,9 +26,9 @@ decisões, use `DECISOES.md`.
 ## Automação
 Últimas execuções do publicador no GitHub:
 ```
+2026-12-22T08:32:11Z push success
 2026-12-22T07:12:39Z schedule success
 2026-12-22T04:32:19Z push success
-2026-12-22T00:54:22Z schedule failure
 ```
 - Vigia local (Agendador do Windows): próxima execução não encontrada
 - Token renovável automático: FALTA criar studio/.token
@@ -104,6 +104,7 @@ estava certo: ela está de costas do começo ao fim.
 
 ## Últimas mudanças no projeto
 ```
+af8ae2d docs: registra checagem 08:3x (vigia da nuvem) — sem bug novo
 ede3e28 chore: atualiza estado da fila [skip ci]
 858caae chore: atualiza estado da fila [skip ci]
 b0580df docs: registra checagem 04:3x (vigia da nuvem) — sem bug novo
@@ -111,7 +112,6 @@ a426f87 chore: atualiza estado da fila [skip ci]
 ff1f28a chore: atualiza estado da fila [skip ci]
 74c8c97 chore: atualiza manutenção [skip ci]
 e952ebc docs: registra checagem 20:3x (vigia da nuvem) — sem bug novo
-15bbd31 chore: atualiza estado da fila [skip ci]
 ```
 Alterações não commitadas:
 ```
@@ -121,6 +121,15 @@ M DECISOES.md
 
 ## Decisões e contexto
 ## Decisões e contexto
+
+## 22/12/2026 (checagem 12:3x, vigia da nuvem) — sem bug novo
+
+Sem ALARME em `studio/estado.py --mostrar`. `gh run list --workflow=publish.yml`
+sem falha nova desde a de 00:54:22Z, já analisada nas checagens 04:3x e 08:3x
+de hoje (mesma causa: exit 1 intencional do `sentinel.py`, fila com 0 posts
+futuros, falta de filmagem, avisado em 24/08/2026, não repito aviso). Run de
+08:32:11Z voltou `success`. Fila sem mudança (7 `rejected` + 1 `pending`,
+`2026-08-28_comida-servida`, esperando ele decidir — decisão dele, não minha).
 
 ## 22/12/2026 (checagem 08:3x, vigia da nuvem) — sem bug novo (HEAD detached de novo, mesma causa de sempre)
 
