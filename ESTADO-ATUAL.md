@@ -1,6 +1,6 @@
 # ESTADO ATUAL — Hana Social
 
-Gerado automaticamente por `studio/estado.py` em 23/12/2026 08:31. **Não editar à mão** — para registrar
+Gerado automaticamente por `studio/estado.py` em 23/12/2026 20:31. **Não editar à mão** — para registrar
 decisões, use `DECISOES.md`.
 
 ## Fila (o que ainda vai ao ar)
@@ -26,9 +26,9 @@ decisões, use `DECISOES.md`.
 ## Automação
 Últimas execuções do publicador no GitHub:
 ```
-2026-12-23T06:51:38Z schedule success
-2026-12-23T00:56:31Z schedule failure
-2026-12-23T00:32:03Z push success
+2026-12-23T20:20:54Z schedule success
+2026-12-23T19:43:54Z schedule success
+2026-12-23T19:01:05Z schedule success
 ```
 - Vigia local (Agendador do Windows): próxima execução não encontrada
 - Token renovável automático: FALTA criar studio/.token
@@ -104,18 +104,60 @@ estava certo: ela está de costas do começo ao fim.
 
 ## Últimas mudanças no projeto
 ```
+90079dc chore: atualiza manutenção [skip ci]
+dc061aa docs: registra checagem 16:3x (vigia da nuvem) — sem bug novo
+974eb5f chore: atualiza estado da fila [skip ci]
+2fae525 docs: registra checagem 12:3x (vigia da nuvem) — sem bug novo
+2c3b4fd chore: atualiza estado da fila [skip ci]
 f4130fc chore: atualiza estado da fila [skip ci]
 f81ece4 docs: registra checagem 04:3x (vigia da nuvem) — sem bug novo
 4a128c1 chore: atualiza estado da fila [skip ci]
-6f882fa chore: atualiza estado da fila [skip ci]
-9745b1d docs: registra checagem 00:3x (vigia da nuvem) — sem bug novo
-9c501eb chore: atualiza estado da fila [skip ci]
-77a9a50 docs: registra checagem 20:3x (vigia da nuvem) — sem bug novo
-5638737 chore: atualiza manutenção [skip ci]
+```
+Alterações não commitadas:
+```
+M DECISOES.md
+ M ESTADO-ATUAL.md
 ```
 
 ## Decisões e contexto
 ## Decisões e contexto
+
+## 23/12/2026 (checagem 20:3x, vigia da nuvem) — sem bug novo
+
+Sem ALARME em `studio/estado.py --mostrar`. `gh run list --workflow=publish.yml`
+sem falha nova desde a de 23/12 00:56:31Z, já analisada nas checagens
+anteriores (mesma causa de sempre: fila com 0 posts futuros, falta de
+filmagem — não é bug de código, avisado ao Ramón em 24/08/2026, não repito
+aviso). Runs de 14:33:04Z, 19:43:54Z e 20:20:54Z voltaram `success`. Fila sem
+mudança (7 `rejected` + 1 `pending`, `2026-08-28_comida-servida`, esperando
+ele decidir — decisão dele, não minha).
+
+## 23/12/2026 (checagem 16:3x, vigia da nuvem) — sem bug novo
+
+Sem ALARME em `studio/estado.py --mostrar`. `gh run list --workflow=publish.yml`
+sem falha nova desde a de 23/12 00:56:31Z, já analisada nas checagens
+anteriores (mesma causa de sempre: exit 1 intencional do `publisher/sentinel.py`,
+fila com 0 posts futuros, mínimo saudável 2, falta de filmagem — não é bug de
+código, avisado ao Ramón em 24/08/2026, não repito aviso). Runs de 12:32:21Z e
+14:33:04Z voltaram `success`. HEAD detached de novo (container novo, mesma
+causa raiz de sempre) — `git fetch` + `git checkout -B main origin/main`
+resolveu só localmente, bateu com `origin/main` real (`974eb5f`); nenhum
+commit preso. Fila sem mudança (7 `rejected` + 1 `pending`,
+`2026-08-28_comida-servida`, esperando ele decidir — decisão dele, não minha).
+
+## 23/12/2026 (checagem 12:3x, vigia da nuvem) — sem bug novo
+
+Sem ALARME em `studio/estado.py --mostrar`. `gh run list --workflow=publish.yml`
+mostra 1 run `failure` desde a checagem anterior (23/12 00:56:31Z), já
+analisada nessa checagem (mesma causa de sempre: exit 1 intencional do
+`publisher/sentinel.py`, fila com 0 posts futuros, mínimo saudável 2, falta
+de filmagem — não é bug de código, avisado ao Ramón em 24/08/2026, não repito
+aviso). Runs de 06:51:38Z e 20:55:37Z/20:04:25Z (22/12) voltaram `success`.
+HEAD detached de novo (container novo, mesma causa raiz de sempre) —
+`git fetch` + `git checkout -B main origin/main` resolveu só localmente,
+bateu com `origin/main` real (`2c3b4fd`); nenhum commit preso. Fila sem
+mudança (7 `rejected` + 1 `pending`, `2026-08-28_comida-servida`, esperando
+ele decidir — decisão dele, não minha).
 
 ## 23/12/2026 (checagem 04:3x, vigia da nuvem) — sem bug novo
 
