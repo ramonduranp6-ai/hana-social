@@ -1,5 +1,14 @@
 ## Decisões e contexto
 
+## 23/12/2026 (checagem 00:3x, vigia da nuvem) — sem bug novo
+
+Sem ALARME em `studio/estado.py --mostrar`. `gh run list --workflow=publish.yml`
+sem falha nova desde a de 22/12 00:54:22Z, já analisada e sem novidade (mesma
+causa: exit 1 intencional do `sentinel.py`, fila com 0 posts futuros, falta
+de filmagem, avisado em 24/08/2026, não repito aviso). Últimos 4 runs
+`success`. Fila sem mudança (7 `rejected` + 1 `pending`,
+`2026-08-28_comida-servida`, esperando ele decidir — decisão dele, não minha).
+
 ## 22/12/2026 (checagem 20:3x, vigia da nuvem) — sem bug novo
 
 Sem ALARME em `studio/estado.py --mostrar`. `gh run list --workflow=publish.yml`
