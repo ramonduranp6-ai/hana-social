@@ -1,6 +1,6 @@
 # ESTADO ATUAL — Hana Social
 
-Gerado automaticamente por `studio/estado.py` em 22/12/2026 20:31. **Não editar à mão** — para registrar
+Gerado automaticamente por `studio/estado.py` em 23/12/2026 00:31. **Não editar à mão** — para registrar
 decisões, use `DECISOES.md`.
 
 ## Fila (o que ainda vai ao ar)
@@ -26,9 +26,9 @@ decisões, use `DECISOES.md`.
 ## Automação
 Últimas execuções do publicador no GitHub:
 ```
+2026-12-22T20:55:37Z schedule success
 2026-12-22T20:04:25Z schedule success
 2026-12-22T19:22:04Z schedule success
-2026-12-22T16:32:09Z push success
 ```
 - Vigia local (Agendador do Windows): próxima execução não encontrada
 - Token renovável automático: FALTA criar studio/.token
@@ -104,18 +104,27 @@ estava certo: ela está de costas do começo ao fim.
 
 ## Últimas mudanças no projeto
 ```
+9c501eb chore: atualiza estado da fila [skip ci]
+77a9a50 docs: registra checagem 20:3x (vigia da nuvem) — sem bug novo
 5638737 chore: atualiza manutenção [skip ci]
 878aafc docs: registra checagem 16:3x (vigia da nuvem) — sem bug novo
 d7fc469 docs: registra checagem 12:3x (vigia da nuvem) — sem bug novo
 af8ae2d docs: registra checagem 08:3x (vigia da nuvem) — sem bug novo
 ede3e28 chore: atualiza estado da fila [skip ci]
 858caae chore: atualiza estado da fila [skip ci]
-b0580df docs: registra checagem 04:3x (vigia da nuvem) — sem bug novo
-a426f87 chore: atualiza estado da fila [skip ci]
 ```
 
 ## Decisões e contexto
 ## Decisões e contexto
+
+## 22/12/2026 (checagem 20:3x, vigia da nuvem) — sem bug novo
+
+Sem ALARME em `studio/estado.py --mostrar`. `gh run list --workflow=publish.yml`
+sem falha nova desde a de 00:54:22Z, já analisada 4x hoje (mesma causa: exit 1
+intencional do `sentinel.py`, fila com 0 posts futuros, falta de filmagem,
+avisado em 24/08/2026, não repito aviso). Run de 20:04:25Z voltou `success`.
+Fila sem mudança (7 `rejected` + 1 `pending`, `2026-08-28_comida-servida`,
+esperando ele decidir — decisão dele, não minha).
 
 ## 22/12/2026 (checagem 16:3x, vigia da nuvem) — sem bug novo
 
