@@ -1,6 +1,6 @@
 # ESTADO ATUAL — Hana Social
 
-Gerado automaticamente por `studio/estado.py` em 24/12/2026 04:31. **Não editar à mão** — para registrar
+Gerado automaticamente por `studio/estado.py` em 24/12/2026 20:31. **Não editar à mão** — para registrar
 decisões, use `DECISOES.md`.
 
 ## Fila (o que ainda vai ao ar)
@@ -26,9 +26,9 @@ decisões, use `DECISOES.md`.
 ## Automação
 Últimas execuções do publicador no GitHub:
 ```
-2026-12-24T00:35:02Z schedule failure
-2026-12-24T00:32:37Z push success
-2026-12-23T20:32:08Z push success
+2026-12-24T20:24:11Z schedule success
+2026-12-24T19:42:12Z schedule success
+2026-12-24T18:47:21Z schedule success
 ```
 - Vigia local (Agendador do Windows): próxima execução não encontrada
 - Token renovável automático: FALTA criar studio/.token
@@ -104,18 +104,70 @@ estava certo: ela está de costas do começo ao fim.
 
 ## Últimas mudanças no projeto
 ```
-62b3ead chore: atualiza estado da fila [skip ci]
-ec9ed24 docs: registra checagem 00:3x (vigia da nuvem) — sem bug novo
-a3a4644 docs: registra checagem 20:3x (vigia da nuvem) — sem bug novo
-90079dc chore: atualiza manutenção [skip ci]
-dc061aa docs: registra checagem 16:3x (vigia da nuvem) — sem bug novo
-974eb5f chore: atualiza estado da fila [skip ci]
-2fae525 docs: registra checagem 12:3x (vigia da nuvem) — sem bug novo
-2c3b4fd chore: atualiza estado da fila [skip ci]
+3c05b22 chore: atualiza estado da fila [skip ci]
+a5c68b9 chore: atualiza estado da fila [skip ci]
+0addf5a chore: atualiza manutenção [skip ci]
+58cadc1 docs: registra checagem 16:3x (vigia da nuvem) — sem bug novo
+47b79c6 chore: atualiza estado da fila [skip ci]
+bdf7fc1 docs: registra checagem 12:3x (vigia da nuvem) — sem bug novo
+871274e docs: registra checagem 08:3x (vigia da nuvem) — sem bug novo
+a192a8b chore: atualiza estado da fila [skip ci]
 ```
 
 ## Decisões e contexto
 ## Decisões e contexto
+
+## 24/12/2026 (checagem 16:3x, vigia da nuvem) — sem bug novo
+
+Sem ALARME em `studio/estado.py --mostrar`. `gh run list --workflow=publish.yml`
+sem falha nova desde a de 24/12 00:35:02Z, já analisada e marcada em
+`content/.falhas_avisadas.json` (`fila_vazia_2026-12-24`, não repete
+e-mail; mesma causa de sempre: `publisher/sentinel.py` dando exit 1 de
+propósito porque a fila tem 0 posts futuros, mínimo saudável 2 — falta de
+filmagem, não é bug de código; avisado ao Ramón em 24/08/2026, não repito
+aviso). Run de 14:35:46Z voltou `success`. HEAD detached de novo no
+container (container novo, mesma causa raiz de sempre, já vista em
+checagens anteriores) — `git fetch` + `git checkout -B main origin/main`
+resolveu só localmente, bateu com `origin/main` real; nenhum commit preso.
+Fila sem mudança (7 `rejected` + 1 `pending`, `2026-08-28_comida-servida`,
+esperando ele decidir — decisão dele, não minha).
+
+## 24/12/2026 (checagem 12:3x, vigia da nuvem) — sem bug novo
+
+Sem ALARME em `studio/estado.py --mostrar`. `gh run list --workflow=publish.yml`
+sem falha nova desde a de 24/12 00:35:02Z, já analisada na checagem anterior
+(mesma causa de sempre: fila com 0 posts futuros, `publisher/sentinel.py`
+dando exit 1 de propósito; marcada em `content/.falhas_avisadas.json` como
+`fila_vazia_2026-12-24`, não repete e-mail; falta de filmagem, não é bug de
+código; avisado ao Ramón em 24/08/2026, não repito aviso). Run de 06:56:00Z
+voltou `success` (aviso virou warning, não derruba mais o job no mesmo dia).
+Nenhuma falha nova desde então. Fila sem mudança (7 `rejected` + 1 `pending`,
+`2026-08-28_comida-servida`, esperando ele decidir — decisão dele, não minha).
+
+## 24/12/2026 (checagem 08:3x, vigia da nuvem) — sem bug novo
+
+Sem ALARME em `studio/estado.py --mostrar`. `gh run list --workflow=publish.yml`
+mostra o run de 24/12 06:56:00Z `success`, depois da `failure` de 00:35:02Z
+já analisada na checagem anterior (mesma causa: fila com 0 posts futuros,
+`publisher/sentinel.py` dando exit 1 de propósito; já marcada em
+`content/.falhas_avisadas.json` como `fila_vazia_2026-12-24`, não repete
+e-mail; falta de filmagem, não é bug de código; avisado ao Ramón em
+24/08/2026, não repito aviso). Nenhuma falha nova desde então. Fila sem
+mudança (7 `rejected` + 1 `pending`, `2026-08-28_comida-servida`, esperando
+ele decidir — decisão dele, não minha).
+
+## 24/12/2026 (checagem 04:3x, vigia da nuvem) — sem bug novo
+
+Sem ALARME em `studio/estado.py --mostrar`. `gh run list --workflow=publish.yml`
+mostra 1 run `failure` nova (24/12 00:35:02Z) — conferido com `gh run view --log`:
+mesma causa de sempre, exit 1 intencional do `publisher/sentinel.py` porque a
+fila tem 0 posts futuros (mínimo saudável: 2), causa já registrada em
+`content/.falhas_avisadas.json` (`fila_vazia_2026-12-24`, marcada pelo próprio
+sentinela nesse mesmo run — não repete e-mail). Falta de filmagem, não é bug
+de código; já avisado ao Ramón em 24/08/2026, não repito aviso. Run de
+20:20:54Z (23/12) voltou `success`. Fila sem mudança (7 `rejected` + 1
+`pending`, `2026-08-28_comida-servida`, esperando ele decidir — decisão dele,
+não minha).
 
 ## 24/12/2026 (checagem 00:3x, vigia da nuvem) — sem bug novo
 
