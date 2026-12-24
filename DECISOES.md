@@ -1,5 +1,15 @@
 ## Decisões e contexto
 
+## 24/12/2026 (checagem 00:3x, vigia da nuvem) — sem bug novo
+
+Sem ALARME em `studio/estado.py --mostrar`. `gh run list --workflow=publish.yml`
+sem falha nova desde a de 23/12 00:56:31Z, já analisada nas checagens
+anteriores (mesma causa de sempre: fila com 0 posts futuros, falta de
+filmagem — não é bug de código, avisado ao Ramón em 24/08/2026, não repito
+aviso). Últimos 4 runs (20:20:54Z, 19:43:54Z, 14:33:04Z, 06:51:38Z, todos
+23/12) voltaram `success`. Fila sem mudança (7 `rejected` + 1 `pending`,
+`2026-08-28_comida-servida`, esperando ele decidir — decisão dele, não minha).
+
 ## 23/12/2026 (checagem 20:3x, vigia da nuvem) — sem bug novo
 
 Sem ALARME em `studio/estado.py --mostrar`. `gh run list --workflow=publish.yml`

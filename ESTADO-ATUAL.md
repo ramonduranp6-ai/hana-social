@@ -1,6 +1,6 @@
 # ESTADO ATUAL — Hana Social
 
-Gerado automaticamente por `studio/estado.py` em 23/12/2026 20:31. **Não editar à mão** — para registrar
+Gerado automaticamente por `studio/estado.py` em 24/12/2026 00:32. **Não editar à mão** — para registrar
 decisões, use `DECISOES.md`.
 
 ## Fila (o que ainda vai ao ar)
@@ -26,9 +26,9 @@ decisões, use `DECISOES.md`.
 ## Automação
 Últimas execuções do publicador no GitHub:
 ```
+2026-12-23T20:32:08Z push success
 2026-12-23T20:20:54Z schedule success
 2026-12-23T19:43:54Z schedule success
-2026-12-23T19:01:05Z schedule success
 ```
 - Vigia local (Agendador do Windows): próxima execução não encontrada
 - Token renovável automático: FALTA criar studio/.token
@@ -104,6 +104,7 @@ estava certo: ela está de costas do começo ao fim.
 
 ## Últimas mudanças no projeto
 ```
+a3a4644 docs: registra checagem 20:3x (vigia da nuvem) — sem bug novo
 90079dc chore: atualiza manutenção [skip ci]
 dc061aa docs: registra checagem 16:3x (vigia da nuvem) — sem bug novo
 974eb5f chore: atualiza estado da fila [skip ci]
@@ -111,7 +112,6 @@ dc061aa docs: registra checagem 16:3x (vigia da nuvem) — sem bug novo
 2c3b4fd chore: atualiza estado da fila [skip ci]
 f4130fc chore: atualiza estado da fila [skip ci]
 f81ece4 docs: registra checagem 04:3x (vigia da nuvem) — sem bug novo
-4a128c1 chore: atualiza estado da fila [skip ci]
 ```
 Alterações não commitadas:
 ```
@@ -121,6 +121,16 @@ M DECISOES.md
 
 ## Decisões e contexto
 ## Decisões e contexto
+
+## 24/12/2026 (checagem 00:3x, vigia da nuvem) — sem bug novo
+
+Sem ALARME em `studio/estado.py --mostrar`. `gh run list --workflow=publish.yml`
+sem falha nova desde a de 23/12 00:56:31Z, já analisada nas checagens
+anteriores (mesma causa de sempre: fila com 0 posts futuros, falta de
+filmagem — não é bug de código, avisado ao Ramón em 24/08/2026, não repito
+aviso). Últimos 4 runs (20:20:54Z, 19:43:54Z, 14:33:04Z, 06:51:38Z, todos
+23/12) voltaram `success`. Fila sem mudança (7 `rejected` + 1 `pending`,
+`2026-08-28_comida-servida`, esperando ele decidir — decisão dele, não minha).
 
 ## 23/12/2026 (checagem 20:3x, vigia da nuvem) — sem bug novo
 
