@@ -1,5 +1,14 @@
 ## Decisões e contexto
 
+## 24/12/2026 (checagem 20:3x, vigia da nuvem) — sem bug novo
+
+Sem ALARME em `studio/estado.py --mostrar`. `gh run list --workflow=publish.yml`
+sem falha nova desde a de 24/12 00:35:02Z, já analisada e marcada em
+`content/.falhas_avisadas.json` (`fila_vazia_2026-12-24`, não repete aviso;
+falta de filmagem, não é bug de código). Runs de 19:42:12Z e 20:24:11Z `success`.
+Fila sem mudança (7 `rejected` + 1 `pending`, `2026-08-28_comida-servida`,
+esperando ele decidir).
+
 ## 24/12/2026 (checagem 16:3x, vigia da nuvem) — sem bug novo
 
 Sem ALARME em `studio/estado.py --mostrar`. `gh run list --workflow=publish.yml`
