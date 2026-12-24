@@ -1,5 +1,17 @@
 ## Decisões e contexto
 
+## 24/12/2026 (checagem 08:3x, vigia da nuvem) — sem bug novo
+
+Sem ALARME em `studio/estado.py --mostrar`. `gh run list --workflow=publish.yml`
+mostra o run de 24/12 06:56:00Z `success`, depois da `failure` de 00:35:02Z
+já analisada na checagem anterior (mesma causa: fila com 0 posts futuros,
+`publisher/sentinel.py` dando exit 1 de propósito; já marcada em
+`content/.falhas_avisadas.json` como `fila_vazia_2026-12-24`, não repete
+e-mail; falta de filmagem, não é bug de código; avisado ao Ramón em
+24/08/2026, não repito aviso). Nenhuma falha nova desde então. Fila sem
+mudança (7 `rejected` + 1 `pending`, `2026-08-28_comida-servida`, esperando
+ele decidir — decisão dele, não minha).
+
 ## 24/12/2026 (checagem 04:3x, vigia da nuvem) — sem bug novo
 
 Sem ALARME em `studio/estado.py --mostrar`. `gh run list --workflow=publish.yml`
