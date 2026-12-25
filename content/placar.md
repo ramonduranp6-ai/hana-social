@@ -1,11 +1,11 @@
 # Placar da Hana — o que cada post rendeu
 
 Gerado por `publisher/metrics.py` a cada coleta. **Não editar à mão.**
-Última coleta: **2026-12-24** · fonte: API do Instagram.
+Última coleta: **2026-12-25** · fonte: API do Instagram.
 
 ## Seguidores
 
-**318** (+0 desde 2026-12-23)
+**319** (+1 desde 2026-12-24)
 
 ## Post a post (mais alcance em cima)
 
@@ -14,7 +14,7 @@ Gerado por `publisher/metrics.py` a cada coleta. **Não editar à mão.**
 | 2026-08-K_chegada-eloen | Reel | 1001 | 34 | 4 | 0 | 0 | 1354 | — |
 | 2026-08-12_cenoura-filhote | Reel | 197 | 14 | 3 | 0 | 1 | 266 | — |
 | 2026-08-10_escolheu-o-canal | Reel | 186 | 11 | 0 | 0 | 0 | 281 | — |
-| 2026-08-14_regras-da-casa | Reel | 185 | 19 | 1 | 0 | 0 | 274 | — |
+| 2026-08-14_regras-da-casa | Reel | 186 | 19 | 1 | 0 | 0 | 275 | — |
 | 2026-07-23_olhar-no-tapete | Foto | 60 | 15 | 7 | 0 | 0 | — | 0 |
 | 2026-07-31_roda-gigante | Foto | 60 | 12 | 0 | 0 | 0 | — | 0 |
 | 2026-07-22_bar-hana | Foto | 55 | 11 | 0 | 0 | 0 | — | 0 |
@@ -23,7 +23,7 @@ Gerado por `publisher/metrics.py` a cada coleta. **Não editar à mão.**
 | 2026-08-05_navio-importacao | Foto | 51 | 10 | 1 | 0 | 0 | — | 0 |
 | 2026-08-07_banho-de-sol | Foto | 49 | 13 | 1 | 0 | 0 | — | 0 |
 | 2026-08-03_dia-de-praia | Foto | 47 | 11 | 0 | 0 | 0 | — | 0 |
-| 2026-08-26_retrato-oficial | Foto | 45 | 14 | 1 | 0 | 0 | — | 0 |
+| 2026-08-26_retrato-oficial | Foto | 46 | 14 | 1 | 0 | 0 | — | 0 |
 
 ## Reel x Foto (média de alcance)
 
@@ -33,14 +33,13 @@ Gerado por `publisher/metrics.py` a cada coleta. **Não editar à mão.**
 ## Alcance médio por pilar
 
 - **ANUNCIO ESPECIAL (fora do calendario normal)**: 1001 de alcance médio (1 post(s))
-- **A PATROA MANDA**: 142 de alcance médio (3 post(s))
+- **A PATROA MANDA**: 143 de alcance médio (3 post(s))
 - **sem pilar**: 68 de alcance médio (9 post(s))
 
 ## Seguidores ao longo do tempo
 
 | Data | Seguidores |
 |---|---|
-| 2026-12-13 | 319 |
 | 2026-12-14 | 319 |
 | 2026-12-15 | 319 |
 | 2026-12-16 | 319 |
@@ -52,6 +51,7 @@ Gerado por `publisher/metrics.py` a cada coleta. **Não editar à mão.**
 | 2026-12-22 | 318 |
 | 2026-12-23 | 318 |
 | 2026-12-24 | 318 |
+| 2026-12-25 | 319 |
 
 ## Limites desta coleta
 
