@@ -1,5 +1,17 @@
 ## Decisões e contexto
 
+## 25/12/2026 (checagem 00:3x, vigia da nuvem) — sem bug novo
+
+Sem ALARME em `studio/estado.py --mostrar`. Run de 00:28:40Z deu `failure`, mas
+é a mesma causa de sempre: fila com 0 posts futuros, `publisher/sentinel.py`
+dando exit 1 de propósito (mínimo saudável 2) — falta de filmagem, não bug de
+código; já marcada em `content/.falhas_avisadas.json`
+(`fila_vazia_2026-12-25`), não repete aviso. HEAD detached de novo no
+container (container novo, mesma causa raiz de sempre) — `git fetch` +
+`git checkout -B main origin/main` resolveu só localmente, bateu com
+`origin/main` real, nenhum commit preso. Fila sem mudança (7 `rejected` + 1
+`pending`, `2026-08-28_comida-servida`, esperando ele decidir).
+
 ## 24/12/2026 (checagem 20:3x, vigia da nuvem) — sem bug novo
 
 Sem ALARME em `studio/estado.py --mostrar`. `gh run list --workflow=publish.yml`

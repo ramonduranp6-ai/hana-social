@@ -1,6 +1,6 @@
 # ESTADO ATUAL — Hana Social
 
-Gerado automaticamente por `studio/estado.py` em 24/12/2026 20:31. **Não editar à mão** — para registrar
+Gerado automaticamente por `studio/estado.py` em 25/12/2026 00:32. **Não editar à mão** — para registrar
 decisões, use `DECISOES.md`.
 
 ## Fila (o que ainda vai ao ar)
@@ -26,9 +26,9 @@ decisões, use `DECISOES.md`.
 ## Automação
 Últimas execuções do publicador no GitHub:
 ```
+2026-12-25T00:28:40Z schedule failure
+2026-12-24T20:31:59Z push success
 2026-12-24T20:24:11Z schedule success
-2026-12-24T19:42:12Z schedule success
-2026-12-24T18:47:21Z schedule success
 ```
 - Vigia local (Agendador do Windows): próxima execução não encontrada
 - Token renovável automático: FALTA criar studio/.token
@@ -104,18 +104,44 @@ estava certo: ela está de costas do começo ao fim.
 
 ## Últimas mudanças no projeto
 ```
+8c529f3 chore: atualiza estado da fila [skip ci]
+09cb484 chore: atualiza estado da fila [skip ci]
+34315a5 docs: registra checagem 20:3x (vigia da nuvem) — sem bug novo
 3c05b22 chore: atualiza estado da fila [skip ci]
 a5c68b9 chore: atualiza estado da fila [skip ci]
 0addf5a chore: atualiza manutenção [skip ci]
 58cadc1 docs: registra checagem 16:3x (vigia da nuvem) — sem bug novo
 47b79c6 chore: atualiza estado da fila [skip ci]
-bdf7fc1 docs: registra checagem 12:3x (vigia da nuvem) — sem bug novo
-871274e docs: registra checagem 08:3x (vigia da nuvem) — sem bug novo
-a192a8b chore: atualiza estado da fila [skip ci]
+```
+Alterações não commitadas:
+```
+M DECISOES.md
+ M ESTADO-ATUAL.md
 ```
 
 ## Decisões e contexto
 ## Decisões e contexto
+
+## 25/12/2026 (checagem 00:3x, vigia da nuvem) — sem bug novo
+
+Sem ALARME em `studio/estado.py --mostrar`. Run de 00:28:40Z deu `failure`, mas
+é a mesma causa de sempre: fila com 0 posts futuros, `publisher/sentinel.py`
+dando exit 1 de propósito (mínimo saudável 2) — falta de filmagem, não bug de
+código; já marcada em `content/.falhas_avisadas.json`
+(`fila_vazia_2026-12-25`), não repete aviso. HEAD detached de novo no
+container (container novo, mesma causa raiz de sempre) — `git fetch` +
+`git checkout -B main origin/main` resolveu só localmente, bateu com
+`origin/main` real, nenhum commit preso. Fila sem mudança (7 `rejected` + 1
+`pending`, `2026-08-28_comida-servida`, esperando ele decidir).
+
+## 24/12/2026 (checagem 20:3x, vigia da nuvem) — sem bug novo
+
+Sem ALARME em `studio/estado.py --mostrar`. `gh run list --workflow=publish.yml`
+sem falha nova desde a de 24/12 00:35:02Z, já analisada e marcada em
+`content/.falhas_avisadas.json` (`fila_vazia_2026-12-24`, não repete aviso;
+falta de filmagem, não é bug de código). Runs de 19:42:12Z e 20:24:11Z `success`.
+Fila sem mudança (7 `rejected` + 1 `pending`, `2026-08-28_comida-servida`,
+esperando ele decidir).
 
 ## 24/12/2026 (checagem 16:3x, vigia da nuvem) — sem bug novo
 
