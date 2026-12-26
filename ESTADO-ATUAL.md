@@ -1,6 +1,6 @@
 # ESTADO ATUAL — Hana Social
 
-Gerado automaticamente por `studio/estado.py` em 26/12/2026 08:31. **Não editar à mão** — para registrar
+Gerado automaticamente por `studio/estado.py` em 26/12/2026 12:31. **Não editar à mão** — para registrar
 decisões, use `DECISOES.md`.
 
 ## Fila (o que ainda vai ao ar)
@@ -26,9 +26,9 @@ decisões, use `DECISOES.md`.
 ## Automação
 Últimas execuções do publicador no GitHub:
 ```
+2026-12-26T10:51:28Z schedule success
 2026-12-26T04:32:17Z push success
 2026-12-26T03:59:09Z schedule failure
-2026-12-26T00:32:22Z push success
 ```
 - Vigia local (Agendador do Windows): próxima execução não encontrada
 - Token renovável automático: FALTA criar studio/.token
@@ -104,14 +104,14 @@ estava certo: ela está de costas do começo ao fim.
 
 ## Últimas mudanças no projeto
 ```
+0512b55 chore: atualiza estado da fila [skip ci]
+0c5c661 chore: atualiza estado da fila [skip ci]
 1dd94b3 docs: registra checagem 04:3x (vigia da nuvem) — sem bug novo
 fe55098 chore: atualiza estado da fila [skip ci]
 f14717e docs: registra checagem 00:3x (vigia da nuvem) — sem bug novo
 dd442de docs: registra checagem 20:3x (vigia da nuvem) — sem bug novo
 ee76b9f chore: atualiza estado da fila [skip ci]
 c5b8db5 chore: atualiza manutenção [skip ci]
-867e8ee docs: registra checagem 16:3x (vigia da nuvem) — sem bug novo
-2f80efb chore: atualiza estado da fila [skip ci]
 ```
 
 ## Decisões e contexto
