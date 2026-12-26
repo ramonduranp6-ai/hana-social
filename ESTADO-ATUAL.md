@@ -1,6 +1,6 @@
 # ESTADO ATUAL — Hana Social
 
-Gerado automaticamente por `studio/estado.py` em 25/12/2026 20:31. **Não editar à mão** — para registrar
+Gerado automaticamente por `studio/estado.py` em 26/12/2026 00:32. **Não editar à mão** — para registrar
 decisões, use `DECISOES.md`.
 
 ## Fila (o que ainda vai ao ar)
@@ -26,9 +26,9 @@ decisões, use `DECISOES.md`.
 ## Automação
 Últimas execuções do publicador no GitHub:
 ```
+2026-12-25T23:46:47Z schedule success
+2026-12-25T20:32:04Z push success
 2026-12-25T19:59:21Z schedule success
-2026-12-25T19:29:07Z schedule success
-2026-12-25T18:44:19Z schedule success
 ```
 - Vigia local (Agendador do Windows): próxima execução não encontrada
 - Token renovável automático: FALTA criar studio/.token
@@ -104,6 +104,7 @@ estava certo: ela está de costas do começo ao fim.
 
 ## Últimas mudanças no projeto
 ```
+dd442de docs: registra checagem 20:3x (vigia da nuvem) — sem bug novo
 ee76b9f chore: atualiza estado da fila [skip ci]
 c5b8db5 chore: atualiza manutenção [skip ci]
 867e8ee docs: registra checagem 16:3x (vigia da nuvem) — sem bug novo
@@ -111,7 +112,6 @@ c5b8db5 chore: atualiza manutenção [skip ci]
 5369a98 docs: registra checagem 12:3x (vigia da nuvem) — sem bug novo
 e2767ad docs: registra checagem 08:3x (vigia da nuvem) — sem bug novo
 350bfbf docs: registra checagem 04:3x (vigia da nuvem) — sem bug novo
-ba25f4e docs: registra checagem 00:3x (vigia da nuvem) — sem bug novo
 ```
 Alterações não commitadas:
 ```
@@ -121,6 +121,17 @@ M DECISOES.md
 
 ## Decisões e contexto
 ## Decisões e contexto
+
+## 26/12/2026 (checagem 00:3x, vigia da nuvem) — sem bug novo
+
+Sem ALARME em `studio/estado.py --mostrar`. `gh run list --workflow=publish.yml`
+sem falha nova desde a de 25/12 00:28:40Z, mesma causa já analisada (fila com 0
+posts futuros, `publisher/sentinel.py` dando exit 1 de propósito — falta de
+filmagem, não bug; já avisado ao Ramón em 24/08/2026, não repito aviso). Runs
+seguintes todos `success`. HEAD detached de novo no container (container
+novo, mesma causa raiz de sempre) — resolvido com `git fetch` + `git checkout
+-B main origin/main`, sem commit preso. Fila sem mudança (7 `rejected` + 1
+`pending`, `2026-08-28_comida-servida`, esperando ele decidir).
 
 ## 25/12/2026 (checagem 20:3x, vigia da nuvem) — sem bug novo
 
