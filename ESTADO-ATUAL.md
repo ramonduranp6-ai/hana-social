@@ -1,6 +1,6 @@
 # ESTADO ATUAL — Hana Social
 
-Gerado automaticamente por `studio/estado.py` em 26/12/2026 00:32. **Não editar à mão** — para registrar
+Gerado automaticamente por `studio/estado.py` em 26/12/2026 04:32. **Não editar à mão** — para registrar
 decisões, use `DECISOES.md`.
 
 ## Fila (o que ainda vai ao ar)
@@ -26,9 +26,9 @@ decisões, use `DECISOES.md`.
 ## Automação
 Últimas execuções do publicador no GitHub:
 ```
+2026-12-26T03:59:09Z schedule failure
+2026-12-26T00:32:22Z push success
 2026-12-25T23:46:47Z schedule success
-2026-12-25T20:32:04Z push success
-2026-12-25T19:59:21Z schedule success
 ```
 - Vigia local (Agendador do Windows): próxima execução não encontrada
 - Token renovável automático: FALTA criar studio/.token
@@ -104,14 +104,14 @@ estava certo: ela está de costas do começo ao fim.
 
 ## Últimas mudanças no projeto
 ```
+fe55098 chore: atualiza estado da fila [skip ci]
+f14717e docs: registra checagem 00:3x (vigia da nuvem) — sem bug novo
 dd442de docs: registra checagem 20:3x (vigia da nuvem) — sem bug novo
 ee76b9f chore: atualiza estado da fila [skip ci]
 c5b8db5 chore: atualiza manutenção [skip ci]
 867e8ee docs: registra checagem 16:3x (vigia da nuvem) — sem bug novo
 2f80efb chore: atualiza estado da fila [skip ci]
 5369a98 docs: registra checagem 12:3x (vigia da nuvem) — sem bug novo
-e2767ad docs: registra checagem 08:3x (vigia da nuvem) — sem bug novo
-350bfbf docs: registra checagem 04:3x (vigia da nuvem) — sem bug novo
 ```
 Alterações não commitadas:
 ```
@@ -121,6 +121,18 @@ M DECISOES.md
 
 ## Decisões e contexto
 ## Decisões e contexto
+
+## 26/12/2026 (checagem 04:3x, vigia da nuvem) — sem bug novo
+
+Sem ALARME em `studio/estado.py --mostrar`. Única falha nova é a run de
+03:59:09Z, mesma causa já analisada: `publisher/sentinel.py` dando exit 1 de
+propósito por "fila com só 0 post(s) futuro(s)" (falta de filmagem, não bug;
+já avisado ao Ramón em 24/08/2026, não repito aviso). `publisher` e os demais
+passos da run rodaram `success`; só o passo Sentinela falhou, como já é
+esperado com a fila vazia. HEAD detached de novo no container (container
+novo, mesma causa raiz de sempre) — resolvido com `git fetch` + `git
+checkout -B main origin/main`, sem commit preso. Fila sem mudança (7
+`rejected` + 1 `pending`, `2026-08-28_comida-servida`, esperando ele decidir).
 
 ## 26/12/2026 (checagem 00:3x, vigia da nuvem) — sem bug novo
 
