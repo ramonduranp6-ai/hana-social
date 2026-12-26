@@ -1,6 +1,6 @@
 # ESTADO ATUAL — Hana Social
 
-Gerado automaticamente por `studio/estado.py` em 26/12/2026 12:31. **Não editar à mão** — para registrar
+Gerado automaticamente por `studio/estado.py` em 26/12/2026 16:31. **Não editar à mão** — para registrar
 decisões, use `DECISOES.md`.
 
 ## Fila (o que ainda vai ao ar)
@@ -26,9 +26,9 @@ decisões, use `DECISOES.md`.
 ## Automação
 Últimas execuções do publicador no GitHub:
 ```
+2026-12-26T12:32:14Z push success
 2026-12-26T10:51:28Z schedule success
 2026-12-26T04:32:17Z push success
-2026-12-26T03:59:09Z schedule failure
 ```
 - Vigia local (Agendador do Windows): próxima execução não encontrada
 - Token renovável automático: FALTA criar studio/.token
@@ -104,6 +104,7 @@ estava certo: ela está de costas do começo ao fim.
 
 ## Últimas mudanças no projeto
 ```
+cf1b2c4 docs: registra checagem 12:3x (vigia da nuvem) — sem bug novo
 0512b55 chore: atualiza estado da fila [skip ci]
 0c5c661 chore: atualiza estado da fila [skip ci]
 1dd94b3 docs: registra checagem 04:3x (vigia da nuvem) — sem bug novo
@@ -111,11 +112,23 @@ fe55098 chore: atualiza estado da fila [skip ci]
 f14717e docs: registra checagem 00:3x (vigia da nuvem) — sem bug novo
 dd442de docs: registra checagem 20:3x (vigia da nuvem) — sem bug novo
 ee76b9f chore: atualiza estado da fila [skip ci]
-c5b8db5 chore: atualiza manutenção [skip ci]
 ```
 
 ## Decisões e contexto
 ## Decisões e contexto
+
+## 26/12/2026 (checagem 12:3x, vigia da nuvem) — sem bug novo
+
+Sem ALARME em `studio/estado.py --mostrar`. `gh run list --workflow=publish.yml`
+sem falha nova desde a de 03:59:09Z (já analisada na checagem anterior, log
+conferido de novo com `gh run view --log`: mesma causa, `publisher/sentinel.py`
+dando exit 1 de propósito por "fila com só 0 post(s) futuro(s)" — falta de
+filmagem, não bug; já marcada em `content/.falhas_avisadas.json`
+(`fila_vazia_2026-12-26`) e avisada ao Ramón em 24/08/2026, não repito aviso).
+Run de 10:51:28Z voltou `success`. HEAD detached de novo no container
+(container novo, mesma causa raiz de sempre) — resolvido com `git fetch` +
+`git checkout -B main origin/main`, sem commit preso. Fila sem mudança (7
+`rejected` + 1 `pending`, `2026-08-28_comida-servida`, esperando ele decidir).
 
 ## 26/12/2026 (checagem 04:3x, vigia da nuvem) — sem bug novo
 

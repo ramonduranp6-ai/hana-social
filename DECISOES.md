@@ -1,5 +1,16 @@
 ## Decisões e contexto
 
+## 26/12/2026 (checagem 16:3x, vigia da nuvem) — sem bug novo
+
+Sem ALARME em `studio/estado.py --mostrar`. `gh run list --workflow=publish.yml`
+sem falha nova desde a de 03:59:09Z, mesma causa já analisada (fila com 0
+posts futuros, `publisher/sentinel.py` dando exit 1 de propósito — falta de
+filmagem, não bug; já avisado ao Ramón em 24/08/2026, não repito aviso). Runs
+seguintes (10:51→12:32) todos `success`. HEAD detached de novo no container
+(container novo, mesma causa raiz de sempre) — resolvido com `git fetch` +
+`git checkout -B main origin/main`, sem commit preso. Fila sem mudança (7
+`rejected` + 1 `pending`, `2026-08-28_comida-servida`, esperando ele decidir).
+
 ## 26/12/2026 (checagem 12:3x, vigia da nuvem) — sem bug novo
 
 Sem ALARME em `studio/estado.py --mostrar`. `gh run list --workflow=publish.yml`
