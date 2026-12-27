@@ -1,6 +1,6 @@
 # ESTADO ATUAL — Hana Social
 
-Gerado automaticamente por `studio/estado.py` em 27/12/2026 16:32. **Não editar à mão** — para registrar
+Gerado automaticamente por `studio/estado.py` em 27/12/2026 20:31. **Não editar à mão** — para registrar
 decisões, use `DECISOES.md`.
 
 ## Fila (o que ainda vai ao ar)
@@ -26,9 +26,9 @@ decisões, use `DECISOES.md`.
 ## Automação
 Últimas execuções do publicador no GitHub:
 ```
-2026-12-27T13:46:03Z schedule success
-2026-12-27T12:32:25Z push success
-2026-12-27T08:32:09Z push success
+2026-12-27T18:39:32Z schedule success
+2026-12-27T18:37:40Z schedule success
+2026-12-27T18:05:19Z schedule success
 ```
 - Vigia local (Agendador do Windows): próxima execução não encontrada
 - Token renovável automático: FALTA criar studio/.token
@@ -104,22 +104,34 @@ estava certo: ela está de costas do começo ao fim.
 
 ## Últimas mudanças no projeto
 ```
+fdaf7eb chore: atualiza estado da fila [skip ci]
+29b2ac3 chore: atualiza manutenção [skip ci]
+f504bb3 docs: registra checagem de vigia (27/12 16:3x) — sem bug novo
 82a2348 chore: atualiza estado da fila [skip ci]
 4e962e3 docs: registra checagem de vigia (27/12 12:3x) — sem bug novo
 91dd542 docs: registra checagem de vigia (27/12 08:3x) — sem bug novo
 5d1e9c5 docs: registra checagem de vigia (27/12 04:3x) — sem bug novo
 e8ee2c5 docs: registra checagem 00:3x (vigia da nuvem) — sem bug novo
-113d0f5 chore: atualiza estado da fila [skip ci]
-ad1f986 chore: atualiza estado da fila [skip ci]
-289ffe0 docs: registra checagem 20:3x (vigia da nuvem) — sem bug novo
 ```
 Alterações não commitadas:
 ```
 M DECISOES.md
+ M ESTADO-ATUAL.md
 ```
 
 ## Decisões e contexto
 ## Decisões e contexto
+
+## 27/12/2026 (checagem 20:3x, vigia da nuvem) — sem bug novo
+
+Sem ALARME em `studio/estado.py --mostrar`. `gh run list --workflow=publish.yml`
+funcionou (via `GH_TOKEN`): últimas 4 execuções `success` (18:39, 18:37, 13:46,
+06:13), única `failure` é a já registrada (00:16, fila vazia de filmagem,
+avisada ao Ramón em 24/08/2026). HEAD detached de novo no container novo —
+resolvido com `git fetch` + `git checkout -B main origin/main`; diff residual
+em `ESTADO-ATUAL.md` era só timestamp/log de regeração local, descartado sem
+commit. Fila sem mudança (7 `rejected` + 1 `pending`,
+`2026-08-28_comida-servida`, esperando ele decidir).
 
 ## 27/12/2026 (checagem 16:3x, vigia da nuvem) — sem bug novo
 
