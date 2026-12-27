@@ -1,5 +1,19 @@
 ## Decisões e contexto
 
+## 27/12/2026 (checagem 16:3x, vigia da nuvem) — sem bug novo
+
+Sem ALARME em `studio/estado.py --mostrar`. `gh` sem login nesta nuvem
+(token inválido) — diagnóstico feito por `gh run list` (que funciona mesmo
+sem `gh auth status` ok, via `GH_TOKEN`) e pelos arquivos do próprio repo.
+Últimas 4 execuções do publicador: 13:46 `success`, 06:13 `success`, 00:16
+`failure` (mesma causa já registrada — fila vazia de filmagem, avisada ao
+Ramón em 24/08/2026, não repito), 20:35 `success`. Nenhuma falha nova desde
+a última checagem. HEAD detached de novo no container novo — resolvido com
+`git fetch` + `git checkout -B main origin/main`; diff residual em
+`ESTADO-ATUAL.md` era só timestamp/log de regeração local, descartado sem
+commit. Fila sem mudança (7 `rejected` + 1 `pending`,
+`2026-08-28_comida-servida`, esperando ele decidir).
+
 ## 27/12/2026 (checagem 12:3x, vigia da nuvem) — sem bug novo
 
 Sem ALARME em `studio/estado.py --mostrar`. `gh` sem login nesta nuvem

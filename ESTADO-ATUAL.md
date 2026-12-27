@@ -1,6 +1,6 @@
 # ESTADO ATUAL — Hana Social
 
-Gerado automaticamente por `studio/estado.py` em 27/12/2026 08:32. **Não editar à mão** — para registrar
+Gerado automaticamente por `studio/estado.py` em 27/12/2026 16:32. **Não editar à mão** — para registrar
 decisões, use `DECISOES.md`.
 
 ## Fila (o que ainda vai ao ar)
@@ -26,9 +26,9 @@ decisões, use `DECISOES.md`.
 ## Automação
 Últimas execuções do publicador no GitHub:
 ```
-2026-12-27T06:13:08Z schedule success
-2026-12-27T04:32:34Z push success
-2026-12-27T00:32:19Z push success
+2026-12-27T13:46:03Z schedule success
+2026-12-27T12:32:25Z push success
+2026-12-27T08:32:09Z push success
 ```
 - Vigia local (Agendador do Windows): próxima execução não encontrada
 - Token renovável automático: FALTA criar studio/.token
@@ -104,14 +104,14 @@ estava certo: ela está de costas do começo ao fim.
 
 ## Últimas mudanças no projeto
 ```
+82a2348 chore: atualiza estado da fila [skip ci]
+4e962e3 docs: registra checagem de vigia (27/12 12:3x) — sem bug novo
+91dd542 docs: registra checagem de vigia (27/12 08:3x) — sem bug novo
 5d1e9c5 docs: registra checagem de vigia (27/12 04:3x) — sem bug novo
 e8ee2c5 docs: registra checagem 00:3x (vigia da nuvem) — sem bug novo
 113d0f5 chore: atualiza estado da fila [skip ci]
 ad1f986 chore: atualiza estado da fila [skip ci]
 289ffe0 docs: registra checagem 20:3x (vigia da nuvem) — sem bug novo
-04b72f9 chore: atualiza manutenção [skip ci]
-f431805 chore: atualiza estado da fila [skip ci]
-145baea docs: registra checagem 16:3x (vigia da nuvem) — sem bug novo
 ```
 Alterações não commitadas:
 ```
@@ -120,6 +120,33 @@ M DECISOES.md
 
 ## Decisões e contexto
 ## Decisões e contexto
+
+## 27/12/2026 (checagem 16:3x, vigia da nuvem) — sem bug novo
+
+Sem ALARME em `studio/estado.py --mostrar`. `gh` sem login nesta nuvem
+(token inválido) — diagnóstico feito por `gh run list` (que funciona mesmo
+sem `gh auth status` ok, via `GH_TOKEN`) e pelos arquivos do próprio repo.
+Últimas 4 execuções do publicador: 13:46 `success`, 06:13 `success`, 00:16
+`failure` (mesma causa já registrada — fila vazia de filmagem, avisada ao
+Ramón em 24/08/2026, não repito), 20:35 `success`. Nenhuma falha nova desde
+a última checagem. HEAD detached de novo no container novo — resolvido com
+`git fetch` + `git checkout -B main origin/main`; diff residual em
+`ESTADO-ATUAL.md` era só timestamp/log de regeração local, descartado sem
+commit. Fila sem mudança (7 `rejected` + 1 `pending`,
+`2026-08-28_comida-servida`, esperando ele decidir).
+
+## 27/12/2026 (checagem 12:3x, vigia da nuvem) — sem bug novo
+
+Sem ALARME em `studio/estado.py --mostrar`. `gh` sem login nesta nuvem
+(token inválido) — diagnóstico feito por `git log` e pelos arquivos do
+próprio repo, como previsto. Automação: as 3 últimas execuções do
+publicador (08:32, 06:13, 04:32) todas `success`, sem falha nova desde a
+já registrada e avisada. Nenhum HEAD detached desta vez — branch `main` já
+estava em dia com `origin/main`; único diff era `ESTADO-ATUAL.md`
+(timestamp/log de regeração local), descartado sem commit. Fila sem
+mudança (7 `rejected` + 1 `pending`, `2026-08-28_comida-servida`, esperando
+ele decidir) — fila vazia de filmagem é falta de conteúdo, já avisada ao
+Ramón em 24/08/2026, não repito aviso.
 
 ## 27/12/2026 (checagem 08:3x, vigia da nuvem) — sem bug novo
 
