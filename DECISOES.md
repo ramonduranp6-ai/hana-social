@@ -1,5 +1,18 @@
 ## Decisões e contexto
 
+## 27/12/2026 (checagem 12:3x, vigia da nuvem) — sem bug novo
+
+Sem ALARME em `studio/estado.py --mostrar`. `gh` sem login nesta nuvem
+(token inválido) — diagnóstico feito por `git log` e pelos arquivos do
+próprio repo, como previsto. Automação: as 3 últimas execuções do
+publicador (08:32, 06:13, 04:32) todas `success`, sem falha nova desde a
+já registrada e avisada. Nenhum HEAD detached desta vez — branch `main` já
+estava em dia com `origin/main`; único diff era `ESTADO-ATUAL.md`
+(timestamp/log de regeração local), descartado sem commit. Fila sem
+mudança (7 `rejected` + 1 `pending`, `2026-08-28_comida-servida`, esperando
+ele decidir) — fila vazia de filmagem é falta de conteúdo, já avisada ao
+Ramón em 24/08/2026, não repito aviso.
+
 ## 27/12/2026 (checagem 08:3x, vigia da nuvem) — sem bug novo
 
 Sem ALARME em `studio/estado.py --mostrar`. `gh run list --workflow=publish.yml`
