@@ -1,5 +1,17 @@
 ## Decisões e contexto
 
+## 28/12/2026 (checagem 20:3x, vigia da nuvem) — sem bug novo
+
+Sem ALARME em `studio/estado.py --mostrar`. `gh run list --workflow=publish.yml`
+mostra as últimas 5 execuções: 4 `success` (16:32, 10:40, 27/12 22:43, 18:39) e
+a mesma `failure` de 02:33:48Z já investigada e registrada antes (fila vazia,
+não bug). Nenhuma falha nova desde a checagem anterior. HEAD detached de novo
+no container novo — resolvido com `git checkout -- ESTADO-ATUAL.md` +
+`git fetch` + `git checkout -B main origin/main`; diff descartado era só
+timestamp/log de regeração local. Fila sem mudança (7 `rejected` + 1
+`pending`, `2026-08-28_comida-servida`, esperando ele decidir) — ainda "6ª
+semana sem filmagem nova", já avisado, não repito.
+
 ## 28/12/2026 (checagem 16:3x, vigia da nuvem) — sem bug novo
 
 Sem ALARME em `studio/estado.py --mostrar`. `gh run list --workflow=publish.yml`
