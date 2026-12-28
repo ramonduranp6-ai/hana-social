@@ -1,5 +1,14 @@
 ## Decisões e contexto
 
+## 28/12/2026 (checagem 16:3x, vigia da nuvem) — sem bug novo
+
+Sem ALARME em `studio/estado.py --mostrar`. `gh run list --workflow=publish.yml`
+mostra as últimas 5 execuções: 4 `success` (10:40, 27/12 22:43, 18:39, 18:37) e
+a mesma `failure` de 02:33:48Z já investigada e registrada antes (fila vazia,
+não bug). Nenhuma falha nova desde a checagem anterior. Fila sem mudança (7
+`rejected` + 1 `pending`, `2026-08-28_comida-servida`) — ainda "6ª semana sem
+filmagem nova", já avisado, não repito.
+
 ## 28/12/2026 (checagem 12:3x, vigia da nuvem) — sem bug novo
 
 Sem ALARME em `studio/estado.py --mostrar`. `gh run list --workflow=publish.yml`

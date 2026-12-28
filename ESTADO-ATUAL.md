@@ -1,6 +1,6 @@
 # ESTADO ATUAL — Hana Social
 
-Gerado automaticamente por `studio/estado.py` em 28/12/2026 00:32. **Não editar à mão** — para registrar
+Gerado automaticamente por `studio/estado.py` em 28/12/2026 16:32. **Não editar à mão** — para registrar
 decisões, use `DECISOES.md`.
 
 ## Fila (o que ainda vai ao ar)
@@ -26,9 +26,9 @@ decisões, use `DECISOES.md`.
 ## Automação
 Últimas execuções do publicador no GitHub:
 ```
-2026-12-27T22:43:38Z schedule success
-2026-12-27T20:32:05Z push success
-2026-12-27T18:39:32Z schedule success
+2026-12-28T12:32:12Z push success
+2026-12-28T10:40:43Z schedule success
+2026-12-28T08:32:10Z push success
 ```
 - Vigia local (Agendador do Windows): próxima execução não encontrada
 - Token renovável automático: FALTA criar studio/.token
@@ -104,23 +104,73 @@ estava certo: ela está de costas do começo ao fim.
 
 ## Últimas mudanças no projeto
 ```
+ee5e350 docs: registra checagem de vigia (28/12 12:3x) — sem bug novo
+25f53f1 chore: atualiza estado da fila [skip ci]
+34243c3 docs: registra checagem de vigia (28/12 08:3x) — sem bug novo
+9f401a7 docs: registra checagem de vigia (28/12 04:3x) — sem bug novo
+5e4790e chore: atualiza estado da fila [skip ci]
+fb3a98c docs: registra checagem de vigia (28/12 00:3x) — sem bug novo
 860546c docs: registra checagem de vigia (27/12 20:3x) — sem bug novo
 fdaf7eb chore: atualiza estado da fila [skip ci]
-29b2ac3 chore: atualiza manutenção [skip ci]
-f504bb3 docs: registra checagem de vigia (27/12 16:3x) — sem bug novo
-82a2348 chore: atualiza estado da fila [skip ci]
-4e962e3 docs: registra checagem de vigia (27/12 12:3x) — sem bug novo
-91dd542 docs: registra checagem de vigia (27/12 08:3x) — sem bug novo
-5d1e9c5 docs: registra checagem de vigia (27/12 04:3x) — sem bug novo
 ```
 Alterações não commitadas:
 ```
-M  DECISOES.md
-UU ESTADO-ATUAL.md
+M DECISOES.md
 ```
 
 ## Decisões e contexto
 ## Decisões e contexto
+
+## 28/12/2026 (checagem 16:3x, vigia da nuvem) — sem bug novo
+
+Sem ALARME em `studio/estado.py --mostrar`. `gh run list --workflow=publish.yml`
+mostra as últimas 5 execuções: 4 `success` (10:40, 27/12 22:43, 18:39, 18:37) e
+a mesma `failure` de 02:33:48Z já investigada e registrada antes (fila vazia,
+não bug). Nenhuma falha nova desde a checagem anterior. Fila sem mudança (7
+`rejected` + 1 `pending`, `2026-08-28_comida-servida`) — ainda "6ª semana sem
+filmagem nova", já avisado, não repito.
+
+## 28/12/2026 (checagem 12:3x, vigia da nuvem) — sem bug novo
+
+Sem ALARME em `studio/estado.py --mostrar`. `gh run list --workflow=publish.yml`
+mostra as últimas 5 execuções todas `success` (10:40, 22:43, 18:39, 18:37 de
+27/12 — a única `failure` recente, 02:33:48Z, já registrada e investigada na
+checagem anterior, continua sendo a mesma causa: fila vazia, não bug).
+Nenhuma falha nova desde então. HEAD detached de novo no container novo —
+resolvido com `git checkout -- ESTADO-ATUAL.md` + `git fetch` + `git checkout
+-B main origin/main`; diff descartado era só timestamp/log de regeração
+local. Fila sem mudança (7 `rejected` + 1 `pending`,
+`2026-08-28_comida-servida`, esperando ele decidir) — ainda "6ª semana sem
+filmagem nova", já avisado, não repito.
+
+## 28/12/2026 (checagem 08:3x, vigia da nuvem) — sem bug novo
+
+Sem ALARME em `studio/estado.py --mostrar`. `gh run list --workflow=publish.yml`
+mostra a mesma falha de 02:33:48Z já registrada na checagem anterior (04:3x) —
+conferido de novo com `gh run view --log`: `publisher/sentinel.py` sai com
+exit 1 de propósito porque a fila tem 0 posts futuros (fila vazia por falta
+de filmagem, não bug de código; já avisado ao Ramón em 24/08/2026). Nenhuma
+falha nova desde então — a run seguinte (04:32:23Z) voltou a `success`. HEAD
+detached de novo no container novo — resolvido com `git checkout --
+ESTADO-ATUAL.md` + `git fetch` + `git checkout -B main origin/main`; diff
+descartado era só timestamp/log de regeração local. Fila sem mudança (7
+`rejected` + 1 `pending`, `2026-08-28_comida-servida`, esperando ele
+decidir) — ainda "6ª semana sem filmagem nova", já avisado, não repito.
+
+## 28/12/2026 (checagem 04:3x, vigia da nuvem) — sem bug novo
+
+Sem ALARME em `studio/estado.py --mostrar`. `gh run list --workflow=publish.yml`
+mostra 1 falha nova (02:33:48Z); log conferido com `gh run view --log` e é a
+mesma causa raiz de sempre: `publisher/sentinel.py` dá exit 1 de propósito
+porque a fila tem 0 posts futuros (falta de filmagem, não bug de código — já
+avisado ao Ramón em 24/08/2026, e o próprio sentinela já tinha marcado o dia
+de hoje como avisado, `_falhas_ja_avisadas`, então nem repete o alarme
+internamente). Passos "Rodar publicador" e "Salvar estado da fila" da mesma
+run rodaram `success`. HEAD detached de novo no container novo — resolvido
+com `git checkout -- ESTADO-ATUAL.md` + `git fetch` + `git checkout -B main
+origin/main`; diff descartado era só timestamp/log de regeração local. Fila
+sem mudança (7 `rejected` + 1 `pending`, `2026-08-28_comida-servida`, esperando
+ele decidir) — "6ª semana sem filmagem nova", sem novidade para avisar.
 
 ## 28/12/2026 (checagem 00:3x, vigia da nuvem) — sem bug novo
 
