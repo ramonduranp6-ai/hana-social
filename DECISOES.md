@@ -1,5 +1,19 @@
 ## Decisões e contexto
 
+## 28/12/2026 (checagem 08:3x, vigia da nuvem) — sem bug novo
+
+Sem ALARME em `studio/estado.py --mostrar`. `gh run list --workflow=publish.yml`
+mostra a mesma falha de 02:33:48Z já registrada na checagem anterior (04:3x) —
+conferido de novo com `gh run view --log`: `publisher/sentinel.py` sai com
+exit 1 de propósito porque a fila tem 0 posts futuros (fila vazia por falta
+de filmagem, não bug de código; já avisado ao Ramón em 24/08/2026). Nenhuma
+falha nova desde então — a run seguinte (04:32:23Z) voltou a `success`. HEAD
+detached de novo no container novo — resolvido com `git checkout --
+ESTADO-ATUAL.md` + `git fetch` + `git checkout -B main origin/main`; diff
+descartado era só timestamp/log de regeração local. Fila sem mudança (7
+`rejected` + 1 `pending`, `2026-08-28_comida-servida`, esperando ele
+decidir) — ainda "6ª semana sem filmagem nova", já avisado, não repito.
+
 ## 28/12/2026 (checagem 04:3x, vigia da nuvem) — sem bug novo
 
 Sem ALARME em `studio/estado.py --mostrar`. `gh run list --workflow=publish.yml`
