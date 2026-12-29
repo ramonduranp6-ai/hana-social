@@ -1,5 +1,17 @@
 ## Decisões e contexto
 
+## 29/12/2026 (checagem 04:3x, vigia da nuvem) — sem bug novo
+
+Sem ALARME em `studio/estado.py --mostrar`. `gh run list --workflow=publish.yml`
+últimas 5: 3 `success` (28/12 23:33, 21:16, 10:40) e 2 `failure` (29/12
+03:49:40Z e 28/12 02:33:48Z) — conferido com `gh run view 52443947352 --log`:
+`publisher/sentinel.py` sai com exit 1 de propósito porque a fila continua
+com 0 posts futuros (falta de filmagem, não bug de código; avisado ao Ramón
+em 24/08/2026, não repito — dedupe diário em `.falhas_avisadas.json` confirma
+que é alarme de hoje, não um novo). Nenhuma falha de causa diferente. Fila
+sem mudança (7 `rejected` + 1 `pending`, `2026-08-28_comida-servida`,
+esperando ele decidir).
+
 ## 29/12/2026 (checagem 00:3x, vigia da nuvem) — sem bug novo
 
 Sem ALARME em `studio/estado.py --mostrar`. `gh run list --workflow=publish.yml`
