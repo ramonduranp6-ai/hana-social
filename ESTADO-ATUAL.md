@@ -1,6 +1,6 @@
 # ESTADO ATUAL — Hana Social
 
-Gerado automaticamente por `studio/estado.py` em 30/12/2026 08:31. **Não editar à mão** — para registrar
+Gerado automaticamente por `studio/estado.py` em 30/12/2026 12:31. **Não editar à mão** — para registrar
 decisões, use `DECISOES.md`.
 
 ## Fila (o que ainda vai ao ar)
@@ -26,9 +26,9 @@ decisões, use `DECISOES.md`.
 ## Automação
 Últimas execuções do publicador no GitHub:
 ```
+2026-12-30T08:32:16Z push success
 2026-12-30T07:30:42Z schedule success
 2026-12-30T04:32:40Z push success
-2026-12-30T00:54:41Z schedule failure
 ```
 - Vigia local (Agendador do Windows): próxima execução não encontrada
 - Token renovável automático: FALTA criar studio/.token
@@ -104,6 +104,7 @@ estava certo: ela está de costas do começo ao fim.
 
 ## Últimas mudanças no projeto
 ```
+002fd9e docs: registra checagem de vigia (30/12 08:3x) — sem bug novo
 f2d0e48 docs: registra checagem de vigia (30/12 04:3x) — sem bug novo
 4386c4c chore: atualiza estado da fila [skip ci]
 c16a37a docs: registra checagem de vigia (30/12 00:3x) — sem bug novo
@@ -111,11 +112,34 @@ fedde77 docs: registra checagem de vigia (29/12 20:3x) — sem bug novo
 d9121ab chore: atualiza manutenção [skip ci]
 54dfcc6 docs: registra checagem de vigia (29/12 16:3x) — sem bug novo
 c5fe426 docs: registra checagem de vigia (29/12 12:3x) — sem bug novo
-dbd9f12 chore: atualiza estado da fila [skip ci]
+```
+Alterações não commitadas:
+```
+M DECISOES.md
+ M ESTADO-ATUAL.md
 ```
 
 ## Decisões e contexto
 ## Decisões e contexto
+
+## 30/12/2026 (checagem 12:3x, vigia da nuvem) — sem bug novo
+
+Sem ALARME em `studio/estado.py --mostrar`. `gh run list --workflow=publish.yml`
+últimas 5: todas já vistas antes, incluindo a mesma `failure` de 00:54:41Z
+(sentinel sai 1 de propósito por fila vazia, falta de filmagem, já avisado ao
+Ramón em 24/08/2026). Nenhuma falha nova, nenhuma `success` nova desde a
+checagem anterior. Fila sem mudança (7 `rejected` + 1 `pending`,
+`2026-08-28_comida-servida`, esperando ele decidir).
+
+## 30/12/2026 (checagem 08:3x, vigia da nuvem) — sem bug novo
+
+Sem ALARME em `studio/estado.py --mostrar`. `gh run list --workflow=publish.yml`
+últimas 5: 1 `success` nova (30/12 07:30:42Z), mesma `failure` de 00:54:41Z já
+investigada na checagem anterior (sentinel sai 1 de propósito por fila vazia,
+falta de filmagem, já avisado ao Ramón em 24/08/2026) — confirmado de novo no
+log (`gh run view 52649914240 --log`): job salvou o estado normalmente (push
+"estado salvo"). Nenhuma falha nova. Fila sem mudança (7 `rejected` + 1
+`pending`, `2026-08-28_comida-servida`, esperando ele decidir).
 
 ## 30/12/2026 (checagem 04:3x, vigia da nuvem) — sem bug novo
 
