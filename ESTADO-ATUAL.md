@@ -1,6 +1,6 @@
 # ESTADO ATUAL — Hana Social
 
-Gerado automaticamente por `studio/estado.py` em 30/12/2026 16:32. **Não editar à mão** — para registrar
+Gerado automaticamente por `studio/estado.py` em 30/12/2026 20:32. **Não editar à mão** — para registrar
 decisões, use `DECISOES.md`.
 
 ## Fila (o que ainda vai ao ar)
@@ -26,9 +26,9 @@ decisões, use `DECISOES.md`.
 ## Automação
 Últimas execuções do publicador no GitHub:
 ```
-2026-12-30T15:41:07Z schedule success
-2026-12-30T12:32:19Z push success
-2026-12-30T08:32:16Z push success
+2026-12-30T20:28:04Z schedule success
+2026-12-30T19:36:15Z schedule success
+2026-12-30T16:32:21Z push success
 ```
 - Vigia local (Agendador do Windows): próxima execução não encontrada
 - Token renovável automático: FALTA criar studio/.token
@@ -104,14 +104,14 @@ estava certo: ela está de costas do começo ao fim.
 
 ## Últimas mudanças no projeto
 ```
+e828ad1 chore: atualiza manutenção [skip ci]
+5b4cacd docs: registra checagem de vigia (30/12 16:3x) — sem bug novo
 ec9885e chore: atualiza estado da fila [skip ci]
 068dc4a docs: registra checagem de vigia (30/12 12:3x) — sem bug novo
 002fd9e docs: registra checagem de vigia (30/12 08:3x) — sem bug novo
 f2d0e48 docs: registra checagem de vigia (30/12 04:3x) — sem bug novo
 4386c4c chore: atualiza estado da fila [skip ci]
 c16a37a docs: registra checagem de vigia (30/12 00:3x) — sem bug novo
-fedde77 docs: registra checagem de vigia (29/12 20:3x) — sem bug novo
-d9121ab chore: atualiza manutenção [skip ci]
 ```
 Alterações não commitadas:
 ```
@@ -121,6 +121,14 @@ M DECISOES.md
 
 ## Decisões e contexto
 ## Decisões e contexto
+
+## 30/12/2026 (checagem 20:3x, vigia da nuvem) — sem bug novo
+
+Sem ALARME em `studio/estado.py --mostrar`. `gh run list --workflow=publish.yml`
+últimas 5: 1 `success` nova (30/12 20:28:04Z), mesma `failure` de 00:54:41Z já
+investigada (sentinel sai 1 de propósito por fila vazia, falta de filmagem,
+já avisado ao Ramón em 24/08/2026). Nenhuma falha nova. Fila sem mudança
+(7 `rejected` + 1 `pending`, `2026-08-28_comida-servida`, esperando ele decidir).
 
 ## 30/12/2026 (checagem 16:3x, vigia da nuvem) — sem bug novo
 
