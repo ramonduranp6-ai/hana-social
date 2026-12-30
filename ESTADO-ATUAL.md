@@ -1,6 +1,6 @@
 # ESTADO ATUAL — Hana Social
 
-Gerado automaticamente por `studio/estado.py` em 29/12/2026 20:32. **Não editar à mão** — para registrar
+Gerado automaticamente por `studio/estado.py` em 30/12/2026 04:32. **Não editar à mão** — para registrar
 decisões, use `DECISOES.md`.
 
 ## Fila (o que ainda vai ao ar)
@@ -26,9 +26,9 @@ decisões, use `DECISOES.md`.
 ## Automação
 Últimas execuções do publicador no GitHub:
 ```
-2026-12-29T19:59:50Z schedule success
-2026-12-29T19:27:54Z schedule success
-2026-12-29T16:32:30Z push success
+2026-12-30T00:54:41Z schedule failure
+2026-12-30T00:32:21Z push success
+2026-12-29T20:59:09Z schedule success
 ```
 - Vigia local (Agendador do Windows): próxima execução não encontrada
 - Token renovável automático: FALTA criar studio/.token
@@ -104,14 +104,14 @@ estava certo: ela está de costas do começo ao fim.
 
 ## Últimas mudanças no projeto
 ```
+4386c4c chore: atualiza estado da fila [skip ci]
+c16a37a docs: registra checagem de vigia (30/12 00:3x) — sem bug novo
+fedde77 docs: registra checagem de vigia (29/12 20:3x) — sem bug novo
 d9121ab chore: atualiza manutenção [skip ci]
 54dfcc6 docs: registra checagem de vigia (29/12 16:3x) — sem bug novo
 c5fe426 docs: registra checagem de vigia (29/12 12:3x) — sem bug novo
 dbd9f12 chore: atualiza estado da fila [skip ci]
 bfea086 docs: registra checagem de vigia (29/12 08:3x) — sem bug novo
-12e0448 chore: atualiza estado da fila [skip ci]
-c04760b docs: registra checagem de vigia (29/12 04:3x) — sem bug novo
-23a26b6 chore: atualiza estado da fila [skip ci]
 ```
 Alterações não commitadas:
 ```
@@ -121,6 +121,25 @@ M DECISOES.md
 
 ## Decisões e contexto
 ## Decisões e contexto
+
+## 30/12/2026 (checagem 04:3x, vigia da nuvem) — sem bug novo
+
+Sem ALARME em `studio/estado.py --mostrar`. Nova `failure` apareceu desde a
+checagem anterior (30/12 00:54:41Z, id 52649914240) — confiro no log real:
+mesma causa já conhecida, `sentinel.py` sai 1 de propósito porque a fila tem
+0 posts futuros (falta de filmagem nova, já avisado ao Ramón em 24/08/2026).
+O job salvou o estado normalmente antes de sair (push "estado salvo"). Fila
+sem mudança (7 `rejected` + 1 `pending`, `2026-08-28_comida-servida` — v3,
+auditoria com veredito SEM OBJECAO já preenchido, esperando ele decidir).
+
+## 30/12/2026 (checagem 00:3x, vigia da nuvem) — sem bug novo
+
+Sem ALARME em `studio/estado.py --mostrar`. `gh run list --workflow=publish.yml`
+últimas 5: 3 `success` novas (29/12 23:33:36Z, 20:59:09Z — a mesma 20:59 já
+vista) e a mesma `failure` de 03:49:40Z já investigada (sentinel sai 1 de
+propósito por fila vazia, falta de filmagem, avisado ao Ramón em 24/08/2026).
+Nenhuma falha nova. Fila sem mudança (7 `rejected` + 1 `pending`,
+`2026-08-28_comida-servida`, esperando ele decidir).
 
 ## 29/12/2026 (checagem 20:3x, vigia da nuvem) — sem bug novo
 

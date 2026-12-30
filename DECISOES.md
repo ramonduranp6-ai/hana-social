@@ -1,5 +1,15 @@
 ## Decisões e contexto
 
+## 30/12/2026 (checagem 04:3x, vigia da nuvem) — sem bug novo
+
+Sem ALARME em `studio/estado.py --mostrar`. Nova `failure` apareceu desde a
+checagem anterior (30/12 00:54:41Z, id 52649914240) — confiro no log real:
+mesma causa já conhecida, `sentinel.py` sai 1 de propósito porque a fila tem
+0 posts futuros (falta de filmagem nova, já avisado ao Ramón em 24/08/2026).
+O job salvou o estado normalmente antes de sair (push "estado salvo"). Fila
+sem mudança (7 `rejected` + 1 `pending`, `2026-08-28_comida-servida` — v3,
+auditoria com veredito SEM OBJECAO já preenchido, esperando ele decidir).
+
 ## 30/12/2026 (checagem 00:3x, vigia da nuvem) — sem bug novo
 
 Sem ALARME em `studio/estado.py --mostrar`. `gh run list --workflow=publish.yml`
