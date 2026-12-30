@@ -1,5 +1,15 @@
 ## Decisões e contexto
 
+## 30/12/2026 (checagem 08:3x, vigia da nuvem) — sem bug novo
+
+Sem ALARME em `studio/estado.py --mostrar`. `gh run list --workflow=publish.yml`
+últimas 5: 1 `success` nova (30/12 07:30:42Z), mesma `failure` de 00:54:41Z já
+investigada na checagem anterior (sentinel sai 1 de propósito por fila vazia,
+falta de filmagem, já avisado ao Ramón em 24/08/2026) — confirmado de novo no
+log (`gh run view 52649914240 --log`): job salvou o estado normalmente (push
+"estado salvo"). Nenhuma falha nova. Fila sem mudança (7 `rejected` + 1
+`pending`, `2026-08-28_comida-servida`, esperando ele decidir).
+
 ## 30/12/2026 (checagem 04:3x, vigia da nuvem) — sem bug novo
 
 Sem ALARME em `studio/estado.py --mostrar`. Nova `failure` apareceu desde a
