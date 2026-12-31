@@ -1,6 +1,6 @@
 # ESTADO ATUAL — Hana Social
 
-Gerado automaticamente por `studio/estado.py` em 31/12/2026 12:32. **Não editar à mão** — para registrar
+Gerado automaticamente por `studio/estado.py` em 31/12/2026 16:32. **Não editar à mão** — para registrar
 decisões, use `DECISOES.md`.
 
 ## Fila (o que ainda vai ao ar)
@@ -104,18 +104,28 @@ estava certo: ela está de costas do começo ao fim.
 
 ## Últimas mudanças no projeto
 ```
+6cf5db3 docs: registra checagem de vigia (31/12 16:3x) — sem bug novo
+b0c4c39 chore: atualiza estado [skip ci]
 8cd61af docs: registra checagem de vigia (31/12 12:3x) — sem bug novo
 3aecd99 chore: atualiza estado da fila [skip ci]
 8051ec7 docs: registra checagem de vigia (31/12 08:3x) — sem bug novo
 4dbe6fb chore: atualiza estado [skip ci]
 3a321f4 docs: registra checagem de vigia (31/12 04:3x) — sem bug novo
 d80d759 chore: atualiza estado da fila [skip ci]
-4031290 docs: registra checagem de vigia (31/12 00:3x) — sem bug novo
-d5cb4b8 docs: registra checagem de vigia (30/12 20:3x) — sem bug novo
 ```
 
 ## Decisões e contexto
 ## Decisões e contexto
+
+## 31/12/2026 (checagem 16:3x, vigia da nuvem) — sem bug novo
+
+Sem ALARME em `studio/estado.py --mostrar`. `gh run list --workflow=publish.yml`
+últimas 5: mesmas 2 execuções já vistas na checagem anterior (`success` 09:40:50Z,
+`failure` 02:04:13Z id 52883410475 — fila vazia de propósito, já avisado ao
+Ramón em 24/08/2026), nenhuma execução nova desde então. Nenhuma falha nova de
+código. Fila sem mudança (7 `rejected` + 1 `pending`,
+`2026-08-28_comida-servida`, esperando ele decidir). `content/recados.md` sem
+pendência nova (todas as linhas já marcadas `[x]`).
 
 ## 31/12/2026 (checagem 12:3x, vigia da nuvem) — sem bug novo
 
