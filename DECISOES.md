@@ -1,5 +1,15 @@
 ## Decisões e contexto
 
+## 31/12/2026 (checagem 16:3x, vigia da nuvem) — sem bug novo
+
+Sem ALARME em `studio/estado.py --mostrar`. `gh run list --workflow=publish.yml`
+últimas 5: mesmas 2 execuções já vistas na checagem anterior (`success` 09:40:50Z,
+`failure` 02:04:13Z id 52883410475 — fila vazia de propósito, já avisado ao
+Ramón em 24/08/2026), nenhuma execução nova desde então. Nenhuma falha nova de
+código. Fila sem mudança (7 `rejected` + 1 `pending`,
+`2026-08-28_comida-servida`, esperando ele decidir). `content/recados.md` sem
+pendência nova (todas as linhas já marcadas `[x]`).
+
 ## 31/12/2026 (checagem 12:3x, vigia da nuvem) — sem bug novo
 
 Sem ALARME em `studio/estado.py --mostrar`. `gh run list --workflow=publish.yml`
