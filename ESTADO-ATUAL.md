@@ -1,6 +1,6 @@
 # ESTADO ATUAL — Hana Social
 
-Gerado automaticamente por `studio/estado.py` em 30/12/2026 20:32. **Não editar à mão** — para registrar
+Gerado automaticamente por `studio/estado.py` em 31/12/2026 00:32. **Não editar à mão** — para registrar
 decisões, use `DECISOES.md`.
 
 ## Fila (o que ainda vai ao ar)
@@ -26,9 +26,9 @@ decisões, use `DECISOES.md`.
 ## Automação
 Últimas execuções do publicador no GitHub:
 ```
+2026-12-30T21:44:36Z schedule success
+2026-12-30T20:32:27Z push success
 2026-12-30T20:28:04Z schedule success
-2026-12-30T19:36:15Z schedule success
-2026-12-30T16:32:21Z push success
 ```
 - Vigia local (Agendador do Windows): próxima execução não encontrada
 - Token renovável automático: FALTA criar studio/.token
@@ -104,6 +104,7 @@ estava certo: ela está de costas do começo ao fim.
 
 ## Últimas mudanças no projeto
 ```
+d5cb4b8 docs: registra checagem de vigia (30/12 20:3x) — sem bug novo
 e828ad1 chore: atualiza manutenção [skip ci]
 5b4cacd docs: registra checagem de vigia (30/12 16:3x) — sem bug novo
 ec9885e chore: atualiza estado da fila [skip ci]
@@ -111,7 +112,6 @@ ec9885e chore: atualiza estado da fila [skip ci]
 002fd9e docs: registra checagem de vigia (30/12 08:3x) — sem bug novo
 f2d0e48 docs: registra checagem de vigia (30/12 04:3x) — sem bug novo
 4386c4c chore: atualiza estado da fila [skip ci]
-c16a37a docs: registra checagem de vigia (30/12 00:3x) — sem bug novo
 ```
 Alterações não commitadas:
 ```
@@ -121,6 +121,15 @@ M DECISOES.md
 
 ## Decisões e contexto
 ## Decisões e contexto
+
+## 31/12/2026 (checagem 00:3x, vigia da nuvem) — sem bug novo
+
+Sem ALARME em `studio/estado.py --mostrar`. `gh run list --workflow=publish.yml`
+últimas 5: 2 `success` novas (30/12 21:44:36Z, 20:28:04Z — a 20:28 já vista),
+mesma `failure` de 00:54:41Z já investigada (sentinel sai 1 de propósito por
+fila vazia, falta de filmagem, já avisado ao Ramón em 24/08/2026). Nenhuma
+falha nova. Fila sem mudança (7 `rejected` + 1 `pending`,
+`2026-08-28_comida-servida`, esperando ele decidir).
 
 ## 30/12/2026 (checagem 20:3x, vigia da nuvem) — sem bug novo
 
