@@ -104,6 +104,7 @@ estava certo: ela está de costas do começo ao fim.
 
 ## Últimas mudanças no projeto
 ```
+8cd61af docs: registra checagem de vigia (31/12 12:3x) — sem bug novo
 3aecd99 chore: atualiza estado da fila [skip ci]
 8051ec7 docs: registra checagem de vigia (31/12 08:3x) — sem bug novo
 4dbe6fb chore: atualiza estado [skip ci]
@@ -111,12 +112,6 @@ estava certo: ela está de costas do começo ao fim.
 d80d759 chore: atualiza estado da fila [skip ci]
 4031290 docs: registra checagem de vigia (31/12 00:3x) — sem bug novo
 d5cb4b8 docs: registra checagem de vigia (30/12 20:3x) — sem bug novo
-e828ad1 chore: atualiza manutenção [skip ci]
-```
-Alterações não commitadas:
-```
-M DECISOES.md
- M ESTADO-ATUAL.md
 ```
 
 ## Decisões e contexto
