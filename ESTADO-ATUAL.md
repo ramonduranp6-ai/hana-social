@@ -1,6 +1,6 @@
 # ESTADO ATUAL — Hana Social
 
-Gerado automaticamente por `studio/estado.py` em 31/12/2026 16:32. **Não editar à mão** — para registrar
+Gerado automaticamente por `studio/estado.py` em 31/12/2026 20:31. **Não editar à mão** — para registrar
 decisões, use `DECISOES.md`.
 
 ## Fila (o que ainda vai ao ar)
@@ -26,9 +26,9 @@ decisões, use `DECISOES.md`.
 ## Automação
 Últimas execuções do publicador no GitHub:
 ```
+2026-12-31T19:53:37Z schedule success
+2026-12-31T17:38:13Z schedule success
 2026-12-31T09:40:50Z schedule success
-2026-12-31T08:32:15Z push success
-2026-12-31T04:32:08Z push success
 ```
 - Vigia local (Agendador do Windows): próxima execução não encontrada
 - Token renovável automático: FALTA criar studio/.token
@@ -104,18 +104,32 @@ estava certo: ela está de costas do começo ao fim.
 
 ## Últimas mudanças no projeto
 ```
+efd89bb chore: atualiza manutenção [skip ci]
+c558921 chore: atualiza estado [skip ci]
 6cf5db3 docs: registra checagem de vigia (31/12 16:3x) — sem bug novo
 b0c4c39 chore: atualiza estado [skip ci]
 8cd61af docs: registra checagem de vigia (31/12 12:3x) — sem bug novo
 3aecd99 chore: atualiza estado da fila [skip ci]
 8051ec7 docs: registra checagem de vigia (31/12 08:3x) — sem bug novo
 4dbe6fb chore: atualiza estado [skip ci]
-3a321f4 docs: registra checagem de vigia (31/12 04:3x) — sem bug novo
-d80d759 chore: atualiza estado da fila [skip ci]
+```
+Alterações não commitadas:
+```
+M DECISOES.md
+ M ESTADO-ATUAL.md
 ```
 
 ## Decisões e contexto
 ## Decisões e contexto
+
+## 31/12/2026 (checagem 20:3x, vigia da nuvem) — sem bug novo
+
+Sem ALARME em `studio/estado.py --mostrar`. `gh run list --workflow=publish.yml`
+últimas 5: 1 `success` nova (31/12 17:38:13Z), mesma `failure` de 02:04:13Z já
+vista (id 52883410475, fila vazia de propósito, já avisado ao Ramón em
+24/08/2026). Nenhuma falha nova de código. Fila sem mudança (7 `rejected` +
+1 `pending`, `2026-08-28_comida-servida`, esperando ele decidir).
+`content/recados.md` sem pendência nova (todas as linhas já marcadas `[x]`).
 
 ## 31/12/2026 (checagem 16:3x, vigia da nuvem) — sem bug novo
 
