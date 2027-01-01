@@ -1,6 +1,6 @@
 # ESTADO ATUAL — Hana Social
 
-Gerado automaticamente por `studio/estado.py` em 01/01/2027 00:33. **Não editar à mão** — para registrar
+Gerado automaticamente por `studio/estado.py` em 01/01/2027 04:32. **Não editar à mão** — para registrar
 decisões, use `DECISOES.md`.
 
 ## Fila (o que ainda vai ao ar)
@@ -26,9 +26,9 @@ decisões, use `DECISOES.md`.
 ## Automação
 Últimas execuções do publicador no GitHub:
 ```
+2027-01-01T03:37:51Z schedule failure
+2027-01-01T00:33:28Z push success
 2026-12-31T22:59:33Z schedule success
-2026-12-31T20:43:39Z schedule success
-2026-12-31T20:32:03Z push success
 ```
 - Vigia local (Agendador do Windows): próxima execução não encontrada
 - Token renovável automático: FALTA criar studio/.token
@@ -104,14 +104,14 @@ estava certo: ela está de costas do começo ao fim.
 
 ## Últimas mudanças no projeto
 ```
+c1add3c chore: atualiza estado da fila [skip ci]
+994db50 docs: registra checagem de vigia (01/01 00:3x) — sem bug novo
 a0ee75f docs: registra checagem de vigia (31/12 20:3x) — sem bug novo
 efd89bb chore: atualiza manutenção [skip ci]
 c558921 chore: atualiza estado [skip ci]
 6cf5db3 docs: registra checagem de vigia (31/12 16:3x) — sem bug novo
 b0c4c39 chore: atualiza estado [skip ci]
 8cd61af docs: registra checagem de vigia (31/12 12:3x) — sem bug novo
-3aecd99 chore: atualiza estado da fila [skip ci]
-8051ec7 docs: registra checagem de vigia (31/12 08:3x) — sem bug novo
 ```
 Alterações não commitadas:
 ```
@@ -120,6 +120,20 @@ M DECISOES.md
 
 ## Decisões e contexto
 ## Decisões e contexto
+
+## 01/01/2027 (checagem 04:3x, vigia da nuvem) — sem bug novo
+
+Sem ALARME em `studio/estado.py --mostrar`. `gh run list --workflow=publish.yml`
+últimas 5: 1 `failure` nova (03:37:51Z, id 53083283203) — conferida no log real
+(`gh run view --log`): sentinel sai 1 de propósito porque a fila tem 0 posts
+futuros (falta de filmagem nova, já avisado ao Ramón em 24/08/2026), mesma
+causa de sempre; job salvou o estado normalmente antes de sair (push "estado
+salvo", commit c1add3c). Nenhuma falha nova de código. Fila sem mudança
+(7 `rejected` + 1 `pending`, `2026-08-28_comida-servida`, esperando ele
+decidir). `content/recados.md` sem pendência nova (todas as linhas já
+marcadas `[x]`). Clone local desta sessão estava de novo com HEAD detached
+num commit de checagem anterior (c1add3c, já em `origin/main`); resolvido
+voltando para `main` e sincronizando com o remoto, sem impacto em produção.
 
 ## 01/01/2027 (checagem 00:3x, vigia da nuvem) — sem bug novo
 
