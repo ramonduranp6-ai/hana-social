@@ -1,6 +1,6 @@
 # ESTADO ATUAL — Hana Social
 
-Gerado automaticamente por `studio/estado.py` em 31/12/2026 20:31. **Não editar à mão** — para registrar
+Gerado automaticamente por `studio/estado.py` em 01/01/2027 00:33. **Não editar à mão** — para registrar
 decisões, use `DECISOES.md`.
 
 ## Fila (o que ainda vai ao ar)
@@ -26,9 +26,9 @@ decisões, use `DECISOES.md`.
 ## Automação
 Últimas execuções do publicador no GitHub:
 ```
-2026-12-31T19:53:37Z schedule success
-2026-12-31T17:38:13Z schedule success
-2026-12-31T09:40:50Z schedule success
+2026-12-31T22:59:33Z schedule success
+2026-12-31T20:43:39Z schedule success
+2026-12-31T20:32:03Z push success
 ```
 - Vigia local (Agendador do Windows): próxima execução não encontrada
 - Token renovável automático: FALTA criar studio/.token
@@ -104,6 +104,7 @@ estava certo: ela está de costas do começo ao fim.
 
 ## Últimas mudanças no projeto
 ```
+a0ee75f docs: registra checagem de vigia (31/12 20:3x) — sem bug novo
 efd89bb chore: atualiza manutenção [skip ci]
 c558921 chore: atualiza estado [skip ci]
 6cf5db3 docs: registra checagem de vigia (31/12 16:3x) — sem bug novo
@@ -111,16 +112,30 @@ b0c4c39 chore: atualiza estado [skip ci]
 8cd61af docs: registra checagem de vigia (31/12 12:3x) — sem bug novo
 3aecd99 chore: atualiza estado da fila [skip ci]
 8051ec7 docs: registra checagem de vigia (31/12 08:3x) — sem bug novo
-4dbe6fb chore: atualiza estado [skip ci]
 ```
 Alterações não commitadas:
 ```
 M DECISOES.md
- M ESTADO-ATUAL.md
 ```
 
 ## Decisões e contexto
 ## Decisões e contexto
+
+## 01/01/2027 (checagem 00:3x, vigia da nuvem) — sem bug novo
+
+Sem ALARME em `studio/estado.py --mostrar`. `gh run list --workflow=publish.yml`
+últimas 5: 3 `success` novas (22:59:33Z, 20:43:39Z, 17:38:13Z de 31/12), mesma
+`failure` de 02:04:13Z já vista (id 52883410475, fila vazia de propósito, já
+avisado ao Ramón em 24/08/2026). Nenhuma falha nova de código. Fila sem
+mudança (7 `rejected` + 1 `pending`, `2026-08-28_comida-servida` — já com
+`auditoria.veredito` == "SEM OBJECAO", esperando só ele decidir aprovar).
+`content/recados.md` sem pendência nova (todas as linhas já marcadas `[x]`).
+Única coisa fora do padrão: o clone local desta sessão estava com HEAD
+detached, um commit de checagem anterior (a0ee75f, 31/12 20:3x) parado fora
+de `main`; conferido com `git fetch` que já tinha chegado em `origin/main`
+normalmente (push antigo funcionou) — era só o ref local desta sessão que
+estava desatualizado. Sem impacto em produção; resolvido trocando para `main`
+e recarregando do remoto.
 
 ## 31/12/2026 (checagem 20:3x, vigia da nuvem) — sem bug novo
 

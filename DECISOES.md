@@ -1,5 +1,21 @@
 ## Decisões e contexto
 
+## 01/01/2027 (checagem 00:3x, vigia da nuvem) — sem bug novo
+
+Sem ALARME em `studio/estado.py --mostrar`. `gh run list --workflow=publish.yml`
+últimas 5: 3 `success` novas (22:59:33Z, 20:43:39Z, 17:38:13Z de 31/12), mesma
+`failure` de 02:04:13Z já vista (id 52883410475, fila vazia de propósito, já
+avisado ao Ramón em 24/08/2026). Nenhuma falha nova de código. Fila sem
+mudança (7 `rejected` + 1 `pending`, `2026-08-28_comida-servida` — já com
+`auditoria.veredito` == "SEM OBJECAO", esperando só ele decidir aprovar).
+`content/recados.md` sem pendência nova (todas as linhas já marcadas `[x]`).
+Única coisa fora do padrão: o clone local desta sessão estava com HEAD
+detached, um commit de checagem anterior (a0ee75f, 31/12 20:3x) parado fora
+de `main`; conferido com `git fetch` que já tinha chegado em `origin/main`
+normalmente (push antigo funcionou) — era só o ref local desta sessão que
+estava desatualizado. Sem impacto em produção; resolvido trocando para `main`
+e recarregando do remoto.
+
 ## 31/12/2026 (checagem 20:3x, vigia da nuvem) — sem bug novo
 
 Sem ALARME em `studio/estado.py --mostrar`. `gh run list --workflow=publish.yml`
