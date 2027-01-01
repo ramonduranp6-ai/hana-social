@@ -1,5 +1,16 @@
 ## Decisões e contexto
 
+## 01/01/2027 (checagem 20:3x, vigia da nuvem) — sem bug novo
+
+Sem ALARME em `studio/estado.py --mostrar`. `gh run list --workflow=publish.yml`
+últimas 5: todas `success`, incluindo 2 rodadas novas (20:12:28Z, 19:54:40Z).
+A única `failure` do período (03:37:51Z) já estava registrada nas checagens
+anteriores (fila vazia de propósito, mesma causa de sempre, log conferido de
+novo agora). Nenhuma falha nova. Fila sem mudança (7 `rejected` + 1 `pending`,
+`2026-08-28_comida-servida`, esperando ele decidir). `content/recados.md` sem
+pendência nova. Clone local desta sessão estava de novo com HEAD detached
+(commit já em `origin/main`); resolvido voltando para `main`.
+
 ## 01/01/2027 (checagem 16:3x, vigia da nuvem) — sem bug novo
 
 Sem ALARME em `studio/estado.py --mostrar`. `gh run list --workflow=publish.yml`
