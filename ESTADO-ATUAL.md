@@ -1,6 +1,6 @@
 # ESTADO ATUAL — Hana Social
 
-Gerado automaticamente por `studio/estado.py` em 01/01/2027 12:31. **Não editar à mão** — para registrar
+Gerado automaticamente por `studio/estado.py` em 01/01/2027 16:32. **Não editar à mão** — para registrar
 decisões, use `DECISOES.md`.
 
 ## Fila (o que ainda vai ao ar)
@@ -26,9 +26,9 @@ decisões, use `DECISOES.md`.
 ## Automação
 Últimas execuções do publicador no GitHub:
 ```
+2027-01-01T12:32:03Z push success
 2027-01-01T12:00:44Z schedule success
 2027-01-01T08:32:21Z push success
-2027-01-01T04:32:22Z push success
 ```
 - Vigia local (Agendador do Windows): próxima execução não encontrada
 - Token renovável automático: FALTA criar studio/.token
@@ -104,6 +104,7 @@ estava certo: ela está de costas do começo ao fim.
 
 ## Últimas mudanças no projeto
 ```
+04c5cfb docs: registra checagem de vigia (01/01 12:3x) — sem bug novo
 a98b966 chore: atualiza estado da fila [skip ci]
 08a9a1a docs: registra checagem de vigia (01/01 08:3x) — sem bug novo
 404ed83 docs: registra checagem de vigia (01/01 04:3x) — sem bug novo
@@ -111,15 +112,26 @@ c1add3c chore: atualiza estado da fila [skip ci]
 994db50 docs: registra checagem de vigia (01/01 00:3x) — sem bug novo
 a0ee75f docs: registra checagem de vigia (31/12 20:3x) — sem bug novo
 efd89bb chore: atualiza manutenção [skip ci]
-c558921 chore: atualiza estado [skip ci]
 ```
 Alterações não commitadas:
 ```
 M DECISOES.md
+ M ESTADO-ATUAL.md
 ```
 
 ## Decisões e contexto
 ## Decisões e contexto
+
+## 01/01/2027 (checagem 16:3x, vigia da nuvem) — sem bug novo
+
+Sem ALARME em `studio/estado.py --mostrar`. `gh run list --workflow=publish.yml`
+últimas 5: todas `success`, incluindo uma rodada nova (16:00Z). A única
+`failure` do período (03:37:51Z) já estava registrada nas checagens anteriores
+(fila vazia de propósito, mesma causa de sempre). Nenhuma falha nova. Fila sem
+mudança (7 `rejected` + 1 `pending`, `2026-08-28_comida-servida`, esperando
+ele decidir). `content/recados.md` sem pendência nova. Clone local desta
+sessão estava de novo com HEAD detached num commit já em `origin/main`;
+resolvido voltando para `main`, sem impacto em produção.
 
 ## 01/01/2027 (checagem 12:3x, vigia da nuvem) — sem bug novo
 
