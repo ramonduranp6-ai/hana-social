@@ -1,5 +1,15 @@
 ## Decisões e contexto
 
+## 02/01/2027 (checagem 08:3x, vigia da nuvem) — sem bug novo
+
+Sem ALARME em `studio/estado.py --mostrar`. `gh run list --workflow=publish.yml`
+últimas 5: 1 `success` nova (07:59:26Z) + a `failure` de 01:23:39Z, já
+registrada na checagem anterior. Conferido de novo no log real
+(`gh run view --log`): sai 1 de propósito porque a fila tem 0 posts futuros
+— mesma causa de sempre, nenhuma linha de código mudou. Fila sem mudança
+(7 `rejected` + 1 `pending`, `2026-08-28_comida-servida`, esperando ele
+decidir). `content/recados.md` sem pendência nova.
+
 ## 02/01/2027 (checagem 04:3x, vigia da nuvem) — sem bug novo
 
 Sem ALARME em `studio/estado.py --mostrar`. `gh run list --workflow=publish.yml`
