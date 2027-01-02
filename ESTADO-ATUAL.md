@@ -1,6 +1,6 @@
 # ESTADO ATUAL — Hana Social
 
-Gerado automaticamente por `studio/estado.py` em 02/01/2027 00:32. **Não editar à mão** — para registrar
+Gerado automaticamente por `studio/estado.py` em 02/01/2027 04:32. **Não editar à mão** — para registrar
 decisões, use `DECISOES.md`.
 
 ## Fila (o que ainda vai ao ar)
@@ -26,9 +26,9 @@ decisões, use `DECISOES.md`.
 ## Automação
 Últimas execuções do publicador no GitHub:
 ```
+2027-01-02T01:23:39Z schedule failure
+2027-01-02T00:32:16Z push success
 2027-01-01T21:03:47Z schedule success
-2027-01-01T20:32:23Z push success
-2027-01-01T20:12:28Z schedule success
 ```
 - Vigia local (Agendador do Windows): próxima execução não encontrada
 - Token renovável automático: FALTA criar studio/.token
@@ -104,14 +104,14 @@ estava certo: ela está de costas do começo ao fim.
 
 ## Últimas mudanças no projeto
 ```
+3f837a3 chore: atualiza estado da fila [skip ci]
+deddc5b docs: registra checagem de vigia (02/01 00:3x) — sem bug novo
 e63c033 docs: registra checagem de vigia (01/01 20:3x) — sem bug novo
 9b02672 chore: atualiza estado da fila [skip ci]
 e4bc781 chore: atualiza manutenção [skip ci]
 7e88865 docs: registra checagem de vigia (01/01 16:3x) — sem bug novo
 04c5cfb docs: registra checagem de vigia (01/01 12:3x) — sem bug novo
 a98b966 chore: atualiza estado da fila [skip ci]
-08a9a1a docs: registra checagem de vigia (01/01 08:3x) — sem bug novo
-404ed83 docs: registra checagem de vigia (01/01 04:3x) — sem bug novo
 ```
 Alterações não commitadas:
 ```
@@ -121,6 +121,18 @@ M DECISOES.md
 
 ## Decisões e contexto
 ## Decisões e contexto
+
+## 02/01/2027 (checagem 04:3x, vigia da nuvem) — sem bug novo
+
+Sem ALARME em `studio/estado.py --mostrar`. `gh run list --workflow=publish.yml`
+últimas 5: 2 `success` novas (21:03:47Z, 20:12:28Z já vistas) + 1 `failure`
+nova (01:23:39Z) conferida no log real (`gh run view --log`): sentinel sai 1
+de propósito porque a fila tem 0 posts futuros — mesma causa de sempre, já
+avisada ao Ramón em 24/08/2026, nenhuma linha de código mudou. Fila sem
+mudança (7 `rejected` + 1 `pending`, `2026-08-28_comida-servida`, esperando
+ele decidir). `content/recados.md` sem pendência nova. Clone local desta
+sessão estava de novo com HEAD detached (commit já em `origin/main`);
+resolvido com fast-forward para `main`, sem perda.
 
 ## 02/01/2027 (checagem 00:3x, vigia da nuvem) — sem bug novo
 

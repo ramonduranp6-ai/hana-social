@@ -1,5 +1,17 @@
 ## Decisões e contexto
 
+## 02/01/2027 (checagem 04:3x, vigia da nuvem) — sem bug novo
+
+Sem ALARME em `studio/estado.py --mostrar`. `gh run list --workflow=publish.yml`
+últimas 5: 2 `success` novas (21:03:47Z, 20:12:28Z já vistas) + 1 `failure`
+nova (01:23:39Z) conferida no log real (`gh run view --log`): sentinel sai 1
+de propósito porque a fila tem 0 posts futuros — mesma causa de sempre, já
+avisada ao Ramón em 24/08/2026, nenhuma linha de código mudou. Fila sem
+mudança (7 `rejected` + 1 `pending`, `2026-08-28_comida-servida`, esperando
+ele decidir). `content/recados.md` sem pendência nova. Clone local desta
+sessão estava de novo com HEAD detached (commit já em `origin/main`);
+resolvido com fast-forward para `main`, sem perda.
+
 ## 02/01/2027 (checagem 00:3x, vigia da nuvem) — sem bug novo
 
 Sem ALARME em `studio/estado.py --mostrar`. `gh run list --workflow=publish.yml`
