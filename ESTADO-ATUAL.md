@@ -1,6 +1,6 @@
 # ESTADO ATUAL — Hana Social
 
-Gerado automaticamente por `studio/estado.py` em 02/01/2027 12:31. **Não editar à mão** — para registrar
+Gerado automaticamente por `studio/estado.py` em 02/01/2027 16:31. **Não editar à mão** — para registrar
 decisões, use `DECISOES.md`.
 
 ## Fila (o que ainda vai ao ar)
@@ -26,9 +26,9 @@ decisões, use `DECISOES.md`.
 ## Automação
 Últimas execuções do publicador no GitHub:
 ```
+2027-01-02T15:11:43Z schedule success
+2027-01-02T12:32:04Z push success
 2027-01-02T08:32:07Z push success
-2027-01-02T07:59:26Z schedule success
-2027-01-02T04:32:41Z push success
 ```
 - Vigia local (Agendador do Windows): próxima execução não encontrada
 - Token renovável automático: FALTA criar studio/.token
@@ -104,14 +104,14 @@ estava certo: ela está de costas do começo ao fim.
 
 ## Últimas mudanças no projeto
 ```
+a69acb5 chore: atualiza estado da fila [skip ci]
+a16fa03 docs: registra checagem de vigia (02/01 12:3x) — sem bug novo
 260878b docs: registra checagem de vigia (02/01 08:3x) — sem bug novo
 77803fa docs: registra checagem de vigia (02/01 04:3x) — sem bug novo
 3f837a3 chore: atualiza estado da fila [skip ci]
 deddc5b docs: registra checagem de vigia (02/01 00:3x) — sem bug novo
 e63c033 docs: registra checagem de vigia (01/01 20:3x) — sem bug novo
 9b02672 chore: atualiza estado da fila [skip ci]
-e4bc781 chore: atualiza manutenção [skip ci]
-7e88865 docs: registra checagem de vigia (01/01 16:3x) — sem bug novo
 ```
 Alterações não commitadas:
 ```
@@ -120,6 +120,16 @@ M DECISOES.md
 
 ## Decisões e contexto
 ## Decisões e contexto
+
+## 02/01/2027 (checagem 16:3x, vigia da nuvem) — sem bug novo
+
+Sem ALARME em `studio/estado.py --mostrar`. `gh run list --workflow=publish.yml`
+últimas 5: 1 `success` nova (15:11:43Z) + as 4 anteriores já vistas; nenhuma
+`failure` nova. Fila sem mudança (7 `rejected` + 1 `pending`,
+`2026-08-28_comida-servida`, esperando ele decidir). `content/recados.md` sem
+pendência nova. Clone local desta sessão estava de novo com HEAD detached
+(commit já em `origin/main`); resolvido com fast-forward para `main`, sem
+perda.
 
 ## 02/01/2027 (checagem 12:3x, vigia da nuvem) — sem bug novo
 
